@@ -1,0 +1,1420 @@
+movie_id,title,release_date,runtime,vote_average,vote_count,popularity,budget,revenue,is_adult,original_language,status,genres,production_countries
+1486575,Justin Willman: Magic Lover,17-06-2025,64,8.2,9,0.4366,0,0,FALSE,en,Released,Comedy,United States of America
+10327,"Legally Blonde 2: Red, White & Blonde",02-07-2003,95,5.722,1836,5.3922,45000000,124914842,FALSE,en,Released,"Comedy, Romance",United States of America
+76492,Hotel Transylvania,20-09-2012,91,6.973,9493,11.9604,85000000,358375603,FALSE,en,Released,"Animation, Comedy, Family, Fantasy",United States of America
+656113,Jagame Thandhiram,18-06-2021,158,5.5,60,1.067,0,0,FALSE,ta,Released,"Crime, Drama",India
+19899,Couples Retreat,19-09-2009,113,5.569,2167,4.0952,70000000,171844840,FALSE,en,Released,"Comedy, Romance",United States of America
+1180702,Nice Girls,20-08-2024,92,5.4,78,1.4849,0,0,FALSE,fr,Released,"Comedy, Crime, Action",France
+941596,Thar,06-05-2022,108,5.9,44,0.6121,0,0,FALSE,hi,Released,"Western, Action, Thriller, Drama, Crime",India
+834664,Anweshippin Kandethum,09-02-2024,143,6.9,49,0.7156,0,0,FALSE,ml,Released,"Crime, Thriller, Drama",India
+5915,Into the Wild,21-09-2007,148,7.794,10480,6.8885,15000000,56255142,FALSE,en,Released,"Adventure, Drama",United States of America
+308027,"People, Places, Things",14-08-2015,85,6.5,227,0.9746,0,0,FALSE,en,Released,"Romance, Comedy, Drama",United States of America
+333348,Love the Coopers,12-11-2015,107,5.999,885,3.8433,17000000,42426912,FALSE,en,Released,"Comedy, Family, Drama",United States of America
+913290,Barbarian,29-08-2022,103,6.884,3707,9.9052,4500000,45400000,FALSE,en,Released,"Horror, Mystery, Thriller",United States of America
+846422,The Old Guard 2,01-07-2025,107,5.882,1089,4.9354,0,0,FALSE,en,Released,"Action, Fantasy",United States of America
+451184,Wasp Network,29-01-2020,128,6.045,423,2.1264,10530000,1400000,FALSE,en,Released,"Drama, History, Thriller","Belgium, Brazil, France, Spain"
+1072790,Anyone but You,21-12-2023,103,6.734,3313,9.1133,25000000,214891370,FALSE,en,Released,"Romance, Comedy",United States of America
+667520,A Whisker Away,18-06-2020,104,7.858,1531,4.7812,0,0,FALSE,ja,Released,"Animation, Drama, Romance, Fantasy",Japan
+675,Harry Potter and the Order of the Phoenix,08-07-2007,138,7.673,21497,23.4925,150000000,938212738,FALSE,en,Released,"Adventure, Fantasy","United Kingdom, United States of America"
+923939,The Wonderful Story of Henry Sugar,20-09-2023,39,7.3,1553,3.541,4000000,0,FALSE,en,Released,"Fantasy, Comedy, Adventure, Drama",United States of America
+605116,Project Power,14-08-2020,113,6.415,3190,4.718,0,0,FALSE,en,Released,"Action, Crime, Science Fiction, Thriller","United States of America, United Kingdom, Canada, France"
+799713,Dasvi,07-04-2022,127,6.2,44,0.6684,0,0,FALSE,hi,Released,"Drama, Comedy",India
+352099,Bangistan,07-08-2015,135,5.7,14,0.6102,3600000,830000,FALSE,hi,Released,"Comedy, Drama",India
+273481,Sicario,17-09-2015,122,7.442,10116,11.9846,30000000,84997446,FALSE,en,Released,"Action, Crime, Thriller","United States of America, Mexico, Hong Kong"
+657644,Minnal Murali,16-12-2021,158,7.2,354,1.2165,2111711,0,FALSE,ml,Released,"Action, Comedy, Fantasy",India
+1010928,Wingwomen,01-11-2023,114,6.1,535,2.4239,0,0,FALSE,fr,Released,"Action, Comedy, Drama",France
+623195,Falling Inn Love,29-08-2019,98,6.519,1228,1.3865,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+412656,Chaos Walking,24-02-2021,109,6.539,2740,4.2263,125000000,26508132,FALSE,en,Released,"Fantasy, Science Fiction, Adventure","United States of America, Canada, Hong Kong, Luxembourg"
+552178,Dark Waters,22-11-2019,127,7.531,2675,4.7605,20000000,13601384,FALSE,en,Released,"Drama, Thriller",United States of America
+531438,Holiday in the Wild,06-11-2019,85,6.5,580,2.1516,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+1246,Rocky Balboa,20-12-2006,102,6.89,3994,8.0386,24000000,155929020,FALSE,en,Released,Drama,United States of America
+1669915,Angel and the Badman,08-10-2026,105,8.714,21,60.1965,0,3895726,FALSE,en,Released,"Western, Action, Adventure, Romance",United States of America
+948,Halloween,25-10-1978,91,7.6,6536,16.629,325000,70260597,FALSE,en,Released,"Horror, Thriller",United States of America
+1416391,Toaster,15-04-2026,126,5.846,39,2.0065,0,0,FALSE,hi,Released,"Comedy, Crime, Action",India
+798021,Family Switch,30-11-2023,106,6.366,847,3.9469,0,0,FALSE,en,Released,"Comedy, Fantasy, Family",United States of America
+9029,What Happens in Vegas,07-05-2008,99,6.125,3438,4.1448,35000000,219400000,FALSE,en,Released,"Comedy, Romance",United States of America
+743382,Serious Men,02-10-2020,115,6.6,42,0.7711,0,0,FALSE,hi,Released,"Drama, Comedy",India
+814338,Lady Chatterley's Lover,22-11-2022,126,6.7,556,5.0805,0,0,FALSE,en,Released,"Drama, Romance","United Kingdom, United States of America"
+101,Léon: The Professional,14-09-1994,111,8.288,16805,22.158,16000000,20330788,FALSE,fr,Released,"Crime, Drama, Action",France
+1034590,Virupaksha,20-04-2023,146,6.6,45,1.0292,0,0,FALSE,te,Released,"Horror, Mystery, Thriller",India
+5559,Bee Movie,28-10-2007,91,6.052,5498,7.917,150000000,287594577,FALSE,en,Released,"Family, Animation, Adventure, Comedy",United States of America
+22683,Gifted Hands: The Ben Carson Story,07-02-2009,86,7.856,827,3.853,0,0,FALSE,en,Released,Drama,United States of America
+576982,Nitham Oru Vaanam,04-11-2022,146,6.5,13,0.5588,0,0,FALSE,ta,Released,"Romance, Thriller, Comedy",India
+602223,The Forever Purge,30-06-2021,103,6.842,2790,6.3569,18000000,76994245,FALSE,en,Released,"Action, Horror, Thriller, Western",United States of America
+446894,Smallfoot,20-09-2018,96,6.813,1683,3.4215,80000000,214115531,FALSE,en,Released,"Family, Comedy, Adventure, Animation, Fantasy",United States of America
+210047,Cold Comes the Night,20-09-2013,90,5.415,276,1.7412,0,16971,FALSE,en,Released,"Crime, Drama, Thriller",United States of America
+318781,Colonia,12-02-2016,106,7.26,2054,2.6078,14000000,3621046,FALSE,de,Released,"Drama, History","Germany, Luxembourg, United Kingdom, France"
+556984,The Trial of the Chicago 7,25-09-2020,130,7.652,3505,4.1302,35000000,107423,FALSE,en,Released,"Drama, History",United States of America
+1011480,Get Smart With Money,06-09-2022,93,6.276,29,1.0865,0,0,FALSE,en,Released,Documentary,United States of America
+155,The Dark Knight,16-07-2008,152,8.54,37397,74.4151,185000000,1008480529,FALSE,en,Released,"Action, Thriller, Crime","United Kingdom, United States of America"
+876845,Nanpakal Nerathu Mayakkam,19-01-2023,107,7.1,36,0.4545,0,0,FALSE,ml,Released,"Comedy, Drama, Fantasy",India
+70299,Max & Josef - Double Trouble!,08-10-2004,82,3.2,4,0.4349,0,0,FALSE,sv,Released,"Family, Comedy",Sweden
+31357,Waiting to Exhale,22-12-1995,127,6.185,216,2.4255,16000000,81452156,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+1239146,Woody Woodpecker Goes to Camp,12-04-2024,101,6.348,214,3.8544,15000000,0,FALSE,en,Released,"Family, Comedy, Animation",United States of America
+328589,The Lady in the Van,30-10-2015,104,6.395,826,2.6482,6000000,41387687,FALSE,en,Released,"Comedy, Drama",United Kingdom
+1461983,Tim Dillon: I'm Your Mother,14-04-2025,41,5.8,8,0.5408,0,0,FALSE,en,Released,Comedy,Unknown
+60308,Moneyball,23-09-2011,134,7.302,6130,6.4815,50000000,110206216,FALSE,en,Released,Drama,United States of America
+141052,Justice League,15-11-2017,120,6.062,14110,12.6735,300000000,661326987,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+615678,Thunder Force,09-04-2021,107,5.458,1395,2.3358,0,0,FALSE,en,Released,"Comedy, Action, Science Fiction",United States of America
+736918,The Noel Diary,24-11-2022,99,6.286,415,2.4275,0,0,FALSE,en,Released,"Romance, Comedy, Drama","Canada, United States of America"
+695969,Haseen Dillruba,30-06-2021,136,6.705,132,0.9422,0,0,FALSE,hi,Released,"Romance, Mystery, Thriller",India
+169917,A Walk Among the Tombstones,18-09-2014,114,6.35,3146,5.2474,28000000,58834384,FALSE,en,Released,"Crime, Drama, Mystery, Thriller",United States of America
+417859,Puss in Boots,27-10-2011,90,6.616,4860,10.9617,130000000,554987477,FALSE,en,Released,"Action, Adventure, Animation, Comedy, Family",United States of America
+497582,Enola Holmes,22-09-2020,124,7.201,6932,7.112,21000000,0,FALSE,en,Released,"Adventure, Mystery, Crime",United States of America
+1215153,Trevor Noah: Where Was I,18-12-2023,68,6.456,68,0.8373,0,0,FALSE,en,Released,"Comedy, Documentary, TV Movie",United States of America
+778855,Chickenhare and the Hamster of Darkness,16-02-2022,91,7.211,299,3.5117,20000000,10885116,FALSE,en,Released,"Animation, Adventure, Comedy, Family, Fantasy","Belgium, France, United States of America"
+1181545,Kandasamys: The Baby,20-10-2023,93,5.6,8,0.5649,0,0,FALSE,en,Released,Comedy,South Africa
+934433,Scream VI,08-03-2023,123,6.907,3417,10.2774,33000000,169063850,FALSE,en,Released,"Horror, Thriller, Crime",United States of America
+834562,Poolman,09-05-2024,100,4.301,78,1.4839,10000000,162270,FALSE,en,Released,"Mystery, Comedy",United States of America
+1277988,Caramelo,07-10-2025,100,7.7,308,3.232,0,0,FALSE,pt,Released,"Comedy, Drama",Brazil
+567970,Lost Girls,28-01-2020,95,6.049,782,1.4229,0,0,FALSE,en,Released,"Drama, Mystery, Thriller, History",United States of America
+930600,The Deliverance,16-08-2024,111,6,614,2.6824,0,0,FALSE,en,Released,"Horror, Thriller",United States of America
+20656,Saathiya,20-12-2002,143,6.2,62,0.9292,900000,3500000,FALSE,hi,Released,"Romance, Drama",India
+9335,Transporter 2,03-08-2005,88,6.335,4164,7.1596,32000000,89100000,FALSE,en,Released,"Action, Thriller, Crime","France, United States of America"
+567965,Misbehaviour,12-03-2020,107,6.4,312,1.8588,0,1073290,FALSE,en,Released,"Drama, History, Comedy",United Kingdom
+945825,Thrishanku,26-05-2023,112,7,5,0.1749,0,0,FALSE,ml,Released,"Romance, Comedy",India
+325133,Neighbors 2: Sorority Rising,04-05-2016,92,5.813,4739,4.3369,35000000,108007109,FALSE,en,Released,Comedy,United States of America
+102382,The Amazing Spider-Man 2,16-04-2014,141,6.6,14969,17.7802,200000000,716934779,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+1069905,Jay Kelly,14-11-2025,132,6.1,488,3.5588,0,0,FALSE,en,Released,"Drama, Comedy","United States of America, United Kingdom"
+843847,Jerry & Marge Go Large,20-10-2022,96,7.341,543,3.2902,0,0,FALSE,en,Released,"Comedy, Drama",United States of America
+474350,It Chapter Two,04-09-2019,169,6.826,9988,13.4225,79000000,473123154,FALSE,en,Released,"Horror, Thriller, Drama",United States of America
+1026792,Nazar Andaaz,07-10-2022,103,5,6,0.5926,0,0,FALSE,hi,Released,"Comedy, Drama",India
+1561969,Baramulla,06-11-2025,120,6.025,59,1.2342,0,0,FALSE,hi,Released,Thriller,India
+87,Indiana Jones and the Temple of Doom,23-05-1984,118,7.309,10531,12.8875,28000000,333107271,FALSE,en,Released,"Adventure, Action",United States of America
+258509,Alvin and the Chipmunks: The Road Chip,17-12-2015,92,6.032,1814,6.983,90000000,233755553,FALSE,en,Released,"Family, Comedy, Adventure, Animation",United States of America
+16320,Serenity,25-09-2005,119,7.359,4066,5.9002,39000000,38869464,FALSE,en,Released,"Science Fiction, Action, Adventure, Thriller",United States of America
+1214074,The Door-to-Door Bookstore,10-10-2024,98,7.4,63,0.6068,0,0,FALSE,de,Released,"Family, Comedy, Drama",Germany
+658412,Ludo,12-11-2020,150,7.2,142,1.3122,0,0,FALSE,hi,Released,"Crime, Comedy",India
+5175,Rush Hour 2,03-08-2001,90,6.785,4876,8.5514,90000000,347325802,FALSE,en,Released,"Action, Comedy, Crime","United States of America, Hong Kong"
+1074262,10 Days of a Bad Man,18-08-2023,124,6.4,123,1.2791,0,0,FALSE,tr,Released,"Crime, Drama",Turkey
+137180,Aiyyaa,12-10-2012,146,4.8,33,0.5513,1200000,2500000,FALSE,hi,Released,"Romance, Comedy",India
+401104,To the Bone,22-01-2017,107,7.2,3636,2.3535,0,0,FALSE,en,Released,Drama,United States of America
+422615,The Clapper,26-01-2018,89,4.885,288,1.3446,0,0,FALSE,en,Released,Comedy,United States of America
+707886,Feel the Beat,19-06-2020,107,7.5,1187,2.4066,0,0,FALSE,en,Released,"Comedy, Music, Drama","Canada, United States of America"
+896483,The Salvation Of The World As We Know It,11-11-2021,136,6.3,30,1.209,0,0,FALSE,de,Released,"Drama, Comedy, Family",Germany
+1727734,Ali G: Who Iz I?,22-10-2026,89,5.585,195,23.64,0,3098619,FALSE,en,Released,Comedy,"United Kingdom, United States of America"
+13387,Transporter 3,26-11-2008,104,6.167,3853,4.9165,30000000,109000000,FALSE,en,Released,"Action, Thriller, Crime","France, United States of America"
+18885,3 Ninjas Kick Back,25-02-1994,93,5.6,342,2.158,20000000,11798854,FALSE,en,Released,"Family, Adventure, Action, Comedy","Japan, United States of America"
+1212763,Evil Dead Burn,07-07-2026,110,7.561,1958,20.9976,20000000,71491178,FALSE,en,Released,Horror,United States of America
+204082,Homefront,12-11-2013,100,6.941,4025,6.71,22000000,51695362,FALSE,en,Released,"Action, Thriller",United States of America
+291805,Now You See Me 2,02-06-2016,129,6.818,11965,8.6024,120000000,334897606,FALSE,en,Released,"Crime, Thriller","Hong Kong, United States of America"
+620725,Jexi,10-10-2019,84,6.751,1340,3.004,5000000,9341824,FALSE,en,Released,Comedy,"Canada, United States of America, South Korea"
+1156957,Philipp Mickenbecker – Real Life,18-09-2023,0,9.6,9,0.3153,580000,1537143,FALSE,de,Released,Documentary,Unknown
+308187,The Manny,26-03-2015,110,6.252,141,0.9078,9000000,15772833,FALSE,de,Released,Comedy,Germany
+904557,Thunivu,10-01-2023,146,5.7,47,1.0961,12100000,24500000,FALSE,ta,Released,"Action, Crime, Thriller, Comedy",India
+339984,Miracles from Heaven,17-03-2016,119,7.454,1306,4.0445,16000000,74000000,FALSE,en,Released,"Family, Drama",United States of America
+1206617,The Best Christmas Pageant Ever,07-11-2024,99,6.825,146,3.3773,10000000,40262167,FALSE,en,Released,"Comedy, Drama, Family",United States of America
+1185806,PAW Patrol: The Dino Movie,23-07-2026,88,8.132,205,29.8946,40000000,138326933,FALSE,en,Released,"Animation, Adventure, Family, Fantasy, Comedy","Canada, United States of America"
+13448,Angels & Demons,20-04-2009,139,6.732,7618,8.5571,150000000,485930816,FALSE,en,Released,"Thriller, Mystery","Italy, United States of America"
+1007757,Swapped,01-05-2026,102,8.831,2303,28.6221,7,7,FALSE,en,Released,"Adventure, Animation, Family, Fantasy","United States of America, Spain"
+1080365,They Call Him OG,24-09-2025,155,5.702,42,1.6477,0,431809,FALSE,te,Released,"Action, Thriller",India
+424121,Apostle,21-09-2018,129,6.157,1683,3.7206,0,0,FALSE,en,Released,"Horror, Mystery","United States of America, United Kingdom"
+13809,RocknRolla,04-09-2008,114,6.952,3494,4.1823,18000000,25740863,FALSE,en,Released,"Action, Crime, Thriller","France, United Kingdom, United States of America"
+293863,The Age of Adaline,16-04-2015,112,7.464,7264,6.6593,25000000,65663276,FALSE,en,Released,"Romance, Fantasy, Drama",United States of America
+866439,Vaashi,17-06-2022,123,5.9,16,0.3903,0,0,FALSE,ml,Released,"Drama, Thriller",India
+8292,Four Brothers,11-08-2005,109,6.8,2529,4.3762,45000000,92374674,FALSE,en,Released,"Action, Crime",United States of America
+107811,21 & Over,01-03-2013,93,5.82,1667,2.4384,13000000,48065672,FALSE,en,Released,Comedy,United States of America
+332562,A Star Is Born,03-10-2018,136,7.486,12498,8.2534,36000000,436388866,FALSE,en,Released,"Music, Drama, Romance",United States of America
+615469,Spiderhead,15-06-2022,107,5.767,1839,3.2331,0,0,FALSE,en,Released,"Science Fiction, Thriller",United States of America
+452507,1922,20-10-2017,102,5.949,3006,2.8636,5000000,2943477,FALSE,en,Released,"Horror, Crime, Drama","United States of America, Canada"
+974573,Another Simple Favor,07-03-2025,123,5.766,580,7.0276,0,0,FALSE,en,Released,"Comedy, Thriller, Mystery",United States of America
+9291,The Longest Yard,27-05-2005,113,6.681,3844,5.6664,90000000,191466556,FALSE,en,Released,"Drama, Comedy, Crime",United States of America
+868668,Ustaad Bhagat Singh,18-03-2026,151,6,11,1.42,14000000,0,FALSE,te,Released,"Action, Comedy, Drama",India
+1261406,UltraSeven Evolution - Episode 4: Innocent,22-05-2002,47,7.5,2,0.1744,0,0,FALSE,ja,Released,Unknown,Unknown
+458253,Missing Link,04-04-2019,94,6.878,982,3.9628,100000000,26565710,FALSE,en,Released,"Family, Animation, Comedy, Adventure, Action",United States of America
+419700,Sandy Wexler,14-04-2017,130,5.453,605,1.9574,0,0,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+1588860,Happy Ending,30-12-2025,78,7.9,7,3.1785,0,0,FALSE,tl,Released,"Drama, Romance",Philippines
+619930,Narvik,25-12-2022,108,6.745,470,2.6395,8000000,0,FALSE,no,Released,"War, Drama, History, Action",Norway
+607259,Fatherhood,18-06-2021,109,7.48,1586,2.7452,0,0,FALSE,en,Released,"Drama, Comedy","Canada, United States of America"
+1407432,Anaganaga Oka Raju,14-01-2026,147,6.7,19,1.6954,0,0,FALSE,te,Released,"Comedy, Romance",India
+49519,The Croods,15-03-2013,99,6.949,7802,9.9147,135000000,587204668,FALSE,en,Released,"Animation, Adventure, Family, Comedy",United States of America
+848326,Rebel Moon - Part One: A Child of Fire,15-12-2023,134,6.204,2763,6.116,83000000,0,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+199798,Mili,20-06-1975,115,7.6,10,0.6511,0,0,FALSE,hi,Released,"Romance, Drama",India
+396398,The Meyerowitz Stories (New and Selected),13-10-2017,112,6.5,1322,1.8299,11400000,0,FALSE,en,Released,"Comedy, Drama",United States of America
+1760576,Zakir Khan: Papa Yaar,18-09-2026,78,8.625,4,1.7271,0,0,FALSE,hi,Released,Comedy,India
+1176529,Everything About My Wife,26-02-2025,110,4,3,0.8373,0,0,FALSE,tl,Released,"Comedy, Romance",Philippines
+447200,Skyscraper,11-07-2018,102,6.299,5517,4.8439,125000000,304870828,FALSE,en,Released,"Action, Thriller, Adventure","Japan, United States of America"
+15373,Role Models,07-11-2008,99,6.483,2255,3.0557,28000000,92380927,FALSE,en,Released,Comedy,United States of America
+592984,Hillbilly Elegy,09-11-2020,117,6.665,1069,3.5085,0,0,FALSE,en,Released,Drama,United States of America
+1213,The Talented Mr. Ripley,25-12-1999,140,7.2,4382,5.9378,40000000,128798265,FALSE,en,Released,"Thriller, Crime, Drama",United States of America
+418879,The Current War,01-02-2018,108,6.693,1188,2.7942,30000000,12217160,FALSE,en,Released,"Drama, History","Russia, United States of America"
+38055,Megamind,28-10-2010,96,7.042,7808,9.4451,130000000,321885765,FALSE,en,Released,"Animation, Action, Comedy, Family, Science Fiction",United States of America
+16869,Inglourious Basterds,02-08-2009,153,8.217,25166,20.6193,70000000,321457747,FALSE,en,Released,"Drama, Thriller, War","Germany, United States of America"
+429,"The Good, the Bad and the Ugly",23-12-1966,161,8.5,10149,17.7441,1200000,38900000,FALSE,it,Released,Western,"United States of America, Italy, Spain, Germany"
+845387,maboroshi,15-09-2023,112,7.2,142,3.0552,0,1700000,FALSE,ja,Released,"Animation, Drama, Romance, Fantasy",Japan
+137116,Smurfs: The Lost Village,23-03-2017,89,6.365,1607,4.5315,60000000,197183546,FALSE,en,Released,"Family, Comedy, Adventure, Animation, Fantasy","China, United States of America, Belgium"
+2105,American Pie,09-07-1999,95,6.69,8881,13.5674,11000000,235483004,FALSE,en,Released,"Comedy, Romance",United States of America
+1295026,100 METERS,19-09-2025,107,7.809,165,4.3533,0,3611916,FALSE,ja,Released,"Animation, Drama","Japan, United States of America"
+661231,Operation Mincemeat,01-04-2022,128,6.506,856,3.7094,6300000,15621194,FALSE,en,Released,"War, History, Drama","United Kingdom, United States of America, Spain, Australia"
+270010,A Hologram for the King,22-04-2016,98,5.8,1265,2.0524,30000000,9169507,FALSE,en,Released,"Comedy, Drama","Germany, United States of America, France, Mexico, Switzerland"
+267860,London Has Fallen,02-03-2016,99,6.229,5289,5.4999,60000000,205754447,FALSE,en,Released,"Action, Adventure, Thriller","United States of America, United Kingdom, Bulgaria"
+582,The Lives of Others,23-03-2006,137,8.039,4360,8.4092,2000000,77672685,FALSE,de,Released,"Drama, Thriller","Germany, France"
+8676,Fool's Gold,07-02-2008,112,5.8,1666,3.2728,70000000,111231041,FALSE,en,Released,"Adventure, Romance, Comedy",United States of America
+296096,Me Before You,01-06-2016,110,7.931,13725,13.914,20000000,207945075,FALSE,en,Released,"Drama, Romance",United States of America
+337170,American Made,18-08-2017,115,6.901,5233,6.6767,50000000,133511855,FALSE,en,Released,"Comedy, Crime, Drama","United States of America, Luxembourg"
+1039711,Siri,01-07-1916,0,0,0,0.5347,0,0,FALSE,de,Released,Unknown,Germany
+974025,Gumraah,07-04-2023,130,6.7,30,0.68,0,0,FALSE,hi,Released,"Crime, Action, Thriller",India
+513762,Anaconda: Silent Killer,11-05-2014,52,6.9,5,0.3835,0,0,FALSE,de,Released,"Documentary, TV Movie",United States of America
+329865,Arrival,10-11-2016,116,7.638,20188,19.7915,47000000,203388186,FALSE,en,Released,"Drama, Science Fiction, Mystery",United States of America
+949838,72 HOURS,20-07-2026,105,6.721,508,8.5878,0,0,FALSE,en,Released,"Comedy, Crime",United States of America
+1265827,Retro,30-04-2025,162,6.232,56,1.9666,6315790,25425531,FALSE,ta,Released,"Romance, Action, Drama",India
+1320660,Pati Patni Aur Woh Do,15-05-2026,117,5.917,24,3.5043,0,0,FALSE,hi,Released,"Comedy, Drama, Romance",India
+20943,The Ugly Truth,24-07-2009,96,6.507,3895,4.3737,38000000,321700000,FALSE,en,Released,"Comedy, Romance",United States of America
+455004,Shimla Mirchi,03-01-2020,129,0,0,0.5702,0,0,FALSE,hi,Released,Romance,India
+8079,Om Shanti Om,07-11-2007,169,7.1,435,3.1186,9100000,37707444,FALSE,hi,Released,"Comedy, Thriller, Drama",India
+604685,Den of Thieves 2: Pantera,08-01-2025,144,6.589,901,5.4896,40000000,58371508,FALSE,en,Released,"Action, Crime, Thriller","Canada, United States of America"
+864245,Ariyippu,03-08-2022,107,5,9,0.7495,0,0,FALSE,ml,Released,Drama,India
+527776,Overcomer,22-08-2019,119,7.711,313,3.1746,5000000,38026103,FALSE,en,Released,Drama,United States of America
+16866,Planet 51,19-11-2009,91,5.92,2250,4.1543,70000000,104945765,FALSE,en,Released,"Animation, Family, Comedy, Science Fiction, Adventure","Spain, United Kingdom"
+1208735,Thandel,07-02-2025,152,5.7,18,0.9526,6400000,20000000,FALSE,te,Released,"Romance, Action, Drama, Thriller",India
+877726,100 Millions Swimming,01-02-2017,87,6,1,0.3868,0,0,FALSE,en,Released,Drama,Unknown
+87826,Here Comes the Boom,10-10-2012,105,6.231,1634,3.1674,42000000,73100000,FALSE,en,Released,"Comedy, Action, Drama",United States of America
+646389,Plane,11-01-2023,107,6.888,2815,5.7351,25000000,74515586,FALSE,en,Released,"Action, Adventure, Thriller","United Kingdom, United States of America"
+986594,Mrs. Chatterjee Vs Norway,16-03-2023,135,5.955,77,1.2,0,0,FALSE,hi,Released,"Drama, Thriller","Estonia, India"
+19637,Chup Chup Ke,09-06-2006,165,6.3,120,0.8091,0,3912699,FALSE,hi,Released,Comedy,India
+16992,The Boxer,31-12-1997,114,6.696,327,1.6942,0,16534578,FALSE,en,Released,"Drama, Romance","Ireland, United Kingdom, United States of America"
+1440700,Little Hearts,05-09-2025,128,6.5,23,1.8201,0,0,FALSE,te,Released,"Comedy, Romance, Drama",India
+378236,The Emoji Movie,23-07-2017,86,5.356,3419,5.3236,50000000,217776646,FALSE,en,Released,"Animation, Family, Comedy",United States of America
+840326,Sisu,09-09-2022,91,7.372,3063,6.0406,6600000,14281199,FALSE,fi,Released,"Action, War, Thriller","Finland, United Kingdom, United States of America"
+8346,My Big Fat Greek Wedding,19-04-2002,95,6.491,2376,3.5686,5000000,368744044,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+37822,Badmaash Company,07-05-2010,144,5.8,62,0.8012,1900000,5100000,FALSE,hi,Released,Crime,India
+527435,The Christmas Chronicles,22-11-2018,104,7.153,2474,8.3473,0,0,FALSE,en,Released,"Comedy, Adventure, Family, Fantasy",United States of America
+524369,The Many Saints of Newark,22-09-2021,120,6.28,797,4.1111,50000000,13037403,FALSE,en,Released,"Crime, Drama",United States of America
+625169,12 Mighty Orphans,18-06-2021,118,7.162,260,1.9869,0,3615193,FALSE,en,Released,"History, Drama, Action",United States of America
+985939,Fall,11-08-2022,107,7.2,5091,22.9571,3000000,17363261,FALSE,en,Released,Thriller,"United States of America, United Kingdom"
+1148172,Do Patti,24-10-2024,128,6.8,68,1.5718,0,0,FALSE,hi,Released,"Thriller, Drama",India
+454640,The Angry Birds Movie 2,02-08-2019,97,7.043,1988,9.3061,65000000,137792047,FALSE,en,Released,"Animation, Adventure, Comedy, Family, Action","Finland, United States of America"
+615665,Holidate,27-10-2020,104,6.956,2431,3.7513,0,0,FALSE,en,Released,"Comedy, Romance",United States of America
+83542,Cloud Atlas,26-10-2012,172,6.899,7778,7.8277,102000000,130482868,FALSE,en,Released,"Drama, Science Fiction","Germany, United States of America, China, Hong Kong, Singapore"
+730428,Class of '83,21-08-2020,98,5.9,42,0.7184,0,0,FALSE,hi,Released,"Action, Crime, Drama",India
+805320,Bird Box Barcelona,14-07-2023,112,5.9,891,2.461,19800000,0,FALSE,es,Released,"Horror, Science Fiction, Thriller","Spain, United States of America"
+1227136,Bhakshak,08-02-2024,134,7.2,45,0.8839,0,0,FALSE,hi,Released,"Drama, Crime",India
+754716,Badhaai Do,11-02-2022,147,6.8,102,0.9136,0,0,FALSE,hi,Released,"Comedy, Drama",India
+620897,The Forty-Year-Old Version,02-10-2020,123,6.704,120,1.6812,0,0,FALSE,en,Released,"Comedy, Drama, Music",United States of America
+201749,Mr. Morgan's Last Love,22-08-2013,111,6.595,331,1.4633,8200000,2967122,FALSE,en,Released,"Drama, Comedy","Germany, Belgium, United States of America, France"
+655459,Jai Mummy Di,16-01-2020,103,4.9,21,0.3719,0,0,FALSE,hi,Released,"Comedy, Romance",India
+1252457,Vijay 69,08-11-2024,112,7,28,0.7921,0,0,FALSE,hi,Released,"Drama, Comedy",India
+1626170,Sing Geetham,10-06-2026,137,7.6,5,1.3812,0,0,FALSE,te,Released,"Comedy, Music, Drama",India
+263740,Kumari,10-04-1952,0,0,0,0.3128,0,0,FALSE,ta,Released,Drama,Unknown
+1735,The Mummy: Tomb of the Dragon Emperor,01-07-2008,112,5.522,5022,7.8918,145000000,403449830,FALSE,en,Released,"Adventure, Action, Fantasy","United States of America, China, Germany"
+1233066,Manitou's Canoe,14-08-2025,89,6.564,204,1.3068,0,57840726,FALSE,de,Released,"Comedy, Western",Germany
+297761,Suicide Squad,03-08-2016,122,5.916,22632,12.0291,175000000,749200054,FALSE,en,Released,"Action, Adventure, Fantasy",United States of America
+1392469,Cocktail 2,19-06-2026,150,5.646,41,3.6583,15872640,12947333,FALSE,hi,Released,"Romance, Comedy",India
+516729,Paddington in Peru,08-11-2024,106,6.788,784,6.6615,90000000,211000000,FALSE,en,Released,"Adventure, Comedy, Family","United Kingdom, France"
+1016084,BlackBerry,13-02-2023,119,7.188,1038,4.0397,5000000,2600000,FALSE,en,Released,"Comedy, Drama, History","Canada, United States of America, Finland"
+347754,Curve,31-08-2015,86,5.766,566,2.0086,0,0,FALSE,en,Released,"Horror, Thriller","United States of America, Spain"
+384018,Fast & Furious Presents: Hobbs & Shaw,31-07-2019,137,6.8,8041,11.133,200000000,760098996,FALSE,en,Released,"Action, Adventure, Comedy",United States of America
+10771,The Tuxedo,27-09-2002,99,5.752,2280,5.2751,60000000,104400000,FALSE,en,Released,"Thriller, Action, Comedy, Science Fiction",United States of America
+388,Inside Man,17-03-2006,129,7.408,6684,7.795,45000000,186003591,FALSE,en,Released,"Crime, Drama, Thriller",United States of America
+1291712,The Tasters,27-03-2025,123,6.727,277,1.9073,0,945973,FALSE,de,Released,"Drama, History","Italy, Belgium, Switzerland"
+491418,Instant Family,13-11-2018,118,7.481,3360,5.3827,48000000,121000000,FALSE,en,Released,"Comedy, Drama",United States of America
+1045021,Thug Life,04-06-2025,165,5,30,1.5652,35000000,0,FALSE,ta,Released,"Action, Crime, Drama",India
+993710,Back in Action,15-01-2025,114,6.414,1629,4.8449,158900000,0,FALSE,en,Released,"Action, Comedy",United States of America
+1533898,Cristela Alonzo: Upper Classy,22-09-2025,63,6,7,0.8948,0,0,FALSE,en,Released,Comedy,United States of America
+1669281,Romanchakam,02-09-2026,140,5,1,1.6137,0,0,FALSE,te,Released,"Romance, Comedy, Drama",India
+336845,Cleveland Abduction,02-05-2015,88,7.281,454,2.6111,0,0,FALSE,en,Released,"Crime, TV Movie, Drama",United States of America
+325138,Dum Laga Ke Haisha,27-02-2015,111,7.2,152,1.3986,0,0,FALSE,hi,Released,"Comedy, Drama, Romance",India
+894758,18 Pages,23-12-2022,137,5.3,19,0.6278,0,0,FALSE,te,Released,Romance,India
+1819,"You, Me and Dupree",13-07-2006,108,5.62,1495,2.1767,54000000,130628903,FALSE,en,Released,"Comedy, Romance",United States of America
+583406,Judas and the Black Messiah,12-02-2021,125,7.28,1783,3.6584,26000000,6416063,FALSE,en,Released,"Drama, History","Canada, United States of America"
+945897,A Man of Action,30-11-2022,111,6.397,136,1.6162,0,0,FALSE,es,Released,"Drama, History",Spain
+271718,Trainwreck,17-07-2015,125,5.769,2797,5.5015,35000000,140795793,FALSE,en,Released,"Comedy, Romance",United States of America
+934632,Rebel Moon - Part Two: The Scargiver,19-04-2024,121,6.023,1639,6.1733,83000000,0,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+30943,The Deep End of the Ocean,12-03-1999,106,6.614,569,4.242,38000000,28121100,FALSE,en,Released,"Drama, Mystery",United States of America
+1480503,CoComelon: The Movie,04-02-2027,0,0,0,3.1005,0,0,FALSE,en,In Production,"Animation, Family, Adventure, Fantasy, Comedy","United Kingdom, United States of America, India"
+177677,Mission: Impossible - Rogue Nation,28-07-2015,131,7.2,10105,10.8747,150000000,682716636,FALSE,en,Released,"Action, Adventure","United States of America, China"
+1222248,Number 24,30-10-2024,112,7.13,393,2.0103,0,3301976,FALSE,no,Released,"War, History, Drama",Norway
+332979,Bleed for This,04-11-2016,116,6.801,860,2.2299,6000000,6174491,FALSE,en,Released,Drama,United States of America
+1239134,Bhooth Bangla,16-04-2026,163,5.574,74,4.5852,14000000,20000000,FALSE,hi,Released,"Horror, Comedy",India
+802065,F3: Fun and Frustration,27-05-2022,148,3.7,24,0.6727,7000000,16000000,FALSE,te,Released,"Comedy, Romance, Family",India
+6023,P.S. I Love You,15-11-2007,126,7.17,3575,4.4864,30000000,156835339,FALSE,en,Released,"Drama, Romance","United States of America, United Kingdom"
+9502,Kung Fu Panda,04-06-2008,90,7.345,13199,16.2196,130000000,632091832,FALSE,en,Released,"Action, Animation, Comedy, Family",United States of America
+979421,Mighty Little Bheem: I Love Taj Mahal,30-05-2022,21,0,0,0.638,0,0,FALSE,xx,Released,"Animation, Comedy",India
+1596335,The AI Doc: Or How I Became an Apocaloptimist,27-03-2026,105,6.9,42,3.3304,0,0,FALSE,en,Released,Documentary,"United States of America, Netherlands"
+23398,Alvin and the Chipmunks: The Squeakquel,21-12-2009,89,5.661,3223,7.1755,75000000,443140005,FALSE,en,Released,"Comedy, Family, Animation, Fantasy, Music",United States of America
+353577,Love at First Sight,15-09-2023,91,7.219,748,2.7345,0,0,FALSE,en,Released,"Romance, Drama",United States of America
+752623,The Lost City,23-03-2022,112,6.422,4209,6.3073,74000000,192907684,FALSE,en,Released,"Action, Adventure, Comedy",United States of America
+713854,Kappela,06-03-2020,110,6.3,24,0.273,0,0,FALSE,ml,Released,"Romance, Mystery",India
+5924,Papillon,16-12-1973,151,7.826,2232,5.4106,12000000,53267000,FALSE,en,Released,"Crime, Drama","United States of America, France"
+1303331,Dhamaal 4,10-07-2026,143,3.9,18,4.7959,21000000,0,FALSE,hi,Released,Comedy,India
+457799,"Extremely Wicked, Shockingly Evil and Vile",02-05-2019,111,7,3661,3.8152,0,0,FALSE,en,Released,"Drama, Crime",United States of America
+37786,Sex and the City 2,26-05-2010,146,6.023,1775,5.0676,100000000,290700000,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+901315,Mr. & Mrs. Mahi,31-05-2024,139,6,19,1.071,0,0,FALSE,hi,Released,"Drama, Romance",India
+495764,Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),05-02-2020,109,6.855,11111,9.6851,75000000,205537933,FALSE,en,Released,"Action, Crime",United States of America
+755566,Day Shift,05-08-2022,114,6.715,2339,5.0426,100000000,0,FALSE,en,Released,"Action, Horror, Comedy",United States of America
+9441,Stepmom,25-12-1998,125,7.151,1598,4.69,50000000,159710793,FALSE,en,Released,"Drama, Romance, Comedy",United States of America
+591101,Mardaani 2,12-12-2019,103,7.041,85,0.8368,2800000,8700000,FALSE,hi,Released,"Action, Crime, Thriller",India
+473033,Uncut Gems,13-12-2019,136,7.169,5704,6.5812,19000000,50023780,FALSE,en,Released,"Drama, Thriller, Crime",United States of America
+2758,Addams Family Values,19-11-1993,94,6.994,3479,7.0129,47000000,48919043,FALSE,en,Released,"Comedy, Family, Fantasy",United States of America
+12193,Four Christmases,26-11-2008,88,5.813,1304,3.8387,80000000,164112721,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+311324,The Great Wall,16-12-2016,103,6.042,5747,7.489,150000000,331957105,FALSE,en,Released,"Action, Adventure, Fantasy","China, United States of America"
+324857,Spider-Man: Into the Spider-Verse,06-12-2018,117,8.404,18258,27.5896,90000000,394884133,FALSE,en,Released,"Animation, Action, Adventure, Science Fiction",United States of America
+2898,As Good as It Gets,19-12-1997,139,7.4,4328,6.276,50000000,314178011,FALSE,en,Released,"Drama, Comedy, Romance",United States of America
+857655,The Beautiful Game,22-03-2024,125,6.3,187,2.0722,0,0,FALSE,en,Released,Drama,"United Kingdom, United States of America"
+242512,Ouija,24-10-2014,89,5.139,2867,4.6001,5000000,103687316,FALSE,en,Released,Horror,United States of America
+438808,White Boy Rick,14-09-2018,111,6.354,1252,2.2882,29000000,25957482,FALSE,en,Released,"Crime, Drama",United States of America
+338065,Dil Dhadakne Do,04-06-2015,170,6.875,176,1.4935,13000000,22000000,FALSE,hi,Released,"Drama, Family, Romance","India, Spain"
+1064356,All India Rank,23-02-2024,101,6.8,10,0.602,0,0,FALSE,hi,Released,"Drama, Comedy",India
+8998,Friends with Money,07-04-2006,88,5.143,621,2.118,6500000,13400000,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+479918,Qarib Qarib Singlle,10-11-2017,125,7,78,0.5939,0,0,FALSE,hi,Released,"Comedy, Drama, Romance",India
+338953,Fantastic Beasts: The Secrets of Dumbledore,06-04-2022,142,6.615,5357,9.9436,200000000,407200000,FALSE,en,Released,"Fantasy, Adventure","United Kingdom, United States of America"
+436270,Black Adam,19-10-2022,125,6.742,7400,10.7775,200000000,393452111,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+2270,Stardust,10-08-2007,127,7.297,4664,7.2297,70000000,137500000,FALSE,en,Released,"Adventure, Fantasy, Romance, Family","Iceland, United Kingdom, United States of America"
+1045644,Minions & More Volume 2,08-11-2022,54,7.4,158,4.153,0,0,FALSE,en,Released,"Comedy, Family, Animation",United States of America
+1256599,Jake Paul vs. Mike Tyson,15-11-2024,283,5.481,81,1.868,0,0,FALSE,en,Released,Action,United States of America
+1361024,Mongol,28-04-2023,156,5,3,0.7169,0,0,FALSE,mn,Released,"History, Drama, War, Action",Mongolia
+1218762,Jingle Bell Heist,25-11-2025,96,6.034,282,2.6205,0,0,FALSE,en,Released,"Romance, Crime, Comedy","United States of America, United Kingdom"
+8488,Hitch,11-02-2005,118,6.581,6449,6.2297,70000000,371600000,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+1171099,Maharaj,21-06-2024,132,6.75,70,1.6965,0,0,FALSE,hi,Released,"Drama, History",India
+260346,Taken 3,16-12-2014,109,6.268,6352,12.9119,48000000,325800000,FALSE,en,Released,"Thriller, Action","France, United States of America, Spain"
+609271,Under the Boardwalk,27-10-2023,87,7.3,136,1.899,0,0,FALSE,en,Released,"Adventure, Animation, Comedy, Family, Romance","United Kingdom, United States of America"
+122917,The Hobbit: The Battle of the Five Armies,10-12-2014,144,7.341,15993,23.432,250000000,956019788,FALSE,en,Released,"Action, Adventure, Fantasy","New Zealand, United States of America"
+324668,Jason Bourne,27-07-2016,123,6.388,6475,8.3006,120000000,415484914,FALSE,en,Released,"Action, Adventure, Thriller","China, United States of America"
+1074673,Irugapatru,06-10-2023,153,7.3,17,0.6229,0,0,FALSE,ta,Released,"Romance, Family, Drama",India
+1752355,Schumacher ’94 – The Birth of a Legend,02-10-2026,105,7.405,37,3.6267,0,0,FALSE,de,Released,Documentary,Germany
+10762,Without a Paddle,20-08-2004,95,5.664,753,2.1413,19000000,69600000,FALSE,en,Released,"Comedy, Action, Adventure, Mystery",United States of America
+1284041,The Last House,06-08-2026,110,6.743,1587,14.3644,0,0,FALSE,en,Released,"Horror, Science Fiction",United States of America
+1424217,Court: State vs. A Nobody,14-03-2025,149,7.4,42,1.4662,0,7817325,FALSE,te,Released,"Drama, Romance, Crime",India
+1584215,The Internship,13-01-2026,91,6.416,149,14.0025,0,0,FALSE,en,Released,Action,United States of America
+1383072,Mahavatar Narsimha,25-07-2025,131,7.4,62,1.7604,4700000,36000000,FALSE,kn,Released,"Animation, Action, Fantasy, Drama",India
+1150215,Squared Love Everlasting,28-03-2023,102,6.1,61,1.0307,0,0,FALSE,pl,Released,"Romance, Comedy",Poland
+134374,Pain & Gain,18-04-2013,130,6.299,4977,4.6499,25000000,87305549,FALSE,en,Released,"Comedy, Crime, Action",United States of America
+393345,Cult of Chucky,12-10-2017,91,5.84,1473,5.0864,6500000,2332018,FALSE,en,Released,Horror,"Canada, United States of America"
+659086,Sillu Karuppatti,26-12-2019,138,7,20,0.4784,0,0,FALSE,ta,Released,"Drama, Romance",India
+1033866,Urvasivo Rakshasivo,04-11-2022,144,5.6,6,0.5886,0,0,FALSE,te,Released,"Romance, Comedy",India
+338676,Extinction,07-08-2015,110,6.368,876,3.2766,7000000,2350695,FALSE,en,Released,"Horror, Science Fiction, Thriller","France, Hungary, Spain"
+1093971,Srikanth,10-05-2024,134,7.485,34,1.0623,4200000,7550000,FALSE,hi,Released,Drama,India
+500852,Miss Bala,25-01-2019,104,6.3,606,2.2411,15000000,15200000,FALSE,en,Released,Action,"Mexico, United States of America"
+109418,Grown Ups 2,11-07-2013,101,6.189,4881,7.9392,80000000,246984278,FALSE,en,Released,Comedy,United States of America
+1330021,Remarkably Bright Creatures,07-05-2026,114,8.333,1025,10.8104,0,0,FALSE,en,Released,"Drama, Mystery",United States of America
+27581,The Other Guys,06-08-2010,107,6.347,4786,5.9596,100000000,170432927,FALSE,en,Released,"Comedy, Action, Crime",United States of America
+14161,2012,10-10-2009,158,5.9,13177,11.3606,200000000,791217826,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+992328,Ranveer vs Wild with Bear Grylls,08-07-2022,70,5.1,14,0.8964,0,0,FALSE,en,Released,"Adventure, Family, TV Movie",India
+1121316,Where the Tracks End,26-05-2023,95,8,120,1.0339,0,0,FALSE,es,Released,"Drama, Comedy, Family",Mexico
+808,Shrek,18-05-2001,90,7.781,19602,24.3024,60000000,489676241,FALSE,en,Released,"Animation, Comedy, Fantasy, Adventure, Family",United States of America
+1272166,Ballad of a Small Player,15-10-2025,101,5.785,376,2.9062,0,0,FALSE,en,Released,"Crime, Drama","Germany, United Kingdom"
+1217602,London Calling,18-09-2025,114,6.417,145,2.3581,0,0,FALSE,en,Released,"Action, Crime, Comedy","South Africa, United States of America"
+168530,Ride Along,07-01-2014,99,6.266,2529,3.8211,25000000,153997819,FALSE,en,Released,"Action, Comedy",United States of America
+410113,The Loud House Movie,20-08-2021,83,7.206,216,3.9446,0,0,FALSE,en,Released,"Animation, Family, Comedy, Fantasy",United States of America
+659731,Varane Avashyamund,07-02-2020,145,6.6,41,1.093,587640,4139731,FALSE,ml,Released,"Comedy, Family, Romance",India
+2022,Mr. Deeds,28-06-2002,97,5.935,2657,5.435,50000000,171269565,FALSE,en,Released,"Comedy, Romance",United States of America
+11152,The Ruins,02-04-2008,91,5.967,1524,3.0282,8000000,22818256,FALSE,en,Released,Horror,"Germany, United States of America"
+1153576,Street Fighter,13-10-2026,120,6.269,245,80.4509,82000000,100752804,FALSE,en,Released,"Action, Comedy, Fantasy","Japan, United States of America"
+785539,Resort to Love,29-07-2021,101,7.117,437,1.7325,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+799676,Shyam Singha Roy,24-12-2021,157,6.685,54,1.0391,0,0,FALSE,te,Released,"Romance, Thriller, Drama",India
+9373,The Texas Chainsaw Massacre,17-10-2003,98,6.3,3073,6.4774,9500000,107385515,FALSE,en,Released,Horror,United States of America
+937278,A Man Called Otto,28-12-2022,126,7.742,3873,7.4179,50000000,113360085,FALSE,en,Released,"Comedy, Drama","Sweden, United States of America"
+785522,Skater Girl,11-06-2021,107,7.2,174,1.2836,0,0,FALSE,en,Released,"Drama, Family","India, United States of America"
+614934,Elvis,22-06-2022,159,7.436,4102,5.2195,85000000,288670284,FALSE,en,Released,"Music, History, Drama","Australia, United States of America"
+228194,The Hundred-Foot Journey,06-08-2014,122,7.265,1600,2.5978,22000000,89500000,FALSE,en,Released,"Drama, Comedy","India, United States of America, United Arab Emirates"
+769636,Code Name: Emperor,18-03-2022,105,5.811,185,1.4112,0,0,FALSE,es,Released,"Drama, Thriller","France, Spain"
+517909,The Laundromat,27-09-2019,96,6.013,1358,3.411,0,0,FALSE,en,Released,"Crime, Drama",United States of America
+873125,Robbing Mussolini,26-10-2022,99,5.6,267,1.1623,12000000,0,FALSE,it,Released,"Action, Crime, Comedy",Italy
+614917,King Richard,18-11-2021,144,7.59,2989,4.18,50000000,39400000,FALSE,en,Released,"Drama, History",United States of America
+960876,Dunki,21-12-2023,159,6.3,128,1.7476,14500000,15000000,FALSE,hi,Released,"Adventure, Comedy, Drama",India
+834654,Ante... Sundaraniki!,10-06-2022,173,7.038,52,1.5859,0,0,FALSE,te,Released,"Comedy, Romance, Family",India
+10625,Mean Girls,30-04-2004,97,7.229,9797,12.1926,17000000,130195052,FALSE,en,Released,"Drama, Comedy",United States of America
+756403,Riverdance: The Animated Adventure,28-05-2021,86,6,105,1.5401,0,0,FALSE,en,Released,"Animation, Fantasy, Music, Adventure, Comedy, Family","Canada, United Kingdom"
+65,8 Mile,08-11-2002,111,7.1,8080,8.1153,41000000,242875078,FALSE,en,Released,"Drama, Music","Germany, United States of America"
+878361,Big George Foreman,27-04-2023,129,7.638,392,2.5916,32000000,3800000,FALSE,en,Released,"History, Drama",United States of America
+1610413,One Last Adventure: The Making of Stranger Things 5,11-01-2026,123,7.2,100,2.5533,0,0,FALSE,en,Released,Documentary,United States of America
+245891,John Wick,16-10-2014,101,7.468,21632,14.4977,20000000,86085191,FALSE,en,Released,"Action, Thriller",United States of America
+569118,CBI 5: The Brain,01-05-2022,163,4.4,17,0.6543,0,0,FALSE,ml,Released,"Crime, Thriller",India
+413644,The Son of Bigfoot,26-07-2017,92,6.567,551,3.1476,30000000,46372519,FALSE,en,Released,"Family, Animation, Comedy, Adventure, Science Fiction","Belgium, France, United States of America"
+1235304,Colours of Time,22-05-2025,126,7.323,305,3.0774,0,10111905,FALSE,fr,Released,"History, Drama, Comedy, Romance","France, Belgium"
+1515729,Blast,28-05-2026,143,7.8,80,7.5063,0,798851,FALSE,ta,Released,"Action, Thriller",India
+987917,Old Dads,20-10-2023,102,6.196,506,2.5978,0,0,FALSE,en,Released,Comedy,United States of America
+119283,Parker,23-01-2013,118,6.101,3408,4.1721,35000000,46216641,FALSE,en,Released,"Action, Crime",United States of America
+395834,Wind River,03-08-2017,107,7.444,6069,6.7348,11000000,44998252,FALSE,en,Released,"Crime, Mystery, Thriller","France, United Kingdom, United States of America"
+416153,Arctic Dogs,01-11-2019,92,5.94,149,2.5518,0,11285154,FALSE,en,Released,"Animation, Adventure, Comedy","Canada, Italy, United Kingdom, United States of America"
+487297,What Men Want,08-02-2019,117,6.187,1635,3.0189,20000000,69766483,FALSE,en,Released,"Comedy, Romance",United States of America
+945836,Odum Kuthira Chadum Kuthira,28-08-2025,153,5.3,16,0.9045,0,0,FALSE,ml,Released,"Drama, Romance, Comedy",India
+77948,The Cold Light of Day,04-04-2012,93,5.4,1022,2.4452,20000000,16863583,FALSE,en,Released,"Action, Thriller, Mystery","Spain, United States of America"
+790493,Spy Kids: Armageddon,22-09-2023,94,5.9,190,2.6136,0,0,FALSE,en,Released,"Adventure, Action, Family, Science Fiction",United States of America
+950071,Jaane Jaan,21-09-2023,139,7.035,127,1.4866,0,0,FALSE,hi,Released,"Crime, Thriller, Drama",India
+661043,Malang,06-02-2020,135,7,69,0.9916,7907534,11136444,FALSE,hi,Released,"Romance, Action, Adventure, Crime, Thriller",India
+438631,Dune,15-09-2021,155,7.787,15974,41.6155,165000000,410668500,FALSE,en,Released,"Science Fiction, Adventure",United States of America
+930136,Krishna Vrinda Vihari,23-09-2022,139,5,15,0.6201,0,0,FALSE,te,Released,"Romance, Comedy",India
+862618,Kaapa,22-12-2022,133,4.7,13,1.0031,0,0,FALSE,ml,Released,"Crime, Action, Drama",India
+779782,The School for Good and Evil,19-10-2022,149,7.014,1444,4.888,0,0,FALSE,en,Released,"Fantasy, Comedy, Adventure",United States of America
+414906,The Batman,01-03-2022,177,7.675,12901,28.837,185000000,772775278,FALSE,en,Released,"Crime, Mystery, Thriller",United States of America
+390053,Crash Pad,27-10-2017,93,5.601,163,1.3974,0,0,FALSE,en,Released,Comedy,United States of America
+106646,The Wolf of Wall Street,25-12-2013,180,8.027,26945,24.6957,100000000,407039432,FALSE,en,Released,"Crime, Drama, Comedy",United States of America
+157336,Interstellar,04-11-2014,169,8.493,41913,57.9521,165000000,746606706,FALSE,en,Released,"Adventure, Drama, Science Fiction","United Kingdom, United States of America"
+520765,Go!,16-01-2020,110,6.8,337,1.0682,0,520191,FALSE,en,Released,Family,Australia
+1241983,Train Dreams,05-11-2025,102,7.327,1266,6.501,10000000,0,FALSE,en,Released,Drama,United States of America
+407436,Mowgli: Legend of the Jungle,25-11-2018,105,6.475,2671,4.7742,175000000,0,FALSE,en,Released,"Adventure, Drama","United Kingdom, United States of America"
+9472,DodgeBall: A True Underdog Story,18-06-2004,92,6.365,4023,5.2869,20000000,168423227,FALSE,en,Released,Comedy,"United States of America, Germany"
+1023165,Sesham Mike-il Fathima,17-11-2023,136,5.3,9,0.4311,0,0,FALSE,ml,Released,"Comedy, Drama",India
+468366,Maz Jobrani: Immigrant,01-08-2017,67,6,25,0.2297,0,0,FALSE,en,Released,Comedy,United States of America
+967847,Ghostbusters: Frozen Empire,20-03-2024,115,6.406,2382,8.7845,100000000,201967521,FALSE,en,Released,"Fantasy, Adventure, Comedy",United States of America
+1489543,G.D.N,07-08-2026,147,6.2,4,2.6155,0,60641,FALSE,ta,Released,Drama,India
+76341,Mad Max: Fury Road,13-05-2015,121,7.642,24962,20.0438,150000000,378858340,FALSE,en,Released,"Action, Adventure, Science Fiction","Australia, United States of America"
+511322,The Good Liar,08-11-2019,109,6.678,1319,2.2634,10000000,33856058,FALSE,en,Released,Crime,"Canada, United States of America"
+391713,Lady Bird,01-09-2017,94,7.2,9273,7.1297,10000000,79000000,FALSE,en,Released,"Drama, Comedy",United States of America
+618162,The Harder They Fall,22-10-2021,137,6.605,1275,5.1734,0,0,FALSE,en,Released,Western,United States of America
+49009,The Way Back,22-11-2010,133,7.01,1845,4.1589,30000000,24172201,FALSE,en,Released,"Drama, Adventure, History","Poland, United Arab Emirates, United States of America"
+882826,An Action Hero,02-12-2022,128,6.511,89,1.1937,0,0,FALSE,hi,Released,"Action, Thriller, Comedy","India, United Kingdom"
+862701,Ankahi Kahaniya,17-09-2021,110,5.8,15,0.4511,0,0,FALSE,hi,Released,"Drama, Romance",India
+888710,OMG 2,11-08-2023,155,7.323,93,1.3284,7500000,28000000,FALSE,hi,Released,"Comedy, Drama",India
+1072876,Self Reliance,03-01-2024,91,5.863,347,2.3284,70000000,0,FALSE,en,Released,"Comedy, Thriller",United States of America
+1234821,Jurassic World Rebirth,23-06-2025,134,6.24,3953,26.9853,180000000,869146189,FALSE,en,Released,"Science Fiction, Adventure, Action",United States of America
+982124,The Robber Hotzenplotz,06-10-2022,106,6.1,25,0.7839,0,0,FALSE,de,Released,"Family, Fantasy, Adventure","Germany, Switzerland"
+577922,Tenet,22-08-2020,150,7.2,11781,15.6691,205000000,365304105,FALSE,en,Released,"Action, Thriller, Science Fiction","United Kingdom, United States of America"
+1806735,Secret Origin of the Batwheels,05-11-2022,0,0,0,0.0604,0,0,FALSE,pt,Released,Unknown,Unknown
+864573,Kuttey,13-01-2023,112,5.9,23,0.8505,0,0,FALSE,hi,Released,"Comedy, Crime, Thriller",India
+455207,Crazy Rich Asians,15-08-2018,121,7.037,4109,6.5718,30000000,239343729,FALSE,en,Released,"Comedy, Romance","United States of America, Hong Kong"
+852096,We Have a Ghost,24-02-2023,127,6.418,741,3.5315,0,0,FALSE,en,Released,"Horror, Comedy",United States of America
+1093231,Mother of the Bride,08-05-2024,90,5.83,374,2.7371,0,0,FALSE,en,Released,"Romance, Comedy","Thailand, United States of America"
+2277,Bicentennial Man,17-12-1999,131,7.268,4130,4.6685,100000000,87423861,FALSE,en,Released,"Drama, Romance, Science Fiction","Germany, United States of America"
+1260643,Man on the Run,19-02-2026,115,7.462,39,2.0972,0,0,FALSE,en,Released,"Documentary, Music","United Kingdom, United States of America"
+1213777,Dhadak 2,01-08-2025,146,6.9,23,1.3326,0,0,FALSE,hi,Released,"Romance, Drama",India
+150859,Chhota Bheem and the Curse of Damyaan,18-05-2012,88,8.4,8,0.9009,0,0,FALSE,hi,Released,"Animation, Comedy, Fantasy",India
+685017,Stuck in the 90’s Episode -1: Zac Efron Sex Tape,01-01-2016,12,0,0,0.042,0,0,FALSE,en,Released,Unknown,United States of America
+830788,The Invitation,24-08-2022,105,5.98,1028,3.5451,10000000,33628000,FALSE,en,Released,"Horror, Thriller",United States of America
+889630,Mishan Impossible,01-04-2022,129,6.1,7,0.5642,0,0,FALSE,te,Released,"Thriller, Comedy",India
+409520,Lommbock,23-03-2017,102,6.475,139,0.6883,0,0,FALSE,de,Released,Comedy,Germany
+1415974,Raat Akeli Hai - The Bansal Murders,27-11-2025,136,6.2,33,0.9355,0,0,FALSE,hi,Released,"Thriller, Mystery, Crime, Drama",India
+1227739,Homebound,26-09-2025,122,7.709,74,1.5697,0,0,FALSE,hi,Released,Drama,"India, United States of America, France"
+1156649,Mountain Queen: The Summits of Lhakpa Sherpa,26-07-2024,104,7.681,36,1.4358,0,0,FALSE,en,Released,Documentary,United States of America
+1255187,Living with Leopards,09-05-2024,72,7.625,48,0.7571,0,0,FALSE,en,Released,Documentary,"Botswana, United Kingdom"
+994006,The Entitled,29-07-2022,90,4.9,13,0.5955,0,0,FALSE,tl,Released,"Comedy, Romance",Philippines
+6967,The White Masai,14-09-2005,131,6.3,73,1.5406,7000000,22632255,FALSE,de,Released,Drama,Germany
+829280,Enola Holmes 2,03-11-2022,131,7.384,3238,5.0999,0,0,FALSE,en,Released,"Adventure, Mystery, Crime",United States of America
+18785,The Hangover,02-06-2009,100,7.339,18757,15.4081,35000000,469310836,FALSE,en,Released,Comedy,United States of America
+1525484,Ek Chatur Naar,12-09-2025,134,7.6,23,0.7025,0,0,FALSE,hi,Released,"Drama, Comedy, Crime",India
+82702,How to Train Your Dragon 2,05-06-2014,102,7.683,10810,12.6575,145000000,621537519,FALSE,en,Released,"Fantasy, Action, Adventure, Animation, Family",United States of America
+244688,The Hungover Games,01-02-2014,86,4.06,554,1.2293,0,0,FALSE,en,Released,Comedy,United States of America
+1446616,Tu Yaa Main,11-02-2026,145,6.4,66,4.1319,0,0,FALSE,hi,Released,"Thriller, Romance",India
+232728,Takkar,13-07-1995,147,5,5,0.442,0,0,FALSE,hi,Released,"Action, Crime, Drama, Romance, Thriller",India
+695962,Bhool Bhulaiyaa 2,20-05-2022,143,6,105,1.3751,8400000,32000000,FALSE,hi,Released,"Horror, Comedy",India
+590223,Love and Monsters,16-10-2020,109,7.261,4685,5.3037,30000000,1122066,FALSE,en,Released,"Adventure, Comedy, Fantasy",United States of America
+668461,Slumberland,18-11-2022,117,7.243,1001,3.9021,35000000,0,FALSE,en,Released,"Adventure, Comedy, Family, Fantasy",United States of America
+509,Notting Hill,21-05-1999,124,7.26,6992,7.6753,42000000,363889678,FALSE,en,Released,"Romance, Comedy","United Kingdom, United States of America"
+250124,The Diary of a Teenage Girl,07-08-2015,102,6.562,816,2.5549,2000000,1477002,FALSE,en,Released,"Drama, Romance, Comedy",United States of America
+89492,This Is 40,20-12-2012,134,5.904,2432,2.9528,35000000,88200000,FALSE,en,Released,Comedy,United States of America
+1504358,Don't Say Good Luck,13-08-2026,96,7.2,160,7.2759,0,0,FALSE,en,Released,"Comedy, Music, Drama",United States of America
+10555,Shark Tale,20-09-2004,90,6.048,6902,8.1594,75000000,367300000,FALSE,en,Released,"Animation, Action, Comedy, Family",United States of America
+62206,30 Minutes or Less,11-08-2011,83,5.773,1914,3.6864,28000000,40500000,FALSE,en,Released,"Action, Adventure, Comedy",United States of America
+951,Kindergarten Cop,21-12-1990,111,6.14,2962,3.3531,15000000,201957688,FALSE,en,Released,Comedy,United States of America
+505600,Booksmart,24-05-2019,102,6.985,2973,3.9613,6000000,24849029,FALSE,en,Released,Comedy,United States of America
+1727563,Ohh My Dog,07-08-2026,150,7.9,4,1.1628,0,0,FALSE,hi,Released,"Drama, Family",India
+130953,Kath & Kimderella,06-09-2012,86,5.4,17,0.639,0,0,FALSE,en,Released,Comedy,Australia
+856117,Beckenrand Sheriff,09-09-2021,114,6.7,57,0.6104,0,0,FALSE,de,Released,Comedy,Germany
+1187619,Shaitaan,08-03-2024,132,6.201,117,1.2784,7800000,9600000,FALSE,hi,Released,"Thriller, Horror",India
+1363988,Maa Behen,04-06-2026,127,4.5,2,1.1164,0,0,FALSE,hi,Released,"Comedy, Drama, Thriller",India
+915885,All for Ella,08-09-2022,100,5.8,23,0.436,0,0,FALSE,de,Released,"Music, Drama, Romance, Comedy",Germany
+801688,Kalki 2898-AD,26-06-2024,176,6.442,214,3.9083,75000000,141000000,FALSE,te,Released,"Drama, Action, Fantasy, Science Fiction",India
+596161,Let Him Go,05-11-2020,114,6.823,871,2.681,21000000,7997460,FALSE,en,Released,"Thriller, Crime, Western","Canada, United States of America"
+1194915,Saripodhaa Sanivaaram,29-08-2024,172,6.66,50,1.0848,6503911,11825293,FALSE,te,Released,"Action, Thriller",India
+1060046,HIT: The Third Case,30-04-2025,157,6.7,70,1.9649,7700000,14000000,FALSE,te,Released,"Crime, Thriller, Action",India
+536437,Hypnotic,11-05-2023,93,6.179,1595,4.0913,70000000,16014123,FALSE,en,Released,"Mystery, Science Fiction, Thriller","United Kingdom, United States of America"
+571891,Pokémon the Movie: Mewtwo Strikes Back - Evolution,12-07-2019,98,6.761,585,4.1034,0,26654184,FALSE,ja,Released,"Animation, Adventure, Fantasy, Action, Family",Japan
+10527,Madagascar: Escape 2 Africa,30-10-2008,89,6.538,7705,11.6392,150000000,603900354,FALSE,en,Released,"Adventure, Animation, Comedy, Family",United States of America
+601337,83,23-12-2021,160,7.191,76,1.3613,36786988,25452983,FALSE,hi,Released,"Drama, History",India
+14071,Dostana,13-11-2008,141,6.158,177,0.9282,10000000,20000000,FALSE,hi,Released,"Drama, Comedy, Romance",India
+339380,On the Basis of Sex,25-12-2018,120,7.323,1157,2.7798,20000000,38755968,FALSE,en,Released,"Drama, History",United States of America
+934761,A Perfect Pairing,19-05-2022,101,6.804,623,1.4166,0,0,FALSE,en,Released,"Comedy, Romance","Australia, United States of America"
+254128,San Andreas,27-05-2015,114,6.262,9354,9.4929,110000000,473990832,FALSE,en,Released,"Action, Drama, Thriller","Canada, United States of America, Australia"
+449562,The Hustle,09-05-2019,94,6.186,2786,4.4624,21000000,97400000,FALSE,en,Released,"Comedy, Crime","Spain, United States of America"
+1509599,Gatta Kusthi 2,03-07-2026,153,5.409,11,3.3389,0,0,FALSE,ta,Released,"Comedy, Drama",India
+1051023,Murder Mubarak,15-03-2024,142,6.5,66,1.0706,0,0,FALSE,hi,Released,"Comedy, Crime, Thriller",India
+109414,This Is the End,12-06-2013,106,6.254,7159,6.058,32000000,126041322,FALSE,en,Released,"Action, Comedy",United States of America
+783461,Looop Lapeta,04-02-2022,131,6.1,70,1.1775,69000000,0,FALSE,hi,Released,"Action, Comedy, Crime",India
+1154276,Asvins,18-07-2020,20,0,0,0.1684,0,0,FALSE,en,Released,Horror,India
+739405,Operation Fortune: Ruse de Guerre,04-01-2023,114,6.462,2119,6.1803,50000000,48983306,FALSE,en,Released,"Action, Thriller","United Kingdom, United States of America"
+11631,Mamma Mia!,03-07-2008,108,6.956,7233,7.3751,52000000,609841637,FALSE,en,Released,"Comedy, Romance","Germany, United Kingdom, United States of America"
+70160,The Hunger Games,12-03-2012,142,7.227,24026,29.5565,75000000,694000000,FALSE,en,Released,"Science Fiction, Adventure, Action, Thriller",United States of America
+594767,Shazam! Fury of the Gods,15-03-2023,130,6.374,3869,9.223,110000000,134221819,FALSE,en,Released,"Comedy, Action, Fantasy",United States of America
+418896,The Dreamseller,08-12-2016,96,6.7,130,1.284,0,0,FALSE,pt,Released,Drama,Brazil
+1202033,Enola Holmes 3,30-06-2026,109,6.61,772,8.6685,0,0,FALSE,en,Released,"Adventure, Crime, Mystery",United States of America
+13466,October Sky,19-02-1999,107,7.676,1532,3.8556,25000000,34698685,FALSE,en,Released,"Drama, History, Family",United States of America
+402900,Ocean's Eight,07-06-2018,111,6.94,9095,8.009,70000000,297718711,FALSE,en,Released,"Crime, Comedy, Action",United States of America
+961769,Catering Christmas,29-10-2022,85,6.279,157,1.8229,0,0,FALSE,en,Released,"TV Movie, Comedy, Romance","Canada, United States of America"
+974036,Ordinary Angels,22-02-2024,118,7.657,453,4.4838,13000000,20571534,FALSE,en,Released,Drama,United States of America
+1427838,The Holy Grill,15-01-2026,0,6.483,89,2.5532,0,21927663,FALSE,de,Released,"Comedy, Drama",Germany
+560362,Rattlesnake,25-10-2019,85,5.25,474,1.3916,0,0,FALSE,en,Released,"Thriller, Drama, Mystery, Horror",United States of America
+432787,Fun Mom Dinner,04-08-2017,81,5.7,237,1.3324,0,0,FALSE,en,Released,Comedy,United States of America
+926393,The Equalizer 3,30-08-2023,109,7.283,4038,9.718,70000000,191067560,FALSE,en,Released,"Action, Thriller, Crime","Italy, United States of America"
+505225,The Last Thing He Wanted,14-02-2020,116,4.847,553,2.7523,0,0,FALSE,en,Released,"Drama, Thriller","United Kingdom, United States of America"
+1241921,A Big Bold Beautiful Journey,17-09-2025,109,6.15,457,4.2314,45000000,22393413,FALSE,en,Released,"Romance, Fantasy, Drama","United States of America, Ireland"
+934772,Ranga Ranga Vaibhavanga,02-09-2022,122,4.3,20,0.5988,0,0,FALSE,te,Released,"Romance, Comedy, Drama",India
+949229,Leo,18-09-2023,163,6.8,157,2.5059,42219285,71772785,FALSE,ta,Released,"Action, Crime, Thriller",India
+117251,White House Down,27-06-2013,131,6.468,5296,5.5476,150000000,205366737,FALSE,en,Released,"Action, Drama, Thriller","United States of America, Canada"
+1824,50 First Dates,13-02-2004,99,6.884,8032,7.7751,75000000,196482882,FALSE,en,Released,"Comedy, Romance",United States of America
+983105,The Year I Started Masturbating,21-10-2022,98,5.819,152,1.9121,0,0,FALSE,sv,Released,"Comedy, Drama, Romance",Sweden
+638449,The Last Letter from Your Lover,23-07-2021,110,7.311,691,4.8177,0,1451974,FALSE,en,Released,"Drama, Romance","Canada, United Kingdom"
+1215278,Hell Camp: Teen Nightmare,27-12-2023,90,5.8,61,0.7666,0,0,FALSE,en,Released,Documentary,"United Kingdom, United States of America"
+1812403,Tih Minh: Episode 5 - At the Asylum,07-03-1919,27,0,0,0.5555,0,0,FALSE,fr,Released,"Adventure, Crime",France
+454983,The Kissing Booth,11-05-2018,105,7.15,7546,5.1865,0,0,FALSE,en,Released,"Romance, Comedy",United Kingdom
+657995,Padavettu,21-10-2022,142,6.5,12,0.5005,0,0,FALSE,ml,Released,"Drama, Action",India
+9614,Happy Gilmore,16-02-1996,92,6.679,3556,5.6426,12000000,41422354,FALSE,en,Released,Comedy,United States of America
+50546,Just Go with It,10-02-2011,117,6.7,6319,8.6564,80000000,214945591,FALSE,en,Released,"Comedy, Romance",United States of America
+1281091,Officer on Duty,20-02-2025,134,7,47,1.6603,0,0,FALSE,ml,Released,"Crime, Thriller",India
+823464,Godzilla x Kong: The New Empire,27-03-2024,115,7.023,4972,26.6745,150000000,571750016,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+9315,Flightplan,22-09-2005,98,6.441,3115,3.7447,55000000,223387299,FALSE,en,Released,"Thriller, Drama, Mystery",United States of America
+290859,Terminator: Dark Fate,23-10-2019,128,6.411,5974,9.4709,185000000,261119292,FALSE,en,Released,"Science Fiction, Action, Adventure, Thriller",United States of America
+317560,Carrie Pilby,31-03-2017,98,6.805,454,1.2358,0,28430,FALSE,en,Released,"Comedy, Drama",United States of America
+429617,Spider-Man: Far From Home,28-06-2019,129,7.385,17912,20.1772,160000000,1132723226,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+653851,Devotion,23-11-2022,139,7,879,3.1972,90000000,21768133,FALSE,en,Released,"War, Drama, History",United States of America
+154366,Husbands in Goa,21-09-2012,150,4.3,11,0.585,500000,1550000,FALSE,ml,Released,Comedy,India
+98,Gladiator,04-05-2000,155,8.234,21879,24.6975,103000000,465516248,FALSE,en,Released,"Action, Drama, Adventure","United Kingdom, United States of America"
+436969,The Suicide Squad,28-07-2021,132,7.433,10097,14.4706,185000000,168717425,FALSE,en,Released,"Action, Comedy, Adventure",United States of America
+11678,Vertical Limit,08-12-2000,124,6,1244,4.0161,75000000,215663859,FALSE,en,Released,"Adventure, Action, Thriller","Germany, United States of America"
+718930,Bullet Train,03-08-2022,126,7.402,8174,14.9047,90000000,239268602,FALSE,en,Released,"Action, Comedy, Thriller",United States of America
+888268,Anek,27-05-2022,146,6.167,30,1.1278,0,0,FALSE,hi,Released,"Action, Thriller",India
+1563109,Greater Kalesh,17-10-2025,52,5.3,3,0.37,0,0,FALSE,hi,Released,"Drama, Family",India
+1126844,The Wonder Weeks,09-06-2023,110,5.7,39,0.7171,0,0,FALSE,nl,Released,"Comedy, Drama",Netherlands
+1339485,The Killer Goldfish,02-05-2025,94,6.3,3,0.821,0,0,FALSE,ja,Released,"Horror, Comedy",Japan
+298,Ocean's Thirteen,05-06-2007,122,6.736,7206,7.3141,85000000,311312624,FALSE,en,Released,"Crime, Thriller",United States of America
+910784,Thangalaan,15-08-2024,156,7,23,0.8311,0,0,FALSE,ta,Released,"Adventure, Action, Fantasy, History",India
+441071,Naam Shabana,31-03-2017,147,5.7,64,0.871,0,0,FALSE,hi,Released,Thriller,India
+778625,Doctor G,14-10-2022,124,6.328,64,1.1394,0,0,FALSE,hi,Released,"Comedy, Drama",India
+499701,Dora and the Lost City of Gold,08-08-2019,102,6.605,1886,5.8065,49000000,120600000,FALSE,en,Released,"Family, Comedy, Adventure",United States of America
+371461,Halal Love,07-07-2016,95,5.5,12,0.408,0,0,FALSE,ar,Released,"Romance, Comedy, Drama","Lebanon, Germany"
+646380,Don't Look Up,08-12-2021,138,7.05,9900,10.4343,75000000,791863,FALSE,en,Released,"Comedy, Science Fiction, Drama",United States of America
+1195430,Deva,31-01-2025,155,6.2,72,1.9134,5882000,6705000,FALSE,hi,Released,"Action, Thriller, Mystery, Crime",India
+1382511,Maybe Baby 2,21-11-2024,104,6.897,39,0.7224,0,0,FALSE,da,Released,Comedy,Denmark
+946025,Kathal,19-05-2023,115,6.291,55,0.8996,0,0,FALSE,hi,Released,"Comedy, Drama",India
+1492640,UNABOMBER,25-09-2026,101,6.567,599,17.3039,0,0,FALSE,en,Released,"Thriller, Drama, Crime",United States of America
+8835,Legally Blonde,13-07-2001,96,6.8,4806,8.1152,18000000,141778365,FALSE,en,Released,Comedy,United States of America
+772,Home Alone 2: Lost in New York,15-11-1992,120,6.799,11070,30.8237,18000000,358994850,FALSE,en,Released,"Comedy, Family, Adventure",United States of America
+807024,Mad Dog,04-10-2021,101,6.3,81,0.9396,0,0,FALSE,it,Released,"Thriller, Drama",Italy
+1213898,Border 2,23-01-2026,201,7.5,38,4.726,33000000,21000000,FALSE,hi,Released,"Action, Drama, War",India
+54445,S.W.A.T.: Firefight,01-03-2011,89,5.7,422,2.8142,8000000,0,FALSE,en,Released,"Action, Crime, Thriller",United States of America
+812583,Wake Up Dead Man: A Knives Out Mystery,26-11-2025,145,7.209,3100,13.0851,210000000,4000000,FALSE,en,Released,"Thriller, Mystery, Comedy",United States of America
+38575,The Karate Kid,10-06-2010,140,6.566,6803,10.1152,40000000,359126022,FALSE,en,Released,"Action, Adventure, Drama, Family","China, Hong Kong, United States of America"
+661374,Glass Onion: A Knives Out Mystery,23-11-2022,140,7.015,7404,10.2886,40000000,15000000,FALSE,en,Released,"Comedy, Crime, Mystery",United States of America
+198184,Chappie,04-03-2015,120,6.795,8788,8.8928,49000000,104399548,FALSE,en,Released,"Crime, Action, Science Fiction","United States of America, Mexico, South Africa"
+319570,Shehzada,08-09-1972,152,9,1,0.5028,0,0,FALSE,hi,Released,Drama,India
+1062722,Frankenstein,17-10-2025,150,7.6,4080,17.341,120000000,480678,FALSE,en,Released,"Drama, Fantasy, Horror","United States of America, Canada"
+160588,Blue Jasmine,01-08-2013,99,6.979,3773,3.6696,18000000,99104804,FALSE,en,Released,Drama,United States of America
+137,Groundhog Day,11-02-1993,101,7.638,9359,10.3418,14600000,71108778,FALSE,en,Released,"Romance, Fantasy, Comedy",United States of America
+611359,Tu Jhoothi Main Makkaar,08-03-2023,164,6.3,227,1.2124,24000000,3366098,FALSE,hi,Released,"Comedy, Romance, Family","India, Mauritius, Spain"
+777443,The Electric State,24-02-2025,125,6.465,1886,6.0074,320000000,0,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+14395,Kabhi Alvida Naa Kehna,11-08-2006,193,6.486,249,1.0147,7400000,17000000,FALSE,hi,Released,"Drama, Romance",India
+424783,Bumblebee,22-11-2018,114,6.73,6948,7.4254,135000000,467989645,FALSE,en,Released,"Action, Adventure, Science Fiction","China, United States of America"
+582596,The Wrong Missy,13-05-2020,90,6.122,1331,2.604,0,0,FALSE,en,Released,"Comedy, Romance",United States of America
+163,Ocean's Twelve,09-12-2004,125,6.571,8267,8.4571,110000000,362744280,FALSE,en,Released,"Thriller, Crime",United States of America
+9437,Kiss the Girls,29-09-1997,115,6.549,2009,4.5367,27000000,60527873,FALSE,en,Released,"Thriller, Crime, Mystery",United States of America
+58574,Sherlock Holmes: A Game of Shadows,22-11-2011,129,7.146,11292,7.0329,125000000,334615000,FALSE,en,Released,"Action, Adventure, Mystery",United States of America
+1757174,The Christmas Switch,12-11-2026,103,6.603,39,43.7475,0,0,FALSE,sv,Released,"Romance, Comedy",Sweden
+944129,"Mysterious World, Episode 1: Love Never Dies",09-09-2006,60,0,0,0.6171,0,0,FALSE,vi,Released,Horror,Vietnam
+896828,Padmini,07-07-2023,120,6.3,15,0.4839,0,0,FALSE,ml,Released,"Romance, Comedy, Drama",India
+351286,Jurassic World: Fallen Kingdom,06-06-2018,129,6.519,13164,11.9158,170000000,1310469037,FALSE,en,Released,"Adventure, Science Fiction, Thriller",United States of America
+339403,Baby Driver,28-06-2017,113,7.443,17433,11.2532,34000000,226945087,FALSE,en,Released,"Action, Crime","United Kingdom, United States of America"
+980599,Bhool Bhulaiyaa 3,01-11-2024,158,5.44,50,1.0546,17600000,45700000,FALSE,hi,Released,"Horror, Comedy",India
+614911,The Midnight Sky,10-12-2020,118,5.727,2115,3.1195,0,70018,FALSE,en,Released,"Science Fiction, Drama",United States of America
+579496,Call Jane,27-10-2022,121,6.509,211,1.8483,0,0,FALSE,en,Released,"Drama, History","United Kingdom, United States of America"
+873127,Under the Amalfi Sun,13-07-2022,90,5.8,159,1.128,0,0,FALSE,it,Released,"Romance, Comedy",Italy
+503616,Second Act,22-11-2018,103,6.3,1274,2.2134,16000000,72282227,FALSE,en,Released,"Romance, Comedy","United States of America, China"
+322240,Nine Lives,03-08-2016,87,5.85,1177,2.382,30000000,57814445,FALSE,en,Released,"Fantasy, Comedy, Family","China, France"
+10761,Made of Honor,30-04-2008,101,6.456,1873,3.0577,40000000,106407672,FALSE,en,Released,"Comedy, Romance",United States of America
+1119774,Chantal in Fairyland,28-03-2024,118,5.649,104,1.7118,0,27571366,FALSE,de,Released,"Comedy, Fantasy",Germany
+524047,Greenland,29-07-2020,120,7.112,5646,10.555,34000000,52300000,FALSE,en,Released,"Thriller, Action, Science Fiction","United Kingdom, United States of America"
+1268,Mr. Bean's Holiday,22-03-2007,90,6.406,3266,5.7042,25000000,232225908,FALSE,en,Released,"Family, Comedy","United Kingdom, United States of America, France"
+107,Snatch,01-09-2000,103,7.83,10475,10.5166,100000000,83557872,FALSE,en,Released,"Crime, Comedy",United Kingdom
+1252470,Sikandar Ka Muqaddar,29-11-2024,143,5.708,60,0.9046,0,0,FALSE,hi,Released,"Thriller, Crime, Mystery",India
+1131409,Mission Raniganj,06-10-2023,134,6.5,26,0.7399,0,0,FALSE,hi,Released,"Drama, Action, Thriller",India
+87428,That's My Boy,14-06-2012,116,5.822,2235,4.7435,70000000,57719093,FALSE,en,Released,Comedy,United States of America
+1509871,She Said Maybe,18-09-2025,108,5.968,63,1.345,0,0,FALSE,de,Released,"Comedy, Romance, Drama","Germany, Turkey"
+75780,Jack Reacher,20-12-2012,130,6.683,8010,9.8199,60000000,218300000,FALSE,en,Released,"Crime, Drama, Thriller, Action",United States of America
+503129,Student of the Year 2,10-05-2019,146,4.1,89,1.5549,0,1635907,FALSE,hi,Released,"Romance, Comedy, Drama",India
+376969,Fucking Berlin,01-06-2016,94,5.74,121,1.0506,0,0,FALSE,de,Released,"Drama, Romance",Germany
+1451944,Lust Stories 3,18-09-2026,165,6,13,7.3731,0,0,FALSE,hi,Released,"Romance, Drama",India
+318121,The Fundamentals of Caring,16-06-2016,97,7.277,2391,2.6312,0,0,FALSE,en,Released,"Comedy, Drama",United States of America
+1451344,Husbands in Action,15-06-2026,110,7.3,141,4.7011,0,0,FALSE,ko,Released,"Comedy, Action, Crime",South Korea
+792358,Jana Gana Mana,28-04-2022,162,7.39,82,2.0232,0,0,FALSE,ml,Released,"Crime, Thriller, Drama",India
+774806,Toolsidas Junior,04-03-2022,130,7.1,15,0.868,0,0,FALSE,hi,Released,"Drama, Family",India
+415140,Spring: Episode 2 - On the Ponds / The Love Conductor,20-06-1909,1,6.1,5,0.4988,0,0,FALSE,fr,Released,Fantasy,France
+330,The Lost World: Jurassic Park,23-05-1997,129,6.566,9615,0.6173,73000000,618638999,FALSE,en,Released,"Adventure, Action, Science Fiction",United States of America
+8914,Deep Blue Sea,28-07-1999,105,6.003,2795,4.9312,60000000,164648231,FALSE,en,Released,"Action, Horror, Science Fiction","Australia, United States of America"
+1146302,Sly,16-09-2023,97,7.206,248,2.5541,0,0,FALSE,en,Released,Documentary,United States of America
+618907,Raangi,30-12-2022,121,3.1,8,0.6202,0,0,FALSE,ta,Released,"Action, Thriller",India
+324852,Despicable Me 3,15-06-2017,90,6.466,7878,7.4957,80000000,1034800131,FALSE,en,Released,"Action, Animation, Comedy, Family, Adventure",United States of America
+185008,Yeh Jawaani Hai Deewani,31-05-2013,160,7.306,327,2.1923,7700000,46000000,FALSE,hi,Released,"Romance, Comedy",India
+1187054,Sajini Shinde Ka Viral Video,27-10-2023,114,6.5,21,0.7719,0,0,FALSE,hi,Released,"Mystery, Thriller",India
+1074048,Revolver Rita,28-11-2025,140,6.2,8,0.9852,0,0,FALSE,ta,Released,"Comedy, Action, Crime",India
+82679,Fun Size,24-10-2012,87,5.6,457,1.6284,14000000,11417362,FALSE,en,Released,Comedy,United States of America
+518452,Like Father,03-08-2018,103,6.195,723,1.3347,0,0,FALSE,en,Released,Drama,United States of America
+1073040,Story of..Spice,01-01-2016,0,0,0,0.058,0,0,FALSE,en,Released,Documentary,Unknown
+1139829,Orion and the Dark,01-02-2024,90,6.48,702,4.2305,0,0,FALSE,en,Released,"Animation, Family, Comedy, Fantasy, Adventure",United States of America
+800158,The Killer,25-10-2023,118,6.581,3115,7.371,175000000,362113,FALSE,en,Released,"Crime, Thriller",United States of America
+6877,Failure to Launch,10-03-2006,97,5.854,1881,3.5768,50000000,130224158,FALSE,en,Released,"Romance, Comedy",United States of America
+8321,In Bruges,08-02-2008,108,7.502,6101,6.8496,15000000,34533783,FALSE,en,Released,"Comedy, Drama, Crime","United Kingdom, United States of America"
+5176,3:10 to Yuma,06-09-2007,122,7.24,4264,5.3269,55000000,70000000,FALSE,en,Released,Western,United States of America
+347183,Haikyu!! the Movie: The End and the Beginning,03-07-2015,89,8.4,47,1.9946,0,0,FALSE,ja,Released,"Animation, Drama",Japan
+1443762,The Big Fake,19-10-2025,110,6.633,255,2.6111,0,0,FALSE,it,Released,"Thriller, Crime, Drama",Italy
+9493,Twins,09-12-1988,107,6.062,2666,5.8887,15000000,216614388,FALSE,en,Released,Comedy,United States of America
+636565,Rose Island,09-12-2020,120,7.033,1429,1.7938,8000000,0,FALSE,it,Released,"Comedy, Adventure",Italy
+10661,You Don't Mess with the Zohan,05-06-2008,113,5.725,4235,5.615,90000000,204313400,FALSE,en,Released,"Comedy, Action",United States of America
+19724,Imagine That,19-06-2009,107,5.981,617,2.4356,55000000,23000000,FALSE,en,Released,"Family, Comedy, Fantasy",United States of America
+885184,Dasara,30-03-2023,159,6.4,36,0.9818,0,0,FALSE,te,Released,"Action, Thriller",India
+736790,Chupa,07-04-2023,98,6.263,390,2.3916,0,0,FALSE,en,Released,"Adventure, Fantasy, Family","Mexico, United States of America"
+939475,Too Old for Fairy Tales,18-03-2022,103,6.328,90,1.0289,0,1223135,FALSE,pl,Released,"Family, Comedy",Poland
+26815,Rocket Singh: Salesman of the Year,10-12-2009,156,6.875,136,1.6113,1250000,0,FALSE,hi,Released,"Drama, Comedy, Romance",India
+1364082,Hijack '93,24-10-2024,86,5.6,39,0.7765,0,0,FALSE,en,Released,"Thriller, Drama",Nigeria
+1264800,Savi,31-05-2024,123,6.9,23,0.4717,0,0,FALSE,hi,Released,"Action, Thriller",India
+796499,Army of Thieves,27-10-2021,128,6.79,2405,4.7261,30000000,46900000,FALSE,en,Released,"Action, Crime, Comedy","Germany, United States of America"
+555877,Immenhof - The Adventure of a Summer,17-01-2019,105,6.7,31,0.6538,0,0,FALSE,de,Released,"Family, Drama","Belgium, Germany"
+166428,How to Train Your Dragon: The Hidden World,03-01-2019,104,7.747,7376,10.6966,129000000,539987993,FALSE,en,Released,"Animation, Family, Adventure",United States of America
+744676,Ginny Weds Sunny,09-10-2020,125,5.987,38,1.0235,0,0,FALSE,hi,Released,"Romance, Comedy, Drama, Family",India
+1214488,Skywalkers: A Love Story,12-07-2024,101,7.131,88,1.2003,0,0,FALSE,en,Released,Documentary,United States of America
+968051,The Nun II,06-09-2023,110,6.611,2639,8.515,38500000,269670590,FALSE,en,Released,Horror,United States of America
+55680,The Craigslist Killer,03-01-2011,95,5.139,115,1.7275,0,0,FALSE,en,Released,"Drama, Thriller",United States of America
+121927,Get Mean,21-12-1975,84,4.1,19,0.4679,0,0,FALSE,en,Released,Western,"United States of America, Italy"
+436387,Cut Off,11-10-2018,132,6.589,330,1.293,0,1228051,FALSE,de,Released,"Thriller, Crime, Horror, Mystery",Germany
+941066,Blippi: The Musical,22-02-2022,60,7.3,3,0.3918,0,0,FALSE,en,Released,"Adventure, Music",Unknown
+1168190,The Wrecking Crew,28-01-2026,125,7.074,1357,19.2332,78500000,89000000,FALSE,en,Released,"Action, Comedy, Crime, Mystery","United States of America, Canada"
+353081,Mission: Impossible - Fallout,25-07-2018,147,7.453,9564,11.3487,178000000,824171374,FALSE,en,Released,"Action, Adventure",United States of America
+644092,Finding ʻOhana,29-01-2021,123,6.22,461,1.8898,0,0,FALSE,en,Released,"Adventure, Action, Comedy, Family",United States of America
+879,Hook,10-04-1991,142,6.843,5964,8.614,70000000,300854823,FALSE,en,Released,"Adventure, Fantasy, Comedy, Family",United States of America
+809,Shrek 2,19-05-2004,92,7.333,13983,15.6069,150000000,932542741,FALSE,en,Released,"Animation, Comedy, Family, Fantasy, Romance",United States of America
+479455,Men in Black: International,12-06-2019,115,5.894,5607,7.2909,110000000,253890701,FALSE,en,Released,"Comedy, Science Fiction, Action, Adventure","China, United States of America"
+376660,The Edge of Seventeen,18-11-2016,105,7.148,4365,4.7064,9000000,18803648,FALSE,en,Released,"Comedy, Drama","United States of America, China"
+1272149,Bridget Jones: Mad About the Boy,12-02-2025,124,6.328,609,3.7922,50000000,140431671,FALSE,en,Released,"Romance, Comedy, Drama","United States of America, United Kingdom, France"
+609096,Viraata Parvam,17-06-2022,150,5.4,11,0.4886,0,0,FALSE,te,Released,"Drama, Romance",India
+1390575,Nukkad Naatak,27-02-2026,107,10,1,1.042,0,0,FALSE,hi,Released,Drama,India
+805327,Look Both Ways,16-08-2022,110,6.8,748,2.2554,0,0,FALSE,en,Released,"Romance, Drama, Comedy",United States of America
+955916,Lift,10-01-2024,107,6.427,1535,4.7085,0,0,FALSE,en,Released,"Action, Comedy, Crime",United States of America
+116149,Paddington,23-11-2014,95,7.126,4450,7.9186,55000000,333960862,FALSE,en,Released,"Comedy, Adventure, Family","France, United Kingdom"
+1045385,Miss. Shetty Mr. Polishetty,07-09-2023,147,6.208,36,0.9222,0,0,FALSE,te,Released,"Comedy, Drama, Romance, Thriller",India
+299687,The 5th Wave,14-01-2016,112,5.9,6222,6.1562,38000000,109906372,FALSE,en,Released,"Science Fiction, Adventure, Action",United States of America
+1507191,Dusty Slay: Wet Heat,29-07-2025,70,5.9,8,0.6276,0,0,FALSE,en,Released,Comedy,United States of America
+1019638,Faraaz,03-02-2023,112,4.7,10,0.5158,0,0,FALSE,hi,Released,"Action, Thriller",India
+1464795,Daadi Ki Shaadi,08-05-2026,150,4.75,8,1.4669,0,0,FALSE,hi,Released,"Comedy, Drama, Family",India
+259316,Fantastic Beasts and Where to Find Them,16-11-2016,133,7.305,20172,12.5185,180000000,809342332,FALSE,en,Released,"Fantasy, Adventure","United Kingdom, United States of America"
+744594,White Noise,25-11-2022,136,5.604,857,2.4304,100000000,71476,FALSE,en,Released,"Comedy, Drama","United Kingdom, United States of America"
+913521,Sisi & I,30-03-2023,132,6.2,54,1.1092,0,0,FALSE,de,Released,"Drama, History","Austria, Germany, Switzerland"
+8780,Baby Mama,25-04-2008,99,5.963,728,1.6474,30000000,64400000,FALSE,en,Released,"Comedy, Romance",United States of America
+363413,Pyaar Ka Punchnama 2,16-10-2015,136,6.489,90,0.7269,0,0,FALSE,hi,Released,"Romance, Comedy, Drama",India
+987686,A Family Affair,27-06-2024,114,5.758,776,3.4348,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+9038,The Heartbreak Kid,05-10-2007,116,5.757,1837,2.637,60000000,128453183,FALSE,en,Released,"Comedy, Romance",United States of America
+81005,Jack the Giant Slayer,27-02-2013,114,5.921,5422,7.1269,195000000,197700000,FALSE,en,Released,"Fantasy, Action, Adventure",United States of America
+625568,Unhinged,16-07-2020,90,6.419,2629,4.5281,33000000,39238300,FALSE,en,Released,"Action, Thriller, Horror","United States of America, United Kingdom"
+542178,"The French Dispatch of the Liberty, Kansas Evening Sun",21-10-2021,108,7,3164,6.2627,25000000,46333545,FALSE,en,Released,"Drama, Comedy","United States of America, Germany"
+10192,Shrek Forever After,16-05-2010,93,6.416,8237,14.6731,165000000,752600867,FALSE,en,Released,"Comedy, Adventure, Fantasy, Animation, Family",United States of America
+1307520,The Biggest Fan,30-04-2025,91,6.4,45,1.4566,0,0,FALSE,es,Released,Comedy,"France, Mexico"
+4133,Blow,04-04-2001,124,7.4,4752,4.7754,53000000,83300000,FALSE,en,Released,"Crime, Drama",United States of America
+803796,KPop Demon Hunters,20-06-2025,96,7.967,3369,25.4739,100000000,24619953,FALSE,en,Released,"Fantasy, Music, Comedy, Animation",United States of America
+1098110,Blood & Gold,21-04-2023,100,6.626,446,2.5808,0,0,FALSE,de,Released,"Drama, War, Action",Germany
+1168709,Einstein and the Bomb,16-02-2024,77,6.167,111,1.9223,0,0,FALSE,en,Released,"Documentary, Drama",United Kingdom
+382591,Two Is a Family,07-12-2016,118,7.714,3089,2.5573,0,1447740,FALSE,fr,Released,"Drama, Comedy","France, United Kingdom"
+934756,Love in the Villa,01-09-2022,114,5.999,414,2.2367,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+1610866,Is It Cake? Valentines,03-02-2026,44,5.4,4,1.5261,0,0,FALSE,en,Released,Comedy,United States of America
+1162321,A Million Minutes,01-02-2024,125,6.672,61,0.9878,0,11077140,FALSE,de,Released,"Drama, Family",Germany
+1341685,Jailbreak: Love on the Run,24-09-2024,89,6.5,48,1.6527,0,0,FALSE,en,Released,"Crime, Documentary",United States of America
+1261924,What Jennifer Did,09-04-2024,87,6.2,196,0.7898,0,0,FALSE,en,Released,"Documentary, Crime",United Kingdom
+343611,Jack Reacher: Never Go Back,19-10-2016,118,6.035,5581,9.043,60000000,162100000,FALSE,en,Released,"Action, Thriller, Crime","China, United States of America"
+384682,Office Christmas Party,25-11-2016,105,5.726,2294,3.1337,45000000,114500000,FALSE,en,Released,Comedy,United States of America
+1041580,The Elephant Whisperers,07-12-2022,40,7.3,156,0.8705,0,0,FALSE,ta,Released,Documentary,India
+12445,Harry Potter and the Deathly Hallows: Part 2,12-07-2011,130,8.082,22750,25.5605,125000000,1341511219,FALSE,en,Released,"Adventure, Fantasy","United Kingdom, United States of America"
+38357,Morning Glory,10-11-2010,107,6.381,1695,2.6146,40000000,60040976,FALSE,en,Released,"Drama, Comedy, Romance","United States of America, United Kingdom"
+915776,Double XL,04-11-2022,0,5.3,11,0.629,0,0,FALSE,hi,Released,"Comedy, Drama",India
+1544847,Pradhama Drishtiya Kuttakkar,11-09-2026,161,5.778,9,11.5189,0,0,FALSE,ml,Released,"Crime, Thriller, Mystery",India
+585244,I Still Believe,12-03-2020,115,7.566,1256,2.6709,12000000,16069730,FALSE,en,Released,"Music, Drama, Romance",United States of America
+12435,The Nanny Diaries,24-08-2007,105,6.389,1280,2.9728,20000000,47817020,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+9341,The Core,28-03-2003,136,5.848,2299,5.396,60000000,74208267,FALSE,en,Released,"Science Fiction, Adventure, Thriller","United States of America, Canada, Germany"
+1323880,Idli Kadai,01-10-2025,147,6.45,30,1.0273,0,0,FALSE,ta,Released,"Action, Drama, Comedy",India
+603562,The Lift Boy,18-01-2019,107,6.2,20,0.2424,0,0,FALSE,en,Released,"Comedy, Drama",India
+512200,Jumanji: The Next Level,04-12-2019,123,6.863,9724,11.6793,125000000,801693929,FALSE,en,Released,"Adventure, Comedy, Fantasy",United States of America
+24827,Ajab Prem Ki Ghazab Kahani,06-11-2009,150,6.191,170,1.3162,0,26000000,FALSE,hi,Released,"Romance, Comedy",India
+607319,LEGO City Sky Police and Fire Brigade - Where Ravens Crow,15-02-2019,11,7.1,4,0.2958,0,0,FALSE,en,Released,"Animation, Crime, Action, Adventure","Denmark, United Kingdom, United States of America"
+4148,Revolutionary Road,19-12-2008,119,6.988,4255,6.9355,35000000,76000000,FALSE,en,Released,"Drama, Romance","United Kingdom, United States of America"
+617502,Jolt,15-07-2021,91,6.486,1458,3.2817,0,238524,FALSE,en,Released,"Action, Thriller, Crime","Bulgaria, France, United States of America"
+602269,The Little Things,28-01-2021,128,6.354,3005,4.3753,30000000,29942746,FALSE,en,Released,"Drama, Crime, Thriller",United States of America
+1404864,Inspector Zende,04-09-2025,112,6.5,20,1.5768,0,0,FALSE,hi,Released,"Comedy, Drama, Thriller",India
+339396,True Memoirs of an International Assassin,11-11-2016,98,5.757,884,2.4029,40000000,0,FALSE,en,Released,"Comedy, Action",United States of America
+1243460,Joe's College Road Trip,12-02-2026,109,6.051,78,3.6424,0,0,FALSE,en,Released,Comedy,United States of America
+1246310,Madea's Destination Wedding,10-07-2025,102,6.1,98,2.2469,0,0,FALSE,en,Released,"Comedy, Drama",United States of America
+161,Ocean's Eleven,07-12-2001,116,7.468,13120,12.9233,85000000,450717150,FALSE,en,Released,"Thriller, Crime",United States of America
+1229958,"Lover, Stalker, Killer",09-02-2024,90,6.8,186,1.3045,0,0,FALSE,en,Released,"Crime, Documentary","United Kingdom, United States of America"
+27983,"Yours, Mine and Ours",24-04-1968,111,6.86,171,2.068,0,0,FALSE,en,Released,Comedy,United States of America
+331482,Little Women,25-12-2019,135,7.9,7149,14.6884,40000000,332103783,FALSE,en,Released,"Drama, Romance",United States of America
+72358,A Thousand Words,07-03-2012,91,6.133,1461,2.8427,40000000,22044277,FALSE,en,Released,"Drama, Comedy, Fantasy",United States of America
+77931,The Smurfs 2,30-07-2013,105,5.746,2440,6.4662,105000000,347434178,FALSE,en,Released,"Fantasy, Family, Comedy, Animation","United States of America, Canada, Belgium"
+6977,No Country for Old Men,09-11-2007,122,7.949,14082,15.8487,25000000,171627166,FALSE,en,Released,"Crime, Thriller, Western",United States of America
+239573,Unfinished Business,05-03-2015,91,5.47,910,2.6914,35000000,14431253,FALSE,en,Released,Comedy,"Germany, United States of America"
+87101,Terminator Genisys,23-06-2015,126,5.965,9304,13.6508,155000000,440603537,FALSE,en,Released,"Science Fiction, Action, Thriller",United States of America
+11025,New York Minute,07-05-2004,91,6.138,958,2.1207,30000000,21289826,FALSE,en,Released,Comedy,United States of America
+1098819,G.O.A.T. (Greatest Of All Time) IN THE KEYLAND JAPAN,12-03-2023,120,0,0,0.1754,0,0,FALSE,ja,Released,Music,Unknown
+734265,Love Hard,05-11-2021,105,6.922,1668,2.2328,0,0,FALSE,en,Released,"Comedy, Romance",United States of America
+1115191,Poisoned: The Dirty Truth About Your Food,09-06-2023,83,7.035,57,1.6396,0,0,FALSE,en,Released,"Documentary, Crime",United States of America
+1005331,Carry-On,05-12-2024,120,6.857,3028,6.2081,47000000,0,FALSE,en,Released,"Thriller, Action",United States of America
+1196943,Chhaava,14-02-2025,161,6.9,72,2.1076,15500000,84000000,FALSE,hi,Released,"History, Action, Drama",India
+520758,Chicken Run: Dawn of the Nugget,08-12-2023,101,6.924,970,4.9641,0,0,FALSE,en,Released,"Family, Animation, Adventure, Comedy",United Kingdom
+520763,A Quiet Place Part II,21-05-2021,97,7.424,7791,11.6109,55000000,297372261,FALSE,en,Released,"Science Fiction, Thriller, Horror",United States of America
+1252377,La Dolce Villa,12-02-2025,99,6.332,247,1.8399,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+180299,The Raid 2,27-03-2014,150,7.612,2746,5.1837,4500000,6566916,FALSE,id,Released,"Action, Crime, Thriller","Indonesia, United States of America"
+363845,Patince Episode 3 The Love Episode,14-02-2014,6,10,1,0.3668,10,0,FALSE,en,Released,Comedy,United States of America
+72545,Journey 2: The Mysterious Island,19-01-2012,94,6.155,4683,6.9117,79000000,355692760,FALSE,en,Released,"Adventure, Action, Science Fiction",United States of America
+297802,Aquaman,07-12-2018,143,6.857,15367,9.6226,160000000,1152028393,FALSE,en,Released,"Action, Adventure, Fantasy",United States of America
+918864,Vaathi,16-02-2023,137,6.78,41,1.4381,0,0,FALSE,ta,Released,"Drama, Action",India
+921636,The Out-Laws,07-07-2023,95,5.978,869,2.8283,0,0,FALSE,en,Released,"Romance, Action, Comedy",United States of America
+1208898,Kuiko,24-11-2023,112,0,0,0.4922,0,0,FALSE,ta,Released,"Drama, Family",India
+1432631,Idhayam Murali,10-07-2026,164,5.969,16,3.5037,0,0,FALSE,ta,Released,"Romance, Comedy, Drama",India
+1033878,Tara vs Bilal,28-10-2022,126,6.3,18,0.5562,0,0,FALSE,hi,Released,"Romance, Comedy, Drama",India
+9428,The Royal Tenenbaums,05-10-2001,110,7.45,5294,5.5535,21000000,71441250,FALSE,en,Released,"Comedy, Drama",United States of America
+14306,Marley & Me,25-12-2008,115,7.172,4924,4.7568,60000000,255700000,FALSE,en,Released,"Comedy, Family",United States of America
+529203,The Croods: A New Age,25-11-2020,95,7.43,4279,9.2125,65000000,215905815,FALSE,en,Released,"Animation, Family, Adventure, Fantasy, Comedy",United States of America
+10107,Firehouse Dog,04-04-2007,111,6.2,211,2.3723,0,17384424,FALSE,en,Released,"Family, Comedy","Canada, United States of America"
+934747,Mister Mummy,18-11-2022,98,4.9,11,0.6047,0,0,FALSE,hi,Released,"Comedy, Drama",India
+129139,The To Do List,24-07-2013,104,5.757,1128,2.9429,1500000,3566225,FALSE,en,Released,"Comedy, Romance",United States of America
+1140521,The Magic Faraway Tree,26-03-2026,110,6.83,115,12.264,0,32241102,FALSE,en,Released,"Adventure, Family, Fantasy","United Kingdom, United States of America"
+786190,Pagglait,26-03-2021,114,6.6,53,1.0488,0,0,FALSE,hi,Released,"Drama, Comedy",India
+483189,Veere Di Wedding,01-06-2018,135,4.6,43,0.7161,6800000,19700000,FALSE,hi,Released,"Drama, Comedy",India
+1484913,Ikka,10-07-2026,141,5.845,29,3.4059,0,0,FALSE,hi,Released,"Drama, Thriller",India
+104706,The Pillar of Fire,1899-01-01,1,5.8,61,0.5859,0,0,FALSE,fr,Released,"Fantasy, Adventure, Horror",France
+664332,Gangubai Kathiawadi,24-02-2022,157,7.466,205,1.8785,12000000,25300000,FALSE,hi,Released,"Crime, Drama",India
+47971,xXx: Return of Xander Cage,13-01-2017,107,6.125,9381,13.0982,85000000,346118277,FALSE,en,Released,"Action, Adventure, Crime","Canada, China, United States of America"
+10708,Daddy Day Care,09-05-2003,92,5.932,2330,3.121,60000000,164433867,FALSE,en,Released,"Comedy, Family",United States of America
+339095,The Last Days of American Crime,05-06-2020,148,6.439,872,1.7116,0,0,FALSE,en,Released,"Action, Crime, Thriller",United States of America
+584,2 Fast 2 Furious,05-06-2003,108,6.5,8528,1.7693,76000000,236350661,FALSE,en,Released,"Action, Crime, Thriller","Germany, United States of America"
+4254,Kal Ho Naa Ho,27-11-2003,187,7.5,469,1.9979,0,13214520,FALSE,hi,Released,"Comedy, Drama, Romance",India
+482373,Don't Breathe 2,12-08-2021,98,6.952,2968,4.1935,15000000,53785551,FALSE,en,Released,"Thriller, Horror",United States of America
+982843,The Great Flood,18-09-2025,107,5.99,810,5.7694,0,0,FALSE,ko,Released,"Science Fiction, Adventure, Drama",South Korea
+564,The Mummy,16-04-1999,124,7.004,10602,15.4521,80000000,415885488,FALSE,en,Released,"Adventure, Action, Fantasy",United States of America
+353486,Jumanji: Welcome to the Jungle,20-12-2017,119,6.823,14936,12.8956,90000000,995339117,FALSE,en,Released,"Adventure, Comedy, Fantasy",United States of America
+37834,Knight and Day,15-06-2010,109,6.245,5124,7.193,117000000,261989769,FALSE,en,Released,"Action, Comedy",United States of America
+803736,Hey! Sinamika,03-03-2022,149,5.8,29,0.6191,0,0,FALSE,ta,Released,"Drama, Romance",India
+693841,Nikamma,17-06-2022,147,3.8,9,0.5045,0,231396,FALSE,hi,Released,"Action, Comedy",India
+512195,Red Notice,04-11-2021,118,6.706,6763,9.8791,160000000,178143,FALSE,en,Released,"Action, Comedy, Crime",United States of America
+412988,The Happytime Murders,22-08-2018,91,5.829,1126,2.6909,40000000,27506452,FALSE,en,Released,"Action, Crime, Comedy","China, United States of America"
+1086729,Amar Singh Chamkila,12-04-2024,146,7.641,39,0.7107,0,0,FALSE,hi,Released,"Drama, Music",India
+447682,Boundaries,22-06-2018,105,5.6,66,1.0748,0,557169,FALSE,en,Released,"Comedy, Drama","Canada, United States of America"
+1265609,War Machine,12-02-2026,110,7.516,2734,29.3047,80000000,0,FALSE,en,Released,"Action, Science Fiction, Thriller","Australia, United States of America"
+9947,Elektra,13-01-2005,97,5.045,2795,4.8242,43000000,56681566,FALSE,en,Released,"Action, Fantasy, Adventure",United States of America
+733352,Maniyarayile Ashokan,31-08-2020,110,3.4,13,0.4168,0,0,FALSE,ml,Released,"Comedy, Drama",India
+1136736,Lust Stories 2,29-06-2023,132,5.6,64,2.0463,0,0,FALSE,hi,Released,"Romance, Drama",India
+412117,The Secret Life of Pets 2,24-05-2019,86,6.942,3461,10.4429,80000000,429434163,FALSE,en,Released,"Animation, Comedy, Family, Adventure",United States of America
+1435092,Goodbye June,12-12-2025,116,6.497,167,2.266,0,0,FALSE,en,Released,Drama,United Kingdom
+1079091,It Ends with Us,07-08-2024,131,6.938,2091,6.8104,55000000,351441044,FALSE,en,Released,"Drama, Romance",United States of America
+329,Jurassic Park,11-06-1993,127,7.977,18621,10.8128,63000000,1058454230,FALSE,en,Released,"Adventure, Science Fiction",United States of America
+620881,The Perfect Secret,31-10-2019,111,6.497,366,1.555,0,47334260,FALSE,de,Released,"Comedy, Drama",Germany
+130150,Labor Day,27-12-2013,111,7.1,1414,3.8569,18000000,20275812,FALSE,en,Released,"Drama, Romance, Thriller",United States of America
+1072693,Phir Aayi Hasseen Dillruba,09-08-2024,133,6.35,60,1.4542,0,0,FALSE,hi,Released,"Mystery, Thriller, Romance",India
+810,Shrek the Third,17-05-2007,93,6.317,10138,12.0913,160000000,808310187,FALSE,en,Released,"Fantasy, Adventure, Animation, Comedy, Family",United States of America
+1154762,His Three Daughters,05-09-2024,104,6.787,329,1.9398,0,0,FALSE,en,Released,"Drama, Comedy",United States of America
+2355,Reign Over Me,22-03-2007,124,7.213,1280,2.8336,20000000,22222308,FALSE,en,Released,Drama,United States of America
+5174,Rush Hour 3,08-08-2007,90,6.503,3936,6.6764,140000000,258097122,FALSE,en,Released,"Action, Comedy, Crime","United States of America, Germany, Hong Kong, France"
+744653,The Thursday Murder Club,22-08-2025,118,6.573,1208,4.7099,0,0,FALSE,en,Released,"Comedy, Mystery, Crime",United States of America
+674,Harry Potter and the Goblet of Fire,16-11-2005,157,7.804,22946,29.4184,150000000,895921036,FALSE,en,Released,"Adventure, Fantasy","United Kingdom, United States of America"
+866463,Reptile,29-09-2023,136,6.664,1335,5.1026,0,0,FALSE,en,Released,"Crime, Mystery, Thriller, Drama",United States of America
+39513,Paul,14-02-2011,104,6.754,6565,7.0053,40000000,98000000,FALSE,en,Released,"Adventure, Comedy, Science Fiction","United Kingdom, United States of America"
+645489,Gunjan Saxena: The Kargil Girl,23-07-2020,112,7.3,90,1.0811,0,0,FALSE,hi,Released,Drama,India
+11854,Kuch Kuch Hota Hai,16-10-1998,185,7.5,457,2.2235,2420000,25690000,FALSE,hi,Released,"Romance, Drama, Comedy, Music",India
+835113,Woman of the Hour,03-10-2024,95,6.384,1147,3.4016,836057,0,FALSE,en,Released,"Crime, Drama, Thriller",United States of America
+9955,Blades of Glory,30-03-2007,93,6.13,2016,3.7478,53000000,118200000,FALSE,en,Released,Comedy,United States of America
+1599078,Marcello Hernández: American Boy,07-01-2026,64,7,26,1.231,0,0,FALSE,en,Released,Comedy,United States of America
+832502,The Monkey King,30-07-2023,92,6.532,380,3.3724,0,0,FALSE,en,Released,"Animation, Fantasy, Adventure, Family, Comedy",United States of America
+235,Stand by Me,08-08-1986,89,7.834,6850,8.5769,8000000,52289686,FALSE,en,Released,"Drama, Adventure",United States of America
+346698,Barbie,19-07-2023,114,6.903,11821,20.5832,145000000,1447138421,FALSE,en,Released,"Comedy, Adventure, Fantasy","United Kingdom, United States of America"
+1352149,Hasan Minhaj: Off with His Head,21-10-2024,61,7.375,24,0.6358,0,0,FALSE,en,Released,"Comedy, TV Movie",United States of America
+508763,A Dog's Way Home,10-01-2019,96,7.392,1209,4.2189,18000000,17643857,FALSE,en,Released,"Drama, Adventure, Family","China, United States of America"
+570658,Rate Your Date,07-03-2019,110,6,50,0.7977,0,0,FALSE,de,Released,Comedy,Germany
+578701,Those Who Wish Me Dead,05-05-2021,100,6.583,1960,7.395,20000000,23384502,FALSE,en,Released,"Thriller, Action","Canada, United States of America"
+1177623,Rifle Club,19-12-2024,113,6.288,26,0.9792,0,0,FALSE,ml,Released,"Action, Thriller",India
+75656,Now You See Me,29-05-2013,116,7.323,17347,10.6951,75000000,351723989,FALSE,en,Released,"Thriller, Crime",United States of America
+9870,Forgetting Sarah Marshall,17-04-2008,111,6.513,3840,5.8707,30000000,105173115,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+343668,Kingsman: The Golden Circle,20-09-2017,141,6.937,11542,9.6632,104000000,410902662,FALSE,en,Released,"Crime, Comedy, Action","United Kingdom, United States of America, Italy"
+286521,5 Flights Up,10-05-2014,92,6,342,1.3835,6000000,1020921,FALSE,en,Released,Drama,United States of America
+1006911,Make Me Believe,23-06-2023,104,6.379,132,1.8541,0,0,FALSE,tr,Released,"Romance, Comedy",Turkey
+9615,The Fast and the Furious: Tokyo Drift,03-06-2006,104,6.565,8031,2.972,85000000,158964610,FALSE,en,Released,"Action, Crime, Thriller","Germany, United States of America"
+1666433,Trevor Noah: Joy in the Trenches,13-04-2026,68,6.8,24,1.2783,0,0,FALSE,en,Released,Comedy,United States of America
+11078,National Security,17-01-2003,89,5.987,1120,2.8326,0,50097949,FALSE,en,Released,"Action, Comedy, Crime","United Kingdom, United States of America"
+4379,Monster-in-Law,13-05-2005,101,6.231,1815,3.6078,43000000,154749918,FALSE,en,Released,"Romance, Comedy",United States of America
+65754,The Girl with the Dragon Tattoo,14-12-2011,158,7.389,7932,9.621,90000000,232617430,FALSE,en,Released,"Thriller, Crime, Mystery","Sweden, United States of America"
+1201012,Dhoom Dhaam,13-02-2025,109,7.056,90,1.5062,0,0,FALSE,hi,Released,Comedy,India
+384677,Set It Up,15-06-2018,105,6.904,2889,3.2242,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+1034940,All-Time High,17-11-2023,103,5.8,153,1.5424,0,0,FALSE,fr,Released,"Comedy, Romance",France
+475210,How It Ends,13-07-2018,113,5.286,2125,2.7879,20000000,0,FALSE,en,Released,"Science Fiction, Thriller, Action","Canada, United States of America"
+335787,Uncharted,10-02-2022,116,6.857,7305,11.1468,120000000,407141258,FALSE,en,Released,"Action, Adventure, Mystery",United States of America
+776835,The Magician's Elephant,10-03-2023,99,6.77,239,2.5976,0,0,FALSE,en,Released,"Animation, Adventure, Family, Fantasy, Comedy","Australia, United States of America"
+939243,Sonic the Hedgehog 3,19-12-2024,110,7.593,3551,18.0941,122000000,492162604,FALSE,en,Released,"Action, Science Fiction, Comedy, Family","United States of America, Japan"
+722149,Luther: The Fallen Sun,24-02-2023,129,6.606,1190,3.9972,0,0,FALSE,en,Released,"Crime, Mystery, Thriller","United Kingdom, United States of America"
+800937,Senior Year,11-05-2022,114,5.899,969,2.1868,0,0,FALSE,en,Released,Comedy,United States of America
+912649,Venom: The Last Dance,22-10-2024,109,6.658,4688,16.7873,120000000,478937618,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+535845,Brian Banks,09-08-2019,99,7.185,275,1.6846,10000000,4300000,FALSE,en,Released,Drama,United States of America
+320588,"Hello, My Name Is Doris",27-11-2015,95,6.4,535,2.379,1000000,14659448,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+846778,Margaux,09-09-2022,104,5.9,246,2.2205,0,0,FALSE,en,Released,"Horror, Science Fiction","Canada, United States of America"
+1315843,Daddy's in Trouble,23-04-2026,0,7.2,26,1.6647,0,0,FALSE,pt,Released,Comedy,Brazil
+1145807,Thundu,16-02-2024,126,4.7,9,0.6436,0,0,FALSE,ml,Released,"Comedy, Drama",India
+949716,Vidaamuyarchi,06-02-2025,151,6.053,38,1.4158,21700000,15900000,FALSE,ta,Released,"Action, Drama, Mystery, Thriller, Crime",India
+552398,Indian 2: Zero Tolerance,12-07-2024,178,3,36,1.337,0,0,FALSE,ta,Released,"Drama, Action, Thriller",India
+91314,Transformers: Age of Extinction,25-06-2014,165,5.975,9068,13.0188,210000000,1105261713,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+10030,Good Luck Chuck,21-09-2007,96,5.941,1756,3.9454,25000000,59768495,FALSE,en,Released,"Comedy, Romance",United States of America
+49520,The Change-Up,05-08-2011,112,6.156,3095,4.981,52000000,75500000,FALSE,en,Released,Comedy,United States of America
+57165,Wrath of the Titans,28-03-2012,99,5.769,4674,6.5394,150000000,301970083,FALSE,en,Released,"Fantasy, Adventure, Action","United States of America, Spain"
+9621,Elizabethtown,14-10-2005,123,6.204,1238,2.4164,57000000,52164016,FALSE,en,Released,"Comedy, Drama, Romance","United States of America, Germany"
+13279,Lakeview Terrace,19-09-2008,110,5.971,1203,2.9955,20000000,27640028,FALSE,en,Released,"Drama, Crime, Thriller",United States of America
+915831,"Monica, O My Darling",11-11-2022,129,7.1,120,2.0213,0,0,FALSE,hi,Released,"Crime, Comedy, Drama, Mystery, Thriller",India
+862968,Pain Hustlers,20-10-2023,122,6.639,847,2.0565,0,0,FALSE,en,Released,Drama,"United States of America, United Kingdom"
+454293,Night School,27-09-2018,111,6.106,1813,2.6216,29000000,33157615,FALSE,en,Released,Comedy,United States of America
+58166,Lessons of a Dream,24-02-2011,113,7,119,1.0298,6700000,1373312,FALSE,de,Released,Drama,Germany
+645757,That Christmas,27-11-2024,91,7.147,463,5.052,0,0,FALSE,en,Released,"Animation, Comedy, Family, Fantasy, Adventure",United Kingdom
+16614,Adventureland,03-04-2009,107,6.4,2450,2.4105,9800000,17200000,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+1086637,Pangolin: Kulu's Journey,21-04-2025,90,7.6,37,1.4497,0,0,FALSE,en,Released,Documentary,South Africa
+140300,Kung Fu Panda 3,23-01-2016,95,6.94,6891,9.8395,145000000,521170825,FALSE,en,Released,"Animation, Action, Adventure, Comedy, Family","China, United States of America"
+634649,Spider-Man: No Way Home,15-12-2021,148,7.945,23578,41.7551,200000000,1921426073,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+906126,Society of the Snow,15-12-2023,143,7.96,3725,7.1565,65500000,1281,FALSE,es,Released,"Drama, History","Spain, United States of America"
+1091181,Family Pack,22-10-2024,95,5.602,581,2.3522,0,0,FALSE,fr,Released,"Adventure, Comedy, Fantasy, Action, Family",France
+1248454,Sunny Sanskari Ki Tulsi Kumari,02-10-2025,136,5.5,26,0.8895,0,0,FALSE,hi,Released,"Romance, Comedy, Family",India
+468225,The Starling,17-09-2021,103,6.919,340,1.698,0,0,FALSE,en,Released,Drama,"Canada, United States of America"
+697843,Extraction 2,09-06-2023,122,7.374,3151,7.7743,65000000,0,FALSE,en,Released,"Action, Thriller, Crime",United States of America
+392344,Baar Baar Dekho,09-09-2016,141,5.8,65,0.9697,7400000,9100000,FALSE,hi,Released,"Science Fiction, Romance, Drama",India
+828871,Meenakshi Sundareshwar,05-11-2021,141,5.6,40,0.6905,0,0,FALSE,hi,Released,"Romance, Drama",India
+55301,Alvin and the Chipmunks: Chipwrecked,14-12-2011,87,5.704,2412,6.0473,75000000,342695435,FALSE,en,Released,"Comedy, Fantasy, Family, Music, Animation",United States of America
+1212142,Kinda Pregnant,04-02-2025,98,5.57,344,2.8565,0,0,FALSE,en,Released,"Comedy, Romance",United States of America
+813726,A Tourist's Guide to Love,21-04-2023,96,6.334,199,1.9702,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+18239,The Twilight Saga: New Moon,18-11-2009,131,5.979,10019,15.5021,50000000,709827462,FALSE,en,Released,"Adventure, Fantasy, Drama, Romance",United States of America
+1069884,Aadikeshava,23-11-2023,127,6.2,2,0.5163,0,0,FALSE,te,Released,"Action, Romance",India
+1101799,Queens on the Run,14-04-2023,96,7.02,147,0.7174,0,0,FALSE,es,Released,Comedy,Mexico
+1402,The Pursuit of Happyness,14-12-2006,117,7.885,11022,13.0174,55000000,307077295,FALSE,en,Released,Drama,United States of America
+1196207,The Night My Dad Saved Christmas 2,05-12-2025,93,5.529,35,2.4131,0,0,FALSE,es,Released,"Comedy, Family",Spain
+639721,The Addams Family 2,01-10-2021,93,6.922,1463,4.4105,0,119815153,FALSE,en,Released,"Animation, Family, Comedy, Fantasy","Canada, United States of America"
+982127,Adrishya Jalakangal,24-11-2023,127,5.5,6,0.3925,0,0,FALSE,ml,Released,"Thriller, Drama",India
+1241894,Woodwalkers,17-10-2024,103,6.298,84,2.0583,0,6433434,FALSE,de,Released,"Fantasy, Family","Austria, Germany, Italy"
+1332077,Ahir Shah: Ends,10-09-2024,61,5.7,6,0.3012,0,0,FALSE,en,Released,Comedy,United Kingdom
+535292,21 Bridges,24-10-2019,100,6.795,2274,3.7948,33000000,49900000,FALSE,en,Released,"Crime, Action, Drama","United States of America, China"
+1184889,Jigra,10-10-2024,155,6,80,1.1572,0,0,FALSE,hi,Released,"Action, Drama, Thriller",India
+624860,The Matrix Resurrections,16-12-2021,148,6.3,6870,10.2464,190000000,156497322,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+1241634,Saiyaara,18-07-2025,150,6.39,163,3.131,5500000,63539300,FALSE,hi,Released,"Romance, Drama, Music",India
+339964,Valerian and the City of a Thousand Planets,19-07-2017,137,6.7,8331,8.3527,177200000,225973340,FALSE,en,Released,"Adventure, Science Fiction, Action","France, Germany, United Arab Emirates, United States of America, Belgium, China"
+4108,The Transporter,02-10-2002,92,6.733,6122,8.6098,21000000,43900000,FALSE,en,Released,"Action, Crime, Thriller","United States of America, France"
+8699,Anchorman: The Legend of Ron Burgundy,28-06-2004,95,6.701,4834,5.093,26000000,90574188,FALSE,en,Released,Comedy,United States of America
+335392,Dharam Sankat Mein,10-04-2015,129,6.7,19,0.6907,0,0,FALSE,hi,Released,"Comedy, Drama, Family, Fantasy, Mystery",India
+895549,NYAD,18-10-2023,120,7.064,590,2.4832,0,0,FALSE,en,Released,"Drama, History","United States of America, Switzerland"
+641662,Pieces of a Woman,30-12-2020,127,7.001,1363,3.2307,0,0,FALSE,en,Released,Drama,"Canada, Hungary, United States of America"
+11322,Public Enemies,01-07-2009,140,6.69,5054,5.6926,100000000,214104620,FALSE,en,Released,"Crime, History, Drama","United States of America, Japan"
+936622,Bade Miyan Chote Miyan,11-04-2024,164,6.1,55,1.3376,41100000,12018000,FALSE,hi,Released,"Action, Science Fiction",India
+1439594,Chatha Pacha: The Ring of Rowdies,22-01-2026,134,5.8,10,1.697,0,0,FALSE,ml,Released,"Action, Drama, Comedy",India
+1171004,The Chaos Sisters feat. Penguin Paul,25-01-2024,100,4.8,8,0.8081,0,0,FALSE,de,Released,Family,"Belgium, Germany, Italy, Austria"
+1184495,JOY,15-11-2024,115,6.866,190,2.0536,0,0,FALSE,en,Released,Drama,United Kingdom
+533148,Ek Ladki Ko Dekha Toh Aisa Laga,01-02-2019,121,5.6,66,0.7067,0,0,FALSE,hi,Released,"Romance, Drama",India
+1389172,Reporting Live,09-10-2026,116,7.333,9,26.012,0,0,FALSE,hi,Released,"Crime, Thriller",India
+633515,The Forgotten Battle,05-06-2021,126,7.074,815,3.4785,14000000,0,FALSE,nl,Released,"War, History, Drama","Netherlands, Belgium"
+1291608,Dhurandhar,05-12-2025,214,7.31,387,9.7451,24000000,136599112,FALSE,hi,Released,"Action, Crime, Thriller",India
+433310,When We First Met,08-02-2018,97,6.555,2407,3.1891,10000000,0,FALSE,en,Released,"Comedy, Romance, Fantasy",United States of America
+607833,The Intern,16-09-2026,132,6.333,9,20.0707,0,6400000,FALSE,ko,Released,"Drama, Comedy",South Korea
+55721,Bridesmaids,13-05-2011,125,6.507,4831,5.5429,32500000,288383523,FALSE,en,Released,"Comedy, Romance",United States of America
+447332,A Quiet Place,03-04-2018,91,7.394,15951,12.7199,17000000,340955294,FALSE,en,Released,"Horror, Drama, Science Fiction",United States of America
+20492,Life in a Metro,11-05-2007,132,6.469,96,1.3053,1100000,2900000,FALSE,hi,Released,"Drama, Romance",India
+400157,Wonder Park,13-03-2019,86,6.598,797,4.2256,100000000,119559110,FALSE,en,Released,"Comedy, Animation, Adventure, Family, Fantasy","Spain, United States of America"
+1252455,Wild Wild Punjab,10-07-2024,111,6.554,28,1.071,0,0,FALSE,hi,Released,"Comedy, Adventure",India
+1685882,Modha Rathri,21-08-2026,141,7.6,19,7.9477,0,0,FALSE,ta,Released,"Comedy, Drama, Family",India
+991708,El Conde,07-09-2023,111,6.109,380,1.7567,10000000,0,FALSE,es,Released,"Fantasy, Comedy, Horror",Chile
+585969,Kill Me If You Dare,01-03-2019,104,4.818,33,0.9576,0,0,FALSE,tr,Released,"Romance, Comedy",Turkey
+1263256,Happy Gilmore 2,25-07-2025,114,6.476,1114,5.8043,152000000,0,FALSE,en,Released,Comedy,United States of America
+48650,Room in Rome,07-05-2010,109,6.406,864,24.8885,0,844281,FALSE,es,Released,"Drama, Romance","Spain, France"
+724665,"Confess, Fletch",16-09-2022,99,6.178,441,2.7326,20000000,500000,FALSE,en,Released,"Comedy, Mystery, Crime",United States of America
+207703,Kingsman: The Secret Service,24-01-2015,129,7.615,18406,13.398,81000000,414351546,FALSE,en,Released,"Crime, Comedy, Action","United Kingdom, United States of America"
+264660,Ex Machina,21-01-2015,108,7.6,14806,10.4317,15000000,36869414,FALSE,en,Released,"Drama, Science Fiction","United Kingdom, United States of America"
+50620,The Twilight Saga: Breaking Dawn - Part 2,13-11-2012,115,6.449,9585,11.9258,120000000,829747654,FALSE,en,Released,"Fantasy, Drama, Romance",United States of America
+559,Spider-Man 3,01-05-2007,139,6.5,16028,17.9749,258000000,894983373,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+588458,Rollem,14-03-2019,90,7,1,0.2364,0,0,FALSE,ar,Released,Drama,Saudi Arabia
+117029,Bujjigaadu,23-05-2008,160,5.654,26,0.4403,0,0,FALSE,te,Released,"Action, Romance, Comedy",India
+1008374,Baby Ruby,03-02-2023,93,5.1,109,0.81,0,16991,FALSE,en,Released,"Thriller, Horror, Drama",United States of America
+419680,Daddy's Home 2,09-11-2017,100,6.301,2827,6.0235,69000000,180613180,FALSE,en,Released,Comedy,United States of America
+20352,Despicable Me,08-07-2010,95,7.264,16575,19.6547,69000000,543284256,FALSE,en,Released,"Animation, Comedy, Crime, Science Fiction, Family",United States of America
+1416889,Perusu,14-03-2025,125,5.7,10,0.4176,0,0,FALSE,ta,Released,Comedy,India
+323675,Ride Along 2,14-01-2016,102,6.249,1862,3.3415,40000000,124827316,FALSE,en,Released,"Action, Comedy",United States of America
+522924,The Art of Racing in the Rain,08-08-2019,109,8.143,1768,5.309,18000000,33800000,FALSE,en,Released,"Drama, Romance",United States of America
+9327,The Nutty Professor,28-06-1996,95,5.6,3255,4.2261,54000000,128769345,FALSE,en,Released,"Comedy, Science Fiction, Romance",United States of America
+806920,DSP,02-12-2022,144,6.2,64,0.7106,0,0,FALSE,ta,Released,"Action, Drama",India
+11807,Jab We Met,26-10-2007,138,7.281,352,1.4342,2300000,10065630,FALSE,hi,Released,"Drama, Comedy, Romance",India
+399035,The Commuter,11-01-2018,104,6.37,4828,3.7941,30000000,119942387,FALSE,en,Released,"Action, Thriller, Mystery","United States of America, France, Spain"
+770254,Back to the Outback,03-12-2021,92,7.569,811,3.782,0,0,FALSE,en,Released,"Family, Animation, Adventure, Comedy",United States of America
+1558568,Go Team!,11-09-2026,93,5.464,56,3.1877,0,0,FALSE,es,Released,Comedy,Spain
+201088,Blackhat,13-01-2015,133,5.528,2269,5.5765,70000000,17752940,FALSE,en,Released,"Crime, Thriller, Action",United States of America
+821119,Jaadugar,15-07-2022,167,6.438,40,1.067,0,0,FALSE,hi,Released,"Comedy, Drama, Romance",India
+166660,Jurassic Attack,22-02-2013,84,4.5,65,1.116,0,0,FALSE,en,Released,"Action, Science Fiction",United States of America
+770906,Salaar: Part 1 - Ceasefire,21-12-2023,175,6.8,132,2.8281,34000000,87229100,FALSE,te,Released,"Action, Crime, Drama",India
+49040,The Bourne Legacy,08-08-2012,135,6.255,6371,8.5162,130000000,276600000,FALSE,en,Released,"Action, Thriller",United States of America
+855823,Schumacher,14-09-2021,112,7.278,493,1.4092,0,0,FALSE,de,Released,Documentary,Germany
+1538273,Pyaar Prema Kalyanam,21-08-2026,127,6.9,14,1.7834,0,0,FALSE,ta,Released,"Romance, Comedy, Drama",India
+1232219,Mr Bachchan,15-08-2024,160,2.8,8,0.6068,0,0,FALSE,te,Released,"Action, Drama, Romance",India
+1127451,Theera Kaadhal,26-05-2023,128,6.6,4,0.405,0,0,FALSE,ta,Released,"Family, Comedy, Romance",Unknown
+890825,14 Peaks: Nothing Is Impossible,12-11-2021,101,7.332,416,2.3517,0,0,FALSE,en,Released,Documentary,"United States of America, United Kingdom"
+785545,Shaun the Sheep: The Flight Before Christmas,03-12-2021,30,6.954,194,2.9451,0,2061406,FALSE,en,Released,"Animation, Comedy, Family",United Kingdom
+550205,Wish Dragon,15-01-2021,99,7.838,1585,4.4047,0,25860000,FALSE,en,Released,"Animation, Family, Comedy, Fantasy, Romance, Adventure","United States of America, China, Czech Republic"
+1089204,Thiruvin Kural,14-04-2023,122,4.8,5,0.2256,0,0,FALSE,ta,Released,"Drama, Thriller, Action",India
+1352528,Single Salma,31-10-2025,141,5.5,6,0.94,0,0,FALSE,hi,Released,"Comedy, Family",India
+227159,Horrible Bosses 2,12-11-2014,108,6.175,4547,6.3323,42000000,107645357,FALSE,en,Released,Comedy,United States of America
+862551,Me Time,26-08-2022,105,5.82,1075,3.6278,0,0,FALSE,en,Released,Comedy,United States of America
+364,Batman Returns,19-06-1992,126,6.956,7425,9.5244,80000000,280000000,FALSE,en,Released,"Action, Fantasy",United States of America
+1103937,Operation Mayfair,24-03-2023,116,3,5,0.5495,0,0,FALSE,hi,Released,"Crime, Thriller",Unknown
+532865,The Dig,14-01-2021,112,6.85,1425,3.0076,15000000,0,FALSE,en,Released,"Drama, History",United Kingdom
+1001311,Under Paris,04-06-2024,102,5.91,1481,3.0339,0,0,FALSE,fr,Released,"Action, Horror",France
+395841,Hold the Dark,22-09-2018,125,5.445,1087,2.7936,0,0,FALSE,en,Released,"Thriller, Mystery, Crime","Switzerland, United States of America"
+11812,The Sweetest Thing,12-04-2002,84,5.614,1233,3.1333,43000000,68696770,FALSE,en,Released,"Romance, Comedy",United States of America
+704239,The Union,15-08-2024,109,6.041,1260,4.1348,0,0,FALSE,en,Released,"Action, Comedy",United States of America
+521007,Superintelligence,26-11-2020,106,5.915,406,2.3734,0,0,FALSE,en,Released,"Comedy, Science Fiction, Romance","United States of America, Canada"
+1266701,Hack Your Health: The Secrets of Your Gut,26-04-2024,80,6.719,57,1.2755,0,0,FALSE,en,Released,Documentary,United States of America
+723419,Mr. Harrigan's Phone,28-09-2022,105,6.387,1018,2.3554,0,0,FALSE,en,Released,"Drama, Horror, Mystery",United States of America
+72570,The Vow,05-02-2012,104,7.224,4364,4.3544,30000000,196114570,FALSE,en,Released,"Drama, Romance",United States of America
+5689,The Blue Lagoon,05-07-1980,104,6.137,2117,5.0279,4500000,58853106,FALSE,en,Released,"Adventure, Drama, Romance",United States of America
+987580,Chandramukhi 2,28-09-2023,158,3.111,9,0.6359,0,0,FALSE,ta,Released,"Comedy, Horror, Drama",India
+1306368,The Rip,13-01-2026,113,7.075,2077,14.0058,100000000,0,FALSE,en,Released,"Action, Thriller, Crime",United States of America
+399566,Godzilla vs. Kong,24-03-2021,114,7.507,10939,17.1784,200000000,470116094,FALSE,en,Released,"Action, Science Fiction, Adventure",United States of America
+1359490,(MAD)²,27-03-2025,127,6.2,13,1.3371,0,0,FALSE,te,Released,"Drama, Romance, Comedy",India
+489,Good Will Hunting,05-12-1997,127,8.169,14599,17.8541,10000000,225933435,FALSE,en,Released,Drama,United States of America
+11808,U.S. Marshals,06-03-1998,131,6.6,1914,3.7296,60000000,102367405,FALSE,en,Released,"Thriller, Crime, Action",United States of America
+1086726,"LSD 2: Love, Sex aur Dhokha 2",19-04-2024,119,5.9,6,0.9085,0,59831,FALSE,hi,Released,"Drama, Comedy, Crime",India
+77953,The Campaign,09-08-2012,85,5.842,1979,4.6543,95000000,104907746,FALSE,en,Released,Comedy,United States of America
+10830,Matilda,02-08-1996,98,7.193,5035,10.0376,36000000,33500000,FALSE,en,Released,"Comedy, Family, Fantasy",United States of America
+474335,Uncle Drew,27-06-2018,103,6.6,610,2.2375,19000000,17700000,FALSE,en,Released,Comedy,United States of America
+403348,Welcome to Hartmanns,03-11-2016,113,6.312,253,1.4239,0,0,FALSE,de,Released,"Comedy, Drama",Germany
+862946,Saakini Daakini,16-09-2022,115,5.4,17,0.7896,0,0,FALSE,te,Released,"Action, Adventure, Comedy","India, South Korea"
+243683,Step Up All In,15-07-2014,112,6.8,2034,4.7189,45000000,86165646,FALSE,en,Released,"Romance, Drama, Music",United States of America
+256591,Focus,25-02-2015,105,6.861,8521,4.9547,50100000,153962963,FALSE,en,Released,"Romance, Comedy, Crime",United States of America
+530973,Spelling the Dream,03-06-2020,82,7.1,14,0.4217,0,0,FALSE,en,Released,Documentary,United States of America
+1160562,Friday Night Plan,01-09-2023,109,5.7,12,0.4871,0,0,FALSE,hi,Released,"Comedy, Drama",India
+1163258,12th Fail,11-08-2023,146,7.945,299,4.5434,2400000,37231,FALSE,hi,Released,Drama,India
+1276073,Bullet Train Explosion,03-10-2025,137,6.6,83,2.377,0,0,FALSE,ja,Released,"Action, Thriller, Crime, Drama",Japan
+8363,Superbad,17-08-2007,113,7.275,8515,10.8546,20000000,170800000,FALSE,en,Released,Comedy,United States of America
+38365,Grown Ups,24-06-2010,102,6.44,6985,12.4554,80000000,271457606,FALSE,en,Released,Comedy,United States of America
+1366,Rocky,03-12-1976,119,7.803,9098,37.2339,970000,117253345,FALSE,en,Released,Drama,United States of America
+322,Mystic River,08-10-2003,138,7.741,7847,7.599,25000000,156800000,FALSE,en,Released,"Thriller, Drama, Mystery, Crime",United States of America
+614945,Voicemails for Isabelle,20-06-2026,119,8.294,1051,11.8093,0,0,FALSE,en,Released,"Romance, Comedy, Drama",United States of America
+44896,Rango,02-03-2011,107,6.924,7437,10.7152,135000000,245724603,FALSE,en,Released,"Animation, Comedy, Family, Western, Adventure",United States of America
+645788,The Protégé,19-08-2021,109,6.549,1220,4.0659,0,8639684,FALSE,en,Released,"Action, Thriller, Crime","Bulgaria, Romania, United Kingdom, United States of America"
+1099580,The Last Wife,03-11-2023,133,6.8,10,1.4092,0,4000000,FALSE,vi,Released,"Drama, Romance",Vietnam
+778946,Mission Majnu,20-01-2023,129,6.7,57,1.1374,0,0,FALSE,hi,Released,"Action, Thriller",India
+628241,Ala Vaikunthapurramuloo,12-01-2020,165,6.605,124,1.4487,11450000,34000000,FALSE,te,Released,"Action, Family, Comedy, Drama",India
+457258,Ali's Wedding,31-08-2017,110,6.877,81,0.8797,0,0,FALSE,en,Released,"Comedy, Drama, Romance",Australia
+505951,Kannum Kannum Kollaiyadithaal,28-02-2020,162,6.846,91,0.6007,0,0,FALSE,ta,Released,"Romance, Comedy, Drama",India
+397422,Rough Night,15-06-2017,101,5.7,2152,4.122,20000000,47347283,FALSE,en,Released,"Drama, Comedy",United States of America
+353070,Going in Style,06-04-2017,96,6.693,3139,3.5361,25000000,84618541,FALSE,en,Released,"Crime, Comedy, Drama",United States of America
+1648760,The Seemingly Perfect Family,15-03-2026,87,4.8,4,1.5605,0,0,FALSE,en,Released,"Thriller, TV Movie",United States of America
+978,Seven Years in Tibet,12-09-1997,136,7.163,3259,4.3016,70000000,131457682,FALSE,en,Released,"Adventure, Drama, History","United States of America, France"
+1202584,Christmas As Usual,06-12-2023,89,5.891,115,1.8642,0,0,FALSE,no,Released,"Romance, Comedy, Drama",Norway
+638597,YES DAY,11-03-2021,86,6.651,1341,3.1415,0,0,FALSE,en,Released,"Family, Comedy",United States of America
+1290159,A House of Dynamite,02-10-2025,112,6.398,1456,6.8806,0,181125,FALSE,en,Released,Thriller,United States of America
+49017,Dracula Untold,01-10-2014,92,6.468,6705,5.3132,70000000,217124280,FALSE,en,Released,"Horror, Action, Fantasy",United States of America
+700127,Lulli,26-12-2021,90,5.8,225,0.6464,0,0,FALSE,pt,Released,"Comedy, Romance, Fantasy",Brazil
+560057,The Sea Beast,24-06-2022,115,7.323,1826,6.135,0,0,FALSE,en,Released,"Animation, Adventure, Action, Family, Fantasy",United States of America
+1337997,Anuja,08-06-2024,23,6.5,85,1.0569,0,0,FALSE,en,Released,Drama,United States of America
+997703,Buba,02-08-2022,94,5.475,121,0.9945,0,0,FALSE,de,Released,"Comedy, Drama",Germany
+109431,Identity Thief,07-02-2013,111,5.852,3603,4.4098,35000000,173965010,FALSE,en,Released,"Comedy, Crime",United States of America
+965489,Kushi,31-08-2023,163,4.7,29,0.7678,6300000,6400000,FALSE,te,Released,"Romance, Comedy, Drama",India
+1387866,Disaster Holiday,12-12-2024,93,6.863,73,1.5967,0,0,FALSE,en,Released,"Comedy, Family",South Africa
+81188,Rise of the Guardians,21-11-2012,97,7.38,7377,10.2632,145000000,306941670,FALSE,en,Released,"Action, Adventure, Animation, Family, Fantasy",United States of America
+153518,The Angry Birds Movie,11-05-2016,97,6.295,4199,26.8244,73000000,349779543,FALSE,en,Released,"Animation, Adventure, Comedy, Family","Finland, United States of America"
+1417941,Haq,07-11-2025,136,7.324,37,1.9133,0,0,FALSE,hi,Released,Drama,India
+474955,Yuddham Sharanam,08-09-2017,141,5.9,7,0.5156,0,0,FALSE,te,Released,"Action, Romance, Thriller",India
+724209,Heart of Stone,09-08-2023,122,6.679,2009,4.6355,0,0,FALSE,en,Released,"Action, Crime, Thriller",United States of America
+217,Indiana Jones and the Kingdom of the Crystal Skull,21-05-2008,122,6.027,9386,9.1503,185000000,786636033,FALSE,en,Released,"Adventure, Action",United States of America
+555604,Guillermo del Toro's Pinocchio,09-11-2022,117,7.982,3530,6.2644,35000000,0,FALSE,en,Released,"Animation, Fantasy, Adventure",United States of America
+868660,Guntur Kaaram,11-01-2024,156,5.2,38,1.4291,24066000,20687449,FALSE,te,Released,"Action, Drama",India
+1179283,Kondal,13-09-2024,144,4.6,5,0.4319,0,0,FALSE,ml,Released,"Action, Drama",India
+13673,Christmas with the Kranks,24-11-2004,99,6.2,1357,6.3992,60000000,96572480,FALSE,en,Released,"Comedy, Family",United States of America
+2756,The Abyss,09-08-1989,140,7.4,3675,6.7577,43000000,90000098,FALSE,en,Released,"Adventure, Thriller, Science Fiction",United States of America
+523773,Little Italy,24-08-2018,101,6.6,726,2.1645,0,0,FALSE,en,Released,"Comedy, Romance","Canada, United States of America"
+458131,The Best of Enemies,05-04-2019,133,7.422,507,2.5707,10000000,0,FALSE,en,Released,"Drama, History",United States of America
+618416,Penguin Bloom,21-01-2021,95,6.877,354,1.4821,0,0,FALSE,en,Released,Drama,"Australia, United States of America"
+456616,How to Be Really Bad,28-06-2018,100,6.6,112,1.411,0,0,FALSE,de,Released,Comedy,Germany
+959429,Lonely Planet,10-10-2024,96,6.1,220,2.1897,0,0,FALSE,en,Released,"Romance, Drama",United States of America
+1576369,Bharathanatyam 2 Mohiniyattam,10-04-2026,145,8,21,2.0316,0,0,FALSE,ml,Released,"Comedy, Thriller",India
+1081676,Forgotten Love,26-09-2023,140,7.788,382,3.1177,0,0,FALSE,pl,Released,"Drama, Romance",Poland
+168259,Furious 7,01-04-2015,138,7.2,11640,10.2878,190000000,1515400000,FALSE,en,Released,"Action, Crime, Thriller",United States of America
+1300607,Lucca's World,30-01-2025,96,7.3,194,1.9402,0,0,FALSE,es,Released,Drama,Mexico
+520172,Happiest Season,26-11-2020,102,7.077,1367,3.4237,0,1401954,FALSE,en,Released,"Romance, Comedy",United States of America
+762951,Dr. Seuss' The Grinch Musical,09-12-2020,82,5.1,14,1.2238,0,0,FALSE,en,Released,"Family, Music, TV Movie, Fantasy",United States of America
+280180,Beverly Hills Cop: Axel F,20-06-2024,118,6.618,1571,4.7992,150000000,0,FALSE,en,Released,"Action, Comedy, Crime",United States of America
+1365884,Call My Agent! The Movie,29-08-2026,117,5.961,142,3.7365,0,0,FALSE,fr,Released,"Comedy, Drama",France
+12184,The Other Boleyn Girl,28-02-2008,116,6.712,2304,4.6814,35000000,78269970,FALSE,en,Released,"Drama, Romance, History","United Kingdom, United States of America"
+11230,Drunken Master,05-10-1978,111,7.4,1203,6.0764,0,16483650,FALSE,cn,Released,"Action, Comedy",Hong Kong
+1142921,Tere Ishk Mein,28-11-2025,169,5.333,27,1.1532,9505286,0,FALSE,hi,Released,"Romance, Drama",India
+415086,What the Health,16-03-2017,97,6.777,372,0.9668,273428,0,FALSE,en,Released,Documentary,United States of America
+345940,The Meg,08-08-2018,113,6.246,8497,9.8963,150000000,530517320,FALSE,en,Released,"Action, Science Fiction, Horror","China, United States of America"
+514999,Murder Mystery,25-05-2019,98,6.248,4997,4.4696,24000000,0,FALSE,en,Released,"Comedy, Mystery, Crime, Romance",United States of America
+926172,Varalaru Mukkiyam,09-12-2022,155,5.3,3,0.4455,0,0,FALSE,ta,Released,"Romance, Comedy",India
+348747,The Most Beautiful Day,14-02-2015,29,5.5,10,0.5825,12000,0,FALSE,en,Released,"Science Fiction, Adventure, Fantasy",Estonia
+727030,Uma Maheswara Ugra Roopasya,30-07-2020,136,7.3,18,0.4181,0,0,FALSE,te,Released,"Comedy, Drama",India
+1128655,The Surfer,11-04-2025,100,5.695,395,2.0852,0,0,FALSE,en,Released,"Drama, Thriller","Australia, Ireland, United Kingdom, United States of America"
+939423,Afwaah,05-05-2023,126,5.9,14,0.5026,0,0,FALSE,hi,Released,"Thriller, Drama","India, United States of America"
+656566,Amit Tandon: Family Tandoncies,28-02-2020,72,6.2,5,0.3148,0,0,FALSE,hi,Released,Comedy,India
+340027,Brain on Fire,22-02-2017,88,7.007,1452,1.5865,0,0,FALSE,en,Released,Drama,"Ireland, Canada"
+2575,The Tailor of Panama,11-02-2001,109,6,582,2.9372,21000000,28000000,FALSE,en,Released,"Drama, Thriller","Ireland, United States of America"
+1127166,The Tearsmith,03-04-2024,106,6.449,1000,3.5034,7000000,0,FALSE,it,Released,"Romance, Drama",Italy
+1329271,Oho Enthan Baby,11-07-2025,129,5.2,6,0.7197,0,0,FALSE,ta,Released,Romance,India
+1595507,Vadh 2,06-02-2026,131,5.636,11,1.1117,0,0,FALSE,hi,Released,"Crime, Drama, Thriller",India
+93456,Despicable Me 2,26-06-2013,98,6.95,12377,14.4891,76000000,970766005,FALSE,en,Released,"Animation, Comedy, Family, Science Fiction",United States of America
+553604,Honest Thief,03-09-2020,99,6.45,1974,3.7589,0,31220247,FALSE,en,Released,"Thriller, Action, Crime","United Kingdom, United States of America"
+233639,Windstorm,21-03-2013,105,7.4,306,1.6938,0,0,FALSE,de,Released,"Adventure, Family",Germany
+1045944,The Boss Baby: Christmas Bonus,06-12-2022,45,6.678,325,3.2853,0,0,FALSE,en,Released,"Animation, Family, Adventure",United States of America
+505175,Love per Square Foot,14-02-2018,133,6.725,129,1.0643,0,0,FALSE,hi,Released,"Comedy, Romance",India
+977673,Thai Massage,11-11-2022,120,6,13,0.7639,0,0,FALSE,hi,Released,"Comedy, Drama",India
+78686,Thaandavam,28-09-2012,167,5.8,27,0.5945,0,0,FALSE,ta,Released,Action,India
+855397,Etharkkum Thunindhavan,10-03-2022,151,5.7,44,1.0902,0,0,FALSE,ta,Released,"Action, Drama, Family",India
+157350,Divergent,14-03-2014,140,6.898,13879,11.0639,85000000,288885818,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+760336,Munich - The Edge of War,31-12-2021,130,6.9,698,2.5939,0,0,FALSE,en,Released,"Drama, History","Germany, United Kingdom"
+857,Saving Private Ryan,24-07-1998,169,8.2,18092,17.7604,70000000,481840909,FALSE,en,Released,"War, Drama, History",United States of America
+784047,Creating The Queen's Gambit,10-01-2021,14,7.859,142,1.1077,0,0,FALSE,en,Released,Documentary,United States of America
+580489,Venom: Let There Be Carnage,30-09-2021,97,6.717,11587,12.3624,110000000,506863592,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+472221,The Goat Life,28-03-2024,173,7.4,75,2.0174,9800000,19000000,FALSE,ml,Released,"Drama, Adventure",India
+26910,Anbe Sivam,14-01-2003,160,7.7,94,0.9434,1700000,0,FALSE,ta,Released,"Comedy, Drama",India
+1290417,Thrash,09-04-2026,84,6.115,885,6.7123,50000000,0,FALSE,en,Released,"Thriller, Horror",United States of America
+1782179,Devara Makkalu,07-12-1970,0,10,1,0.373,0,0,FALSE,kn,Released,Unknown,Unknown
+6547,Schtonk!,12-03-1992,115,6.9,95,0.6513,0,0,FALSE,de,Released,"Comedy, History",Germany
+499932,The Devil All the Time,11-09-2020,138,7.164,3839,5.9501,0,0,FALSE,en,Released,"Crime, Drama, Thriller",United States of America
+12107,Nutty Professor II: The Klumps,27-07-2000,107,5.021,1467,2.9137,84000000,123307945,FALSE,en,Released,"Comedy, Science Fiction",United States of America
+659674,World Famous Lover,14-02-2020,156,5,28,0.5394,0,0,FALSE,te,Released,"Romance, Drama",India
+999127,Broad Peak,09-09-2022,101,5.816,68,0.8381,0,0,FALSE,pl,Released,"Drama, History",Poland
+10184,He's Just Not That Into You,06-02-2009,129,6.621,4162,6.6788,40000000,178866158,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+1249902,Mathu Vadalara 2,13-09-2024,139,6.7,10,0.668,0,0,FALSE,te,Released,"Comedy, Crime, Thriller",India
+762975,Purple Hearts,29-07-2022,122,8.035,2980,9.4318,0,0,FALSE,en,Released,"Romance, Drama","United Kingdom, United States of America"
+1654940,"One Year to Live, Buy a Man",05-11-2026,109,7.4,24,31.316,0,0,FALSE,ja,Released,"Romance, Drama, Comedy",Japan
+703451,Your Place or Mine,10-02-2023,109,6.246,904,2.8949,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+1599090,Skyscraper Live,23-01-2026,117,7.49,52,2.3532,0,0,FALSE,en,Released,"Adventure, Documentary",United States of America
+1163194,Lost Ladies,01-03-2024,123,7.845,190,1.7439,600000,3020000,FALSE,hi,Released,"Comedy, Drama, Romance",India
+9759,Cellular,06-09-2004,94,6.408,2218,3.7542,25000000,57678321,FALSE,en,Released,"Action, Thriller, Drama, Crime","United States of America, Germany"
+332567,The Shallows,24-06-2016,86,6.35,5478,4.223,17000000,119100758,FALSE,en,Released,"Horror, Drama, Thriller","Australia, Spain, United States of America"
+612,Munich,23-12-2005,164,7.13,3152,5.1951,70000000,130982129,FALSE,en,Released,"Drama, History, Thriller","United States of America, Canada"
+522016,The 355,05-01-2022,122,6.008,1195,4.2784,75000000,55700000,FALSE,en,Released,"Action, Adventure, Thriller","United States of America, France, Hong Kong, Morocco, Taiwan"
+454619,Overboard,13-04-2018,112,6.673,1557,3.0303,12000000,91244913,FALSE,en,Released,"Romance, Comedy","United States of America, Mexico"
+1559572,ONE SHOT with Ed Sheeran,20-11-2025,61,7,24,1.3979,0,0,FALSE,en,Released,Music,United States of America
+620,Ghostbusters,08-06-1984,105,7.495,10160,11.4867,30000000,296640120,FALSE,en,Released,"Comedy, Fantasy",United States of America
+109451,Cloudy with a Chance of Meatballs 2,26-09-2013,95,6.473,3652,8.7009,78000000,248384621,FALSE,en,Released,"Animation, Family, Comedy",United States of America
+725201,The Gray Man,13-07-2022,128,6.894,4597,7.3596,200000000,454023,FALSE,en,Released,"Action, Thriller",United States of America
+796207,Dobaaraa,19-08-2022,135,5.2,30,0.625,0,0,FALSE,hi,Released,"Science Fiction, Mystery, Thriller",India
+1440050,The Breadwinner,29-05-2026,100,7.029,139,6.6066,25000000,20247080,FALSE,en,Released,Comedy,United States of America
+8068,Desperado,25-08-1995,104,6.932,3315,5.5271,7000000,25405445,FALSE,en,Released,"Thriller, Action, Crime",United States of America
+199808,Thammudu,15-07-1999,160,7.5,19,0.4718,0,0,FALSE,te,Released,"Drama, Action",India
+1591,Nowhere in Africa,11-12-2001,140,7,198,1.4389,0,0,FALSE,de,Released,Drama,Germany
+1441228,Irumudi,20-08-2026,152,6.4,31,6.128,0,0,FALSE,te,Released,"Drama, Action, Thriller",India
+10172,Are We Done Yet?,04-04-2007,92,5.832,709,3.2428,0,58400000,FALSE,en,Released,"Family, Comedy",United States of America
+425909,Ghostbusters: Afterlife,18-11-2021,124,7.29,5442,9.371,75000000,204445747,FALSE,en,Released,"Fantasy, Comedy, Adventure","Canada, United States of America"
+257344,Pixels,16-07-2015,106,5.792,8297,12.6403,88000000,244874809,FALSE,en,Released,"Action, Comedy, Science Fiction","China, France, India, United States of America"
+980489,Gran Turismo,09-08-2023,135,7.683,3672,8.5396,60000000,121700000,FALSE,en,Released,Drama,United States of America
+50359,Hop,30-03-2011,95,5.8,1443,4.4046,63000000,183953723,FALSE,en,Released,"Animation, Comedy, Family",United States of America
+836009,Against the Ice,10-02-2022,101,6.779,663,3.0321,0,0,FALSE,en,Released,"Drama, Adventure, History","Denmark, Iceland"
+500006,Utøya: July 22,09-03-2018,92,7.114,472,4.0256,22000000,3738618,FALSE,no,Released,"History, Drama",Norway
+139751,"Mary, Mother of Jesus",14-11-1999,88,4.1,18,1.1706,0,0,FALSE,en,Released,"Drama, TV Movie",United States of America
+496872,Class Reunion 1.0,20-09-2018,127,5.73,100,0.9103,0,0,FALSE,de,Released,Comedy,Germany
+724495,The Woman King,16-09-2022,135,7.55,2452,6.6376,50000000,97562514,FALSE,en,Released,"Action, Drama, History, War","Canada, United States of America"
+607,Men in Black,02-07-1997,98,7.234,15443,12.1069,90000000,589390539,FALSE,en,Released,"Action, Adventure, Comedy, Science Fiction",United States of America
+535223,Asuraguru,13-03-2020,120,3.3,3,0.3992,0,0,FALSE,ta,Released,"Action, Thriller, Drama",India
+519035,Nappily Ever After,21-09-2018,100,7.188,845,1.4969,0,0,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+38167,Eat Pray Love,12-08-2010,133,6.2,2715,4.1777,60000000,204594016,FALSE,en,Released,"Drama, Romance",United States of America
+1151031,Bring Her Back,19-05-2025,104,7.313,2080,7.778,15000000,39410222,FALSE,en,Released,Horror,"Australia, United States of America"
+9895,Man of the Year,09-10-2006,115,5.975,543,2.4316,20000000,42500000,FALSE,en,Released,"Comedy, Romance, Thriller",United States of America
+1018220,Plan A Plan B,30-09-2022,106,5.6,29,0.71,0,0,FALSE,hi,Released,"Romance, Comedy",India
+884605,No Hard Feelings,15-06-2023,103,6.656,4166,8.1774,45000000,83000000,FALSE,en,Released,"Comedy, Romance",United States of America
+259694,How to Be Single,08-02-2016,110,6.26,3429,4.5882,38000000,112343513,FALSE,en,Released,"Comedy, Romance",United States of America
+1081313,Tonight You're Sleeping with Me,01-03-2023,93,6.004,112,1.4481,0,0,FALSE,pl,Released,"Romance, Drama",Poland
+1596008,Con City,26-06-2026,150,5.5,8,0.851,0,0,FALSE,ta,Released,"Comedy, Crime, Drama",India
+273248,The Hateful Eight,25-12-2015,188,7.757,15835,13.0442,44000000,155760117,FALSE,en,Released,"Drama, Mystery, Western",United States of America
+10735,What a Girl Wants,27-03-2003,105,6.3,1774,3.9856,20000000,50700000,FALSE,en,Released,"Family, Comedy, Drama, Romance",United States of America
+888768,Weekend Rebels,28-09-2023,110,7.056,143,1.0796,0,0,FALSE,de,Released,"Comedy, Drama",Germany
+1229947,Telusu Kada,17-10-2025,132,4.1,13,1.0066,0,0,FALSE,te,Released,"Romance, Drama",Unknown
+533991,Stree,31-08-2018,128,7.016,221,2.0315,2800000,21000000,FALSE,hi,Released,"Horror, Comedy",India
+18360,Night at the Museum: Battle of the Smithsonian,20-05-2009,105,6.153,7548,6.2482,150000000,413106170,FALSE,en,Released,"Adventure, Fantasy, Action, Comedy, Family",United States of America
+146239,Delivery Man,10-10-2013,105,6.252,1641,2.3135,26000000,51164106,FALSE,en,Released,Comedy,"United States of America, India, Canada"
+181533,Night at the Museum: Secret of the Tomb,17-12-2014,98,6.224,6407,9.2526,127000000,363204635,FALSE,en,Released,"Adventure, Comedy, Fantasy, Family","United Kingdom, United States of America"
+739986,True Spirit,26-01-2023,109,7,277,1.8643,0,0,FALSE,en,Released,"Adventure, Drama, History","Australia, United States of America"
+1930,The Amazing Spider-Man,23-06-2012,136,6.769,19367,20.7727,215000000,758725893,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+400155,Hotel Transylvania 3: Summer Vacation,28-06-2018,97,6.841,4872,9.4297,80000000,528600000,FALSE,en,Released,"Animation, Comedy, Family, Fantasy",United States of America
+927254,The Twits,17-10-2025,99,5.8,133,4.3029,0,0,FALSE,en,Released,"Animation, Comedy, Family, Fantasy","United Kingdom, United States of America"
+278924,Mechanic: Resurrection,25-08-2016,99,6.08,3813,6.8384,40000000,125729635,FALSE,en,Released,"Action, Crime, Thriller, Adventure","United States of America, Germany, France"
+82675,Taken 2,27-09-2012,91,6.372,7364,10.1463,45000000,376100000,FALSE,en,Released,"Action, Crime, Thriller","France, Turkey, United States of America"
+698687,Transformers One,11-09-2024,104,7.98,1856,10.0971,75000000,129408392,FALSE,en,Released,"Animation, Science Fiction, Adventure, Family",United States of America
+1408162,Vishwanath & Sons,14-08-2026,161,6.966,44,11.9816,0,26596745,FALSE,ta,Released,"Drama, Romance, Comedy",India
+624401,RDX Love,11-10-2019,146,5.1,7,0.7133,0,0,FALSE,te,Released,"Romance, Drama",India
+887109,HIT: The First Case,15-07-2022,136,6.5,42,1.5049,0,839559,FALSE,hi,Released,Thriller,India
+1122932,See You on Venus,20-07-2023,95,7.026,234,1.6739,0,0,FALSE,en,Released,"Romance, Drama",United States of America
+1368881,Ladies First,21-05-2026,94,5.93,577,5.5526,0,0,FALSE,en,Released,"Comedy, Fantasy",United States of America
+116711,Epic,15-05-2013,102,6.571,3056,5.7736,100000000,268426634,FALSE,en,Released,"Animation, Adventure, Family, Fantasy",United States of America
+8358,Cast Away,22-12-2000,143,7.667,12748,10.0236,90000000,429632142,FALSE,en,Released,"Adventure, Drama",United States of America
+862558,Ivy + Bean,02-09-2022,58,6.7,13,1.1107,0,0,FALSE,en,Released,"Family, Adventure, Comedy",United States of America
+1255350,Find Me Falling,18-07-2024,94,6.559,185,1.2791,0,0,FALSE,en,Released,"Romance, Comedy, Music","Cyprus, United States of America"
+226486,Tammy,02-07-2014,97,5.342,1312,2.3585,20000000,100375432,FALSE,en,Released,Comedy,United States of America
+77883,The Possession,30-08-2012,92,6.026,1770,2.9761,14000000,85446075,FALSE,en,Released,"Horror, Thriller","United States of America, Canada"
+42888,How Do You Know,17-12-2010,121,5.3,1089,2.3915,120000000,48668907,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+73723,The Lorax,01-03-2012,86,6.542,4048,10.7603,70000000,349305397,FALSE,en,Released,"Animation, Family","United States of America, Japan"
+1593,Night at the Museum,20-12-2006,108,6.6,11361,9.2471,110000000,574480841,FALSE,en,Released,"Fantasy, Family, Comedy","United States of America, United Kingdom"
+209410,Shuddh Desi Romance,06-09-2013,126,5.7,70,0.4778,0,0,FALSE,hi,Released,"Drama, Romance",India
+419635,Kodachrome,08-09-2017,105,6.8,503,1.6375,0,0,FALSE,en,Released,"Drama, Comedy",United States of America
+551332,The Two Popes,27-11-2019,125,7.47,3264,3.2605,0,232638,FALSE,en,Released,"Drama, History",United States of America
+976827,Dhak Dhak,13-10-2023,140,5.9,14,0.2354,0,0,FALSE,hi,Released,"Adventure, Drama",India
+597219,The Half of It,01-05-2020,104,7.085,1641,2.8507,0,0,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+213681,Masterminds,29-09-2016,95,5.756,1920,3.5724,25000000,29200000,FALSE,en,Released,"Action, Comedy, Crime",United States of America
+346685,The Girl on the Train,05-10-2016,112,6.44,6247,5.1844,45000000,173200000,FALSE,en,Released,"Crime, Mystery, Thriller","India, United States of America"
+714338,Bulbbul,24-06-2020,94,6.6,185,1.4856,0,0,FALSE,hi,Released,"Horror, Fantasy, Thriller",India
+457332,Hidden Strike,06-07-2023,103,6.858,1122,3.7864,80000000,0,FALSE,en,Released,"Action, Comedy, Thriller, Adventure","China, United States of America, Thailand"
+1362608,Little Siberia,20-03-2025,105,5.94,83,0.9306,0,0,FALSE,fi,Released,"Comedy, Thriller, Drama, Crime","Finland, Sweden"
+749274,Cry Macho,16-09-2021,104,5.9,1162,2.9593,33000000,16510734,FALSE,en,Released,"Drama, Western",United States of America
+923632,The Tinder Swindler,02-02-2022,114,6.951,1178,2.0174,0,0,FALSE,en,Released,"Documentary, Crime","United Kingdom, United States of America"
+801526,Darlings,05-08-2022,134,6.977,86,1.0725,0,0,FALSE,hi,Released,Comedy,India
+2567,The Aviator,17-12-2004,170,7.21,6113,7.3641,110000000,213719942,FALSE,en,Released,Drama,"United States of America, Canada, Germany"
+303858,Money Monster,12-05-2016,99,6.432,3230,2.576,27000000,93282604,FALSE,en,Released,"Thriller, Drama",United States of America
+462,Erin Brockovich,17-03-2000,131,7.43,3839,6.2928,52000000,256271286,FALSE,en,Released,Drama,United States of America
+385128,F9,19-05-2021,143,7,7972,6.9069,200000000,726229501,FALSE,en,Released,"Action, Adventure, Crime",United States of America
+46387,Hum Aapke Hain Koun..!,05-08-1994,207,6.6,134,1.3036,0,81653611,FALSE,hi,Released,"Drama, Romance, Music, Family",India
+891473,Pakka Commercial,01-07-2022,160,4,11,0.4862,3771663,0,FALSE,te,Released,"Comedy, Crime, Action",India
+58233,Johnny English Reborn,15-09-2011,101,6.254,3735,5.0659,45000000,160078586,FALSE,en,Released,"Crime, Action, Comedy","United Kingdom, United States of America"
+44978,Golmaal 3,05-11-2010,140,5.6,105,0.8744,4800000,20000000,FALSE,hi,Released,"Comedy, Family",India
+57158,The Hobbit: The Desolation of Smaug,11-12-2013,161,7.58,14818,14.8719,250000000,958400000,FALSE,en,Released,"Fantasy, Adventure, Action","New Zealand, United States of America"
+817648,Home Team,28-01-2022,95,6.612,818,2.2882,44600000,0,FALSE,en,Released,"Family, Comedy, Drama",United States of America
+164457,Out of the Furnace,12-11-2013,116,6.6,2212,2.9729,22000000,15400000,FALSE,en,Released,"Thriller, Drama, Crime","United States of America, United Kingdom"
+437380,The Skin of the Wolf,09-03-2018,110,5.503,154,0.8597,0,0,FALSE,es,Released,"Romance, Drama",Spain
+263428,Anaamika,01-05-2014,145,4.4,5,0.2312,0,0,FALSE,ta,Released,"Thriller, Mystery, Drama",India
+1261188,The Swedish Connection,13-02-2026,102,7.321,92,3.2086,0,0,FALSE,sv,Released,"Drama, History, War",Sweden
+873126,My Name Is Vendetta,30-11-2022,90,6.606,672,3.1651,0,0,FALSE,it,Released,"Action, Crime, Adventure, Thriller",Italy
+696806,The Adam Project,11-03-2022,106,6.979,5276,7.1017,116000000,0,FALSE,en,Released,"Adventure, Science Fiction, Comedy",United States of America
+1117857,In Your Dreams,07-11-2025,87,6.9,276,4.0042,0,0,FALSE,en,Released,"Adventure, Animation, Comedy, Family, Fantasy",United States of America
+1422179,The Wrong Track,27-02-2025,94,6.421,38,0.9957,0,0,FALSE,no,Released,"Comedy, Drama",Norway
+454992,The Spy Who Dumped Me,02-08-2018,117,6.362,2449,5.3914,40000000,33562069,FALSE,en,Released,"Comedy, Action, Adventure",United States of America
+551271,Medieval,08-09-2022,126,6.84,569,2.2118,23000000,4311284,FALSE,en,Released,"Action, Drama, History","Czech Republic, United States of America"
+494974,Red Joan,13-09-2018,101,6.608,407,2.2582,0,0,FALSE,en,Released,"Thriller, History",United Kingdom
+840427,The Father Who Moves Mountains,23-07-2021,108,5.8,99,1.1424,0,0,FALSE,ro,Released,"Drama, Thriller","Romania, Sweden"
+1310086,Off Track 2,23-05-2025,98,5.417,18,0.9351,0,0,FALSE,sv,Released,"Comedy, Drama",Sweden
+276839,Home Sweet Hell,13-03-2015,98,5.439,514,2.1953,3000000,0,FALSE,en,Released,"Comedy, Thriller",United States of America
+267193,Grimsby,24-02-2016,83,5.956,2647,5.0991,35000000,28000000,FALSE,en,Released,"Action, Comedy","United Kingdom, United States of America"
+500840,I'm Thinking of Ending Things,28-08-2020,135,6.5,2330,3.1712,0,0,FALSE,en,Released,"Mystery, Thriller, Drama",United States of America
+1589248,"My Best Friend, His Girlfriend and Me",14-08-2026,98,6.3,45,3.1399,0,0,FALSE,de,Released,Comedy,Germany
+772530,Stolen Vacation,31-08-2023,92,3,2,0.2468,0,0,FALSE,es,Released,Comedy,Mexico
+1339876,Mardaani 3,30-01-2026,131,7.6,45,3.5267,0,0,FALSE,hi,Released,"Action, Crime, Thriller",India
+1512084,Baby Do Die Do,03-07-2026,125,6.6,7,2.3242,0,721219,FALSE,hi,Released,"Mystery, Thriller, Crime, Action",India
+463684,Velvet Buzzsaw,01-02-2019,112,5.376,2064,1.812,21000000,0,FALSE,en,Released,"Thriller, Mystery, Horror",United States of America
+60378,Hitler: A Career,08-07-1977,150,7.4,88,1.0635,0,0,FALSE,de,Released,"Documentary, History",Germany
+49046,All Quiet on the Western Front,07-10-2022,147,7.738,5073,10.4058,20000000,0,FALSE,de,Released,"War, Drama",Germany
+1202235,Daaku Maharaaj,12-01-2025,147,5.4,23,1.3791,0,0,FALSE,te,Released,"Action, Crime, Drama, Thriller",India
+561,Constantine,08-02-2005,121,7.217,8732,13.9203,100000000,230900000,FALSE,en,Released,"Fantasy, Action, Horror","Germany, United States of America"
+558449,Gladiator II,13-11-2024,148,6.583,4899,14.8562,310000000,462180717,FALSE,en,Released,"Action, Adventure, Drama",United States of America
+1214506,Will & Harper,12-09-2024,114,7.29,131,1.822,0,0,FALSE,en,Released,"Documentary, Comedy",United States of America
+465003,The Red Sea Diving Resort,28-07-2019,130,6.798,889,2.7723,0,0,FALSE,en,Released,"Drama, Thriller, History","Canada, United States of America"
+1217392,Curry & Cyanide: The Jolly Joseph Case,22-12-2023,95,6.776,49,0.6369,0,0,FALSE,ml,Released,"Documentary, Crime",India
+327331,The Dirt,18-03-2019,108,7.443,1377,2.5857,0,0,FALSE,en,Released,"Drama, Music, Comedy",United States of America
+13668,Catch and Release,20-10-2006,111,5.926,620,2.1803,25000000,16162580,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+1266321,Inside the Mind of a Dog,09-08-2024,75,7.025,59,1.249,0,0,FALSE,en,Released,Documentary,United States of America
+4232,Scream,20-12-1996,112,7.439,8418,14.9952,14000000,173046663,FALSE,en,Released,"Crime, Horror, Mystery",United States of America
+1225915,Jewel Thief - The Heist Begins,24-04-2025,118,6.6,98,2.1105,0,0,FALSE,hi,Released,"Action, Thriller",India
+682507,Where the Crawdads Sing,14-07-2022,126,7.495,2447,5.6002,24000000,144353965,FALSE,en,Released,"Drama, Mystery, Romance",United States of America
+1375161,Don't Move,11-09-2026,94,5.079,38,12.9691,0,0,FALSE,en,Released,"Horror, Thriller","Canada, United States of America"
+1581,The Holiday,05-12-2006,136,7.102,5845,10.2786,85000000,205233866,FALSE,en,Released,"Comedy, Romance",United States of America
+406759,Moonfall,02-02-2022,131,6.275,3880,5.1775,146000000,67319703,FALSE,en,Released,"Science Fiction, Action","Hong Kong, United Kingdom, United States of America"
+82687,The Guilt Trip,19-12-2012,95,5.614,789,1.985,40000000,41863726,FALSE,en,Released,Comedy,United States of America
+7839,Wedding Daze,09-09-2006,90,5.663,435,2.2796,0,11294016,FALSE,en,Released,"Comedy, Romance",United States of America
+431580,Abominable,19-09-2019,97,7.452,2266,4.3421,75000000,190304772,FALSE,en,Released,"Family, Animation, Adventure, Comedy, Fantasy","China, United States of America"
+643438,Motichoor Chaknachoor,15-11-2019,150,6.4,27,0.6154,0,0,FALSE,hi,Released,"Romance, Drama",India
+887645,Just Short of Perfect,18-11-2021,94,6.027,130,1.2932,0,0,FALSE,pt,Released,"Romance, Comedy",Brazil
+4964,Knocked Up,01-06-2007,129,6.308,4493,5.0267,30000000,219900000,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+638974,Murder Mystery 2,28-03-2023,91,6.347,2087,3.8656,0,0,FALSE,en,Released,"Comedy, Mystery, Crime, Action, Adventure",United States of America
+1493,Miss Congeniality,22-12-2000,110,6.533,4406,5.319,45000000,212000000,FALSE,en,Released,"Comedy, Crime, Action",United States of America
+301337,Downsizing,22-12-2017,135,5.427,4260,5.1144,68000000,55003890,FALSE,en,Released,"Drama, Science Fiction, Comedy",United States of America
+9603,Clueless,19-07-1995,97,7.231,5000,7.1863,12000000,56631572,FALSE,en,Released,"Comedy, Romance",United States of America
+58767,Sniper: Reloaded,26-04-2011,91,5.775,242,2.0905,0,0,FALSE,en,Released,"War, Action, Thriller, Drama","United States of America, South Africa, Germany"
+1660940,Nee Forever,27-03-2026,133,0,0,0.6777,0,0,FALSE,ta,Released,"Drama, Romance",India
+336050,Son of Saul,11-06-2015,107,7.132,1204,1.8514,1000000,1777043,FALSE,hu,Released,"War, Drama, Thriller",Hungary
+2196,Death at a Funeral,17-08-2007,91,6.922,2021,4.0771,9000000,46789413,FALSE,en,Released,"Comedy, Drama","Germany, United Kingdom, United States of America"
+14752,Dil Chahta Hai,24-07-2001,183,6.91,361,1.4384,2079000,4099000,FALSE,hi,Released,"Drama, Romance",India
+521777,Good Boys,14-08-2019,90,6.825,2100,3.5138,20000000,111037232,FALSE,en,Released,Comedy,United States of America
+1379877,Azaad,17-01-2025,147,6.2,13,1.0165,9400000,1078000,FALSE,hi,Released,"Drama, Action",India
+421920,Tabaluga,06-12-2018,90,5.972,18,1.2058,0,0,FALSE,de,Released,"Family, Animation",Germany
+1068452,Hi Nanna,07-12-2023,155,7.91,83,1.6503,7819000,9184966,FALSE,te,Released,"Drama, Family, Romance",India
+1255030,Secrets of the Neanderthals,02-05-2024,80,6.6,60,1.3626,0,0,FALSE,en,Released,"Documentary, Mystery, History",United Kingdom
+531949,Father of the Year,20-07-2018,94,5.414,509,1.5231,0,0,FALSE,en,Released,Comedy,United States of America
+844185,Unfrosted,30-04-2024,97,5.355,406,3.0826,0,0,FALSE,en,Released,"Comedy, History",United States of America
+1219552,Weddings and Wokes: A Family Dilemma,19-12-2024,90,6.323,82,0.6816,0,0,FALSE,de,Released,Comedy,"Austria, Germany"
+293167,Kong: Skull Island,08-03-2017,118,6.557,11479,12.5808,185000000,566652812,FALSE,en,Released,"Action, Adventure, Fantasy","China, United States of America"
+894154,Khel Khel Mein,14-11-2021,131,0,0,0.6928,0,0,FALSE,ur,Released,"Drama, History",Pakistan
+1015981,Jolly LLB 3,19-09-2025,156,6.5,58,2.1545,0,0,FALSE,hi,Released,"Drama, Comedy",India
+49521,Man of Steel,12-06-2013,143,6.662,16825,16.4387,225000000,668045518,FALSE,en,Released,"Action, Adventure, Science Fiction","United Kingdom, United States of America"
+1271,300,07-03-2007,117,7.211,15299,11.5666,65000000,456082343,FALSE,en,Released,"Action, Adventure, War",United States of America
+44564,The Dilemma,13-01-2011,111,5.361,956,2.1357,70000000,67112664,FALSE,en,Released,"Comedy, Drama",United States of America
+315635,Spider-Man: Homecoming,05-07-2017,133,7.332,24261,25.0888,175000000,880978185,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+431530,A Bad Moms Christmas,04-08-2017,104,6.31,2258,4.0324,28000000,130560428,FALSE,en,Released,Comedy,"United States of America, China"
+1403737,Funky,13-02-2026,125,6.1,7,1.5071,0,0,FALSE,te,Released,"Comedy, Romance, Drama",India
+10096,13 Going on 30,13-04-2004,98,6.775,5738,7.0322,37000000,96458118,FALSE,en,Released,"Comedy, Fantasy, Romance",United States of America
+338952,Fantastic Beasts: The Crimes of Grindelwald,14-11-2018,134,6.825,11804,7.2734,200000000,654900000,FALSE,en,Released,"Fantasy, Adventure","United Kingdom, United States of America"
+7518,Over the Hedge,17-05-2006,83,6.6,5055,7.4303,80000000,343397247,FALSE,en,Released,"Adventure, Animation, Comedy, Family",United States of America
+224260,Vadh,29-03-2002,132,7,9,0.4817,0,0,FALSE,hi,Released,"Mystery, Thriller",India
+393569,Text for You,15-09-2016,107,6.599,126,0.8378,0,0,FALSE,de,Released,"Romance, Comedy, Drama",Germany
+1083433,I Know What You Did Last Summer,16-07-2025,111,5.574,934,6.4776,18000000,64808120,FALSE,en,Released,"Horror, Thriller, Mystery",United States of America
+1407437,Andhra King Taluka,26-11-2025,166,5.7,14,1.235,0,0,FALSE,te,Released,"Action, Drama, Romance, Family",India
+19543,Anacondas: Trail of Blood,16-07-2009,89,4.588,375,4.067,0,0,FALSE,en,Released,"Adventure, Horror, Thriller, TV Movie","United States of America, Romania"
+927342,Amaran,31-10-2024,169,7.4,273,2.5605,14700000,39200000,FALSE,ta,Released,"Action, Drama, Adventure, War",India
+560391,Downhill,06-02-2020,87,5.21,328,1.8378,0,7547254,FALSE,en,Released,"Drama, Comedy",United States of America
+11237,Anacondas: The Hunt for the Blood Orchid,25-08-2004,96,5.507,1162,6.2222,20000000,70992898,FALSE,en,Released,"Adventure, Horror, Thriller",United States of America
+663459,Jungle Beat: The Movie,26-06-2020,89,6.9,127,1.204,0,0,FALSE,en,Released,"Family, Animation, Science Fiction, Comedy",Mauritius
+1361622,Honeymoon Crasher,11-02-2025,93,5.662,176,2.3112,0,0,FALSE,fr,Released,Comedy,France
+809309,Hurdang,08-04-2022,122,5.9,5,0.615,0,0,FALSE,hi,Released,"Drama, Romance",India
+785457,Afterlife of the Party,02-09-2021,109,6.655,503,2.2031,0,0,FALSE,en,Released,"Fantasy, Comedy, Drama",United States of America
+755836,Chandigarh Kare Aashiqui,10-12-2021,117,6,53,0.8377,0,0,FALSE,hi,Released,"Drama, Romance",India
+1232546,Until Dawn,23-04-2025,103,6.235,1669,6.5799,15000000,54105064,FALSE,en,Released,"Horror, Mystery",United States of America
+1018972,Ayalvaashi,21-04-2023,107,7.2,5,0.4188,0,0,FALSE,ml,Released,"Drama, Comedy",India
+755898,War of the Worlds,29-07-2025,91,4.038,1208,89.0944,10000000,0,FALSE,en,Released,"Science Fiction, Thriller",United States of America
+594634,Close to the Horizon,10-10-2019,117,7.8,514,1.94,0,0,FALSE,de,Released,"Romance, Drama",Germany
+334517,The Siege of Jadotville,19-09-2016,108,7.08,992,2.7887,0,0,FALSE,en,Released,"War, Drama, Thriller",Ireland
+1813,The Devil's Advocate,17-10-1997,144,7.482,7197,10.1664,57000000,153000000,FALSE,en,Released,"Horror, Drama, Mystery","Germany, United States of America"
+274870,Passengers,21-12-2016,116,6.955,14678,6.495,110000000,303144152,FALSE,en,Released,"Drama, Romance, Science Fiction",United States of America
+1239511,Lucky Baskhar,30-10-2024,151,7.633,113,3.2997,0,0,FALSE,te,Released,"Thriller, Crime, Drama",India
+82992,Fast & Furious 6,21-05-2013,130,6.8,11491,1.0967,160000000,788700000,FALSE,en,Released,"Action, Thriller, Crime",United States of America
+7303,Maid in Manhattan,13-12-2002,105,6.134,2107,3.1596,55000000,154906693,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+1371202,iHostage,18-04-2025,100,5.925,345,2.2371,0,0,FALSE,nl,Released,"Thriller, Crime, Drama",Netherlands
+555285,"Are You There God? It's Me, Margaret.",29-03-2023,106,7.114,557,3.4281,30000000,21800000,FALSE,en,Released,"Comedy, Drama",United States of America
+22881,The Blind Side,20-11-2009,129,7.658,7092,6.8963,29000000,309231694,FALSE,en,Released,Drama,United States of America
+945337,Sukhee,22-09-2023,139,6,13,0.6494,0,0,FALSE,hi,Released,"Comedy, Drama","India, United States of America"
+59861,Larry Crowne,30-06-2011,98,5.991,1476,2.7152,30000000,75055070,FALSE,en,Released,"Comedy, Romance, Drama","United States of America, France"
+493529,Dungeons & Dragons: Honor Among Thieves,23-03-2023,134,7.351,5084,10.3655,151000000,208200000,FALSE,en,Released,"Adventure, Fantasy, Comedy","Canada, United States of America"
+1635276,Eat Pray Bark,01-04-2026,91,5.569,124,3.0533,0,0,FALSE,de,Released,Comedy,Germany
+1070186,Eko,21-11-2025,127,7.367,45,1.2103,0,0,FALSE,ml,Released,"Drama, Mystery",India
+1511057,Roommates,13-04-2026,108,6.382,182,5.4659,30000000,0,FALSE,en,Released,Comedy,United States of America
+866413,You People,20-01-2023,117,5.597,831,2.3054,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+262841,Monster Trucks,21-12-2016,104,6.14,992,4.3762,125000000,64493915,FALSE,en,Released,"Action, Comedy, Science Fiction",United States of America
+11371,The Score,13-07-2001,124,6.701,1986,3.188,68000000,113579918,FALSE,en,Released,"Action, Crime, Thriller, Mystery, Drama","Germany, United States of America"
+331,Jurassic Park III,18-07-2001,92,6.179,8193,0.4456,93000000,368780809,FALSE,en,Released,"Adventure, Thriller, Science Fiction, Action",United States of America
+429351,12 Strong,18-01-2018,130,6.376,3294,4.5451,35000000,67450815,FALSE,en,Released,"War, Action, History",United States of America
+547016,The Old Guard,09-07-2020,125,7.076,5053,5.9808,70000000,0,FALSE,en,Released,"Action, Fantasy",United States of America
+1124876,Ulajh,02-08-2024,134,5.6,20,0.7561,4300000,1100000,FALSE,hi,Released,"Drama, Thriller",India
+541134,The Good Nurse,19-10-2022,121,6.862,1536,2.9109,0,0,FALSE,en,Released,"Drama, Crime, Mystery",United States of America
+173480,The Other Shore: The Diana Nyad Story,23-07-2013,95,6.8,10,0.3889,0,0,FALSE,en,Released,Documentary,Unknown
+1534291,Ufff Yeh Siyapaa,05-09-2025,116,5,4,0.4972,0,0,FALSE,hi,Released,"Comedy, Action",India
+152737,August: Osage County,26-12-2013,121,6.869,1641,3.2214,25000000,74188937,FALSE,en,Released,"Comedy, Drama",United States of America
+464052,Wonder Woman 1984,16-12-2020,151,6.335,9371,10.2245,200000000,169601036,FALSE,en,Released,"Action, Adventure, Fantasy",United States of America
+1195506,Novocaine,03-03-2025,110,6.746,1880,5.9769,18000000,34536061,FALSE,en,Released,"Action, Comedy, Thriller",United States of America
+1100988,28 Years Later,18-06-2025,115,6.596,3162,13.815,60000000,151308832,FALSE,en,Released,"Horror, Thriller, Science Fiction","United Kingdom, United States of America"
+649409,No Sudden Move,24-06-2021,115,6.367,869,2.8865,0,0,FALSE,en,Released,"Crime, Thriller",United States of America
+1191658,Cyberbunker: The Criminal Underworld,07-11-2023,102,6.6,43,0.9243,0,0,FALSE,de,Released,Documentary,Germany
+840882,The Weekend Away,03-03-2022,90,6,840,1.8047,0,0,FALSE,en,Released,"Thriller, Mystery",United Kingdom
+628534,The White Tiger,13-01-2021,125,6.983,1054,2.6703,0,0,FALSE,en,Released,"Drama, Crime, Mystery","Singapore, United States of America, India"
+767,Harry Potter and the Half-Blood Prince,15-07-2009,153,7.682,21451,24.6177,250000000,933959197,FALSE,en,Released,"Adventure, Fantasy","United Kingdom, United States of America"
+1254624,Night Always Comes,15-08-2025,108,6.061,313,2.7133,0,0,FALSE,en,Released,"Drama, Crime, Thriller","United Kingdom, United States of America"
+476378,Kevyn Aucoin Beauty & the Beast in Me,07-07-2017,90,7.5,2,0.5838,0,0,FALSE,en,Released,Documentary,Unknown
+335983,Venom,28-09-2018,112,6.819,17816,13.4258,116000000,856085151,FALSE,en,Released,"Science Fiction, Action","China, United States of America"
+1241693,Do Deewane Seher Mein,20-02-2026,137,6.7,21,2.122,0,0,FALSE,hi,Released,"Romance, Drama, Comedy",India
+1214835,De De Pyaar De 2,13-11-2025,146,6.364,22,1.3656,0,0,FALSE,hi,Released,"Comedy, Romance, Drama",India
+22803,Law Abiding Citizen,15-10-2009,109,7.394,5953,7.7375,53000000,127900000,FALSE,en,Released,"Drama, Crime, Thriller","United Kingdom, United States of America"
+948713,The Last Kingdom: Seven Kings Must Die,14-04-2023,111,7.2,915,3.5392,0,0,FALSE,en,Released,"Action, Adventure, War",United Kingdom
+739547,Thelma the Unicorn,17-05-2024,93,6.9,202,3.8658,0,0,FALSE,en,Released,"Animation, Fantasy, Family",United States of America
+959098,Autumn and the Black Jaguar,01-02-2024,100,6.602,187,1.7395,0,21719459,FALSE,fr,Released,"Adventure, Family",France
+287767,Mardaani,22-08-2014,113,6.683,131,1.5206,2100000,7600000,FALSE,hi,Released,"Action, Crime, Drama, Thriller",India
+493551,Operation Finale,29-08-2018,124,6.656,1147,2.3711,24000000,17506878,FALSE,en,Released,"Drama, History, Thriller",United States of America
+454776,Fukrey Returns,07-12-2017,135,6.492,63,1.0865,2800000,14000000,FALSE,hi,Released,"Comedy, Drama",India
+634528,The Marksman,15-01-2021,108,6.7,1803,3.4394,23000000,23076711,FALSE,en,Released,"Action, Drama, Thriller",United States of America
+38579,Marmaduke,03-06-2010,88,5.25,836,2.7968,50000000,83761844,FALSE,en,Released,"Family, Comedy",United States of America
+449563,Isn't It Romantic,13-02-2019,88,6.19,3652,3.7163,31000000,48800000,FALSE,en,Released,"Comedy, Fantasy, Romance","Canada, United States of America"
+1812427,Tih Minh: Episode 6 - The Night Birds,14-03-1919,30,0,0,0.3999,0,0,FALSE,fr,Released,"Adventure, Crime",Unknown
+278154,Ice Age: Collision Course,23-06-2016,95,6.117,5039,11.3418,105000000,408579038,FALSE,en,Released,"Adventure, Animation, Family, Comedy, Science Fiction",United States of America
+634492,Madame Web,14-02-2024,117,5.241,2772,7.5757,80000000,100498764,FALSE,en,Released,"Action, Fantasy",United States of America
+1300116,Fall for Me,20-08-2025,103,6.117,247,4.678,0,0,FALSE,de,Released,"Romance, Thriller",Germany
+719221,Tarot,01-05-2024,92,6.328,1493,5.0457,8000000,49256239,FALSE,en,Released,Horror,United States of America
+1323267,Sorgavaasal,29-11-2024,135,6.9,9,0.6906,3000000,0,FALSE,ta,Released,"Action, Crime, Thriller, Drama",India
+622977,The Last Vermeer,11-09-2019,118,6.526,152,2.3828,0,0,FALSE,en,Released,"Drama, History",United States of America
+197629,Tour de Force,12-06-2013,98,5.6,67,0.9058,0,0,FALSE,fr,Released,Comedy,France
+389053,The Do-Over,27-05-2016,108,5.718,1670,3.8146,0,0,FALSE,en,Released,"Action, Adventure, Comedy, Mystery","United States of America, Puerto Rico"
+7131,Van Helsing,03-05-2004,132,6.434,6954,19.4466,160000000,300257475,FALSE,en,Released,"Horror, Adventure, Action","Czech Republic, United States of America"
+1124619,Bride Hard,19-06-2025,105,5.419,215,2.9092,20000000,2056468,FALSE,en,Released,"Action, Comedy","United States of America, Cyprus"
+464889,Sniper: Ultimate Kill,03-10-2017,93,6.429,389,4.0139,0,0,FALSE,en,Released,Action,United States of America
+1487,Hellboy,02-04-2004,122,6.678,7727,6.5557,66000000,99318987,FALSE,en,Released,"Fantasy, Action",United States of America
+575264,Mission: Impossible - Dead Reckoning Part One,08-07-2023,164,7.501,5527,12.051,220000000,571125435,FALSE,en,Released,"Action, Adventure, Thriller",United States of America
+479,Shaft,15-06-2000,99,6.026,1537,4.0451,46000000,107626125,FALSE,en,Released,"Action, Adventure, Crime, Thriller","United States of America, Germany"
+8373,Transformers: Revenge of the Fallen,19-06-2009,150,6.229,9544,4.2827,200000000,836304167,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+500682,The Highwaymen,15-03-2019,133,6.774,2347,3.102,49000000,0,FALSE,en,Released,"Crime, Drama, Thriller",United States of America
+943930,Tin & Tina,24-03-2023,119,5.9,480,1.7654,0,0,FALSE,es,Released,"Horror, Thriller, Mystery","Spain, United States of America"
+1233069,Exterritorial,29-04-2025,109,6.6,698,2.6684,0,0,FALSE,de,Released,"Thriller, Action","Germany, Austria"
+1081727,Thalaikoothal,03-02-2023,142,6.5,4,0.3942,0,0,FALSE,ta,Released,"Drama, Family",India
+711,Finding Forrester,21-12-2000,136,7.123,1296,3.4334,43000000,80100000,FALSE,en,Released,"Drama, History",United States of America
+957999,Thank You For Coming,06-10-2023,117,4.7,13,0.7844,0,0,FALSE,hi,Released,"Comedy, Drama",India
+159824,Hotel Transylvania 2,21-09-2015,89,6.767,6343,9.252,80000000,473200000,FALSE,en,Released,"Animation, Comedy, Family, Fantasy",United States of America
+1019420,Irish Wish,14-03-2024,94,6.107,551,2.2443,0,0,FALSE,en,Released,"Romance, Comedy, Fantasy",United States of America
+1581099,Kevin Hart: Acting My Age,23-11-2025,66,6.3,32,1.8009,0,0,FALSE,en,Released,Comedy,United States of America
+278,The Shawshank Redemption,23-09-1994,142,8.734,31860,45.4849,25000000,28341469,FALSE,en,Released,"Drama, Crime",United States of America
+9757,Norbit,08-02-2007,102,5.732,2736,8.2853,10000000,159814490,FALSE,en,Released,Comedy,United States of America
+1370032,8 Vasantalu,20-06-2025,138,6.9,8,0.8371,0,0,FALSE,te,Released,"Drama, Romance",India
+34813,The Losers,23-04-2010,97,6.259,2082,4.3268,25000000,23580000,FALSE,en,Released,"Action, Adventure, Crime, Mystery, Thriller","United States of America, France"
+1074641,Ramabanam,05-05-2023,143,3.5,8,0.8984,0,0,FALSE,te,Released,"Action, Comedy",India
+49051,The Hobbit: An Unexpected Journey,12-12-2012,169,7.389,20346,19.0601,250000000,1021103568,FALSE,en,Released,"Adventure, Fantasy, Action","New Zealand, United States of America"
+726209,Leave the World Behind,22-11-2023,140,6.363,3533,17.484,0,0,FALSE,en,Released,"Drama, Mystery, Thriller",United States of America
+934878,Sherdil: The Pilibhit Saga,24-06-2022,121,5.9,5,0.4598,0,0,FALSE,hi,Released,Drama,India
+9910,Two for the Money,07-10-2005,122,6.071,754,2.3917,35000000,30526509,FALSE,en,Released,"Comedy, Crime, Drama, Thriller",United States of America
+718821,Twisters,10-07-2024,123,6.744,3273,10.4409,155000000,372262265,FALSE,en,Released,"Action, Thriller",United States of America
+376426,Tony Robbins: I Am Not Your Guru,15-07-2016,115,6.395,110,1.1108,0,0,FALSE,en,Released,Documentary,United States of America
+51497,Fast Five,20-04-2011,131,7.2,9234,1.2811,125000000,626100000,FALSE,en,Released,"Action, Thriller, Crime",United States of America
+293125,No Pressure,01-09-2010,4,7,2,0.4749,0,0,FALSE,en,Released,"Comedy, Horror",Unknown
+829487,Je m'appelle Agneta,28-04-2026,114,6.747,93,3.1567,0,0,FALSE,sv,Released,"Comedy, Drama, Romance",Sweden
+7484,Open Season,27-09-2006,86,6.203,3116,6.2847,85000000,200811689,FALSE,en,Released,"Animation, Family, Adventure, Comedy",United States of America
+736526,Troll,30-11-2022,104,6.528,2145,3.3324,0,0,FALSE,no,Released,"Fantasy, Action, Adventure",Norway
+49444,Kung Fu Panda 2,25-05-2011,91,7.091,8292,12.0363,150000000,665692281,FALSE,en,Released,"Animation, Family, Comedy, Action",United States of America
+9352,EuroTrip,20-02-2004,92,6.634,3169,6.8395,25000000,22605153,FALSE,en,Released,Comedy,"United States of America, Czech Republic"
+870028,The Accountant²,23-04-2025,133,7.067,2054,8.7934,80000000,103223366,FALSE,en,Released,"Mystery, Crime, Thriller",United States of America
+352179,Septembers of Shiraz,15-09-2015,110,5.917,109,1.4623,0,0,FALSE,en,Released,"Drama, Thriller",United States of America
+1904,Memoirs of a Geisha,06-12-2005,146,7.632,3498,6.2449,85000000,162242962,FALSE,en,Released,"Drama, Romance, History",United States of America
+1029119,Minions & More Volume 1,27-09-2022,44,7,338,3.2781,0,0,FALSE,en,Released,"Animation, Adventure, Comedy, Family",United States of America
+851238,Guglhupfgeschwader,04-08-2022,97,6.324,68,0.3397,0,0,FALSE,de,Released,"Comedy, Crime",Germany
+825309,Together Free,10-08-2021,80,6.2,3,0.0814,0,0,FALSE,en,Released,Documentary,Germany
+1290703,Oru Durooha Saahacharyathil,15-04-2026,135,5.6,7,1.1836,0,0,FALSE,ml,Released,"Comedy, Thriller",India
+355008,Special Correspondents,22-04-2016,100,5.784,587,1.5538,0,0,FALSE,en,Released,Comedy,"Canada, United Kingdom"
+859585,Toscana,18-05-2022,90,5.8,215,1.3088,0,0,FALSE,da,Released,"Comedy, Romance, Drama",Denmark
+48988,Hall Pass,25-02-2011,105,5.758,2217,3.2539,36000000,83200000,FALSE,en,Released,"Comedy, Romance",United States of America
+14560,Paul Blart: Mall Cop,15-01-2009,91,5.445,2823,3.8386,26000000,183293131,FALSE,en,Released,"Action, Adventure, Comedy, Family",United States of America
+1053348,The Buckingham Murders,13-09-2024,107,5.8,33,0.8109,0,0,FALSE,en,Released,"Crime, Mystery, Thriller","India, United Kingdom"
+9032,Big Daddy,25-06-1999,93,6.487,3717,4.083,34200000,234801895,FALSE,en,Released,"Comedy, Drama",United States of America
+748167,Uglies,12-09-2024,100,5.66,1008,2.8904,0,0,FALSE,en,Released,"Science Fiction, Adventure, Action",United States of America
+9981,Kicking & Screaming,13-05-2005,95,5.8,710,2.3542,45000000,56070433,FALSE,en,Released,"Family, Comedy",United States of America
+36557,Casino Royale,14-11-2006,144,7.581,12229,15.8937,150000000,599045960,FALSE,en,Released,"Adventure, Action, Thriller","United Kingdom, United States of America"
+335988,Transformers: The Last Knight,16-06-2017,154,6.06,6979,9.6652,217000000,605425157,FALSE,en,Released,"Action, Adventure, Science Fiction",United States of America
+592834,My Spy,09-01-2020,99,6.861,1463,3.6066,18000000,10200000,FALSE,en,Released,"Family, Action, Comedy","United States of America, Canada"
+9043,The Family Stone,15-12-2005,103,6.283,1204,3.9245,19000000,92884429,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+616,The Last Samurai,05-12-2003,154,7.613,7923,10.7454,140000000,456800000,FALSE,en,Released,"Drama, Action, War",United States of America
+14214,Thoda Pyaar Thoda Magic,27-06-2008,145,5.5,56,0.8178,0,0,FALSE,hi,Released,"Drama, Comedy",India
+338762,Bloodshot,05-03-2020,110,6.663,5413,4.7256,42000000,39861118,FALSE,en,Released,"Action, Science Fiction, Adventure","United States of America, China"
+1628367,Kartavya,15-05-2026,109,6.9,37,2.8007,0,0,FALSE,hi,Released,"Crime, Drama, Thriller",India
+774054,The Minimalists: Less Is Now,01-01-2021,53,6.1,153,0.5091,84919,0,FALSE,en,Released,Documentary,United States of America
+1297842,GOAT,11-02-2026,100,8.011,1162,22.1673,90000000,193566330,FALSE,en,Released,"Animation, Comedy, Family",United States of America
+667538,Transformers: Rise of the Beasts,06-06-2023,127,7.147,5525,13.9515,195000000,441381193,FALSE,en,Released,"Science Fiction, Adventure, Action",United States of America
+210577,Gone Girl,01-10-2014,149,7.89,20684,19.8772,61000000,370890259,FALSE,en,Released,"Mystery, Thriller, Drama",United States of America
+8328,Step Up 2: The Streets,14-02-2008,98,6.7,2486,5.0488,23000000,150988382,FALSE,en,Released,"Music, Drama, Romance",United States of America
+1311649,Son of Sardaar 2,01-08-2025,145,4.4,15,1.5457,0,303356,FALSE,hi,Released,"Comedy, Drama",India
+978592,Sleeping Dogs,21-03-2024,112,6.958,687,3.0551,0,0,FALSE,en,Released,"Mystery, Thriller, Crime, Drama","United States of America, Australia"
+706510,Desperados,01-07-2020,105,5.977,511,1.5399,0,0,FALSE,en,Released,"Comedy, Romance",United States of America
+878926,Khufiya,05-10-2023,158,6.3,59,1.3685,0,0,FALSE,hi,Released,"Crime, Thriller, Mystery",India
+665,Ben-Hur,18-11-1959,212,7.9,3347,8.1922,15000000,164000000,FALSE,en,Released,"History, Drama, Adventure",United States of America
+1065426,Metro... In Dino,04-07-2025,159,6.593,27,1.0853,0,0,FALSE,hi,Released,"Drama, Romance, Comedy",India
+1715,The Cider House Rules,17-12-1999,126,7.088,1347,4.4171,24000000,88500000,FALSE,en,Released,Drama,United States of America
+541495,The Man Who Feels No Pain,21-03-2019,136,6.8,82,0.8774,0,0,FALSE,hi,Released,"Action, Comedy",India
+1137914,Rangabali,07-07-2023,134,5.8,6,0.9101,0,0,FALSE,te,Released,"Romance, Comedy, Action",India
+34723,The Adventures of Huck Finn,02-04-1993,108,6.2,212,1.8887,6500000,24103594,FALSE,en,Released,"Adventure, Drama, Family",United States of America
+791373,Zack Snyder's Justice League,18-03-2021,242,8.066,11307,15.3263,70000000,0,FALSE,en,Released,"Action, Adventure, Fantasy",United States of America
+61202,Zindagi Na Milegi Dobara,15-07-2011,154,7.646,450,2.0047,7700000,160000000,FALSE,hi,Released,"Drama, Comedy, Romance","India, Spain, United Kingdom"
+1236045,Animals,09-10-2026,106,6.871,752,39.386,0,0,FALSE,en,Released,"Thriller, Drama, Action, Crime",United States of America
+1233531,Article 370,23-02-2024,158,7.132,53,1.3877,2400000,13222021,FALSE,hi,Released,"Action, Thriller, Drama",India
+802403,Ajeeb Daastaans,16-04-2021,142,6.1,49,1.3304,0,0,FALSE,hi,Released,"Drama, Romance",India
+4564,Sex and the City,12-05-2008,146,6.5,2346,7.4069,65000000,418800000,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+554230,The Lost Daughter,15-12-2021,122,6.437,1179,2.5472,5000000,703281,FALSE,en,Released,Drama,"Greece, Israel, United Kingdom, United States of America"
+617505,Hubie Halloween,07-10-2020,102,5.879,1869,3.0727,14000000,0,FALSE,en,Released,"Comedy, Mystery",United States of America
+1136867,Materialists,12-06-2025,116,6.244,1521,8.5627,20000000,107949056,FALSE,en,Released,"Romance, Drama","United States of America, Finland"
+734780,Sardar Ka Grandson,18-05-2021,140,7.1,29,0.7186,0,0,FALSE,hi,Released,"Comedy, Drama, Romance, Family",India
+1078143,Black Sunshine Baby,24-01-2023,85,6,2,0.0937,0,0,FALSE,hi,Released,Documentary,India
+513083,Wine Country,08-05-2019,103,5.503,555,1.636,0,0,FALSE,en,Released,Comedy,United States of America
+595266,Kandasamys: The Wedding,18-04-2019,98,6.9,8,0.6118,0,0,FALSE,en,Released,"Comedy, Romance",South Africa
+62883,Hum Saath Saath Hain,05-11-1999,177,6.1,103,1.0353,0,18980000,FALSE,hi,Released,"Romance, Family, Drama",India
+744991,Tribhanga,15-01-2021,95,7.1,31,0.5204,0,0,FALSE,hi,Released,"Drama, Family",India
+362140,Shaandaar,22-10-2015,144,4.3,70,1.4631,0,0,FALSE,hi,Released,"Comedy, Romance",India
+1581102,The Bombardment of Port Arthur,04-05-1904,2,0,0,0.102,0,0,FALSE,en,Released,"Documentary, War",United Kingdom
+537996,The Ballad of Buster Scruggs,09-11-2018,132,7.127,4648,6.0619,0,0,FALSE,en,Released,"Western, Comedy",United States of America
+1423253,Korean Kanakaraju,06-08-2026,165,5.917,6,1.6325,0,0,FALSE,te,Released,"Comedy, Horror, Action",India
+1315772,Minions & Monsters,24-06-2026,90,7.535,1400,52.84,85000000,526259745,FALSE,en,Released,"Adventure, Animation, Comedy, Family, Fantasy",United States of America
+646097,Rebel Ridge,27-08-2024,131,6.975,1811,9.6981,0,0,FALSE,en,Released,"Crime, Action, Thriller, Drama",United States of America
+205587,The Judge,08-10-2014,141,7.332,4636,7.2828,40000000,84419388,FALSE,en,Released,Drama,United States of America
+284296,Top Five,12-12-2014,102,6.047,516,1.5426,12000000,26117471,FALSE,en,Released,"Drama, Comedy, Romance",United States of America
+863530,Thallumaala,12-08-2022,146,6.8,50,1.0162,2450634,8824658,FALSE,ml,Released,"Comedy, Drama, Action",India
+254,King Kong,12-12-2005,188,6.906,8860,10.59,207000000,562363449,FALSE,en,Released,"Adventure, Drama, Action","New Zealand, United States of America, Germany"
+1180831,Troll 2,30-11-2025,102,6.289,553,4.4647,11200000,0,FALSE,no,Released,"Action, Fantasy, Thriller",Norway
+1045394,Butta Bomma,26-01-2023,0,6.1,9,0.7003,0,0,FALSE,te,Released,"Drama, Romance",India
+1151039,Nonnas,01-05-2025,112,6.8,553,2.7765,0,0,FALSE,en,Released,Comedy,United States of America
+1155605,Down the Rabbit Hole,30-04-2024,103,6.8,41,1.3873,0,0,FALSE,es,Released,"Comedy, Drama",Mexico
+99190,Kadhalikka Neramillai,27-02-1964,158,5.7,8,0.4658,0,0,FALSE,ta,Released,"Romance, Comedy",India
+1623125,A Gorilla Story: Told by David Attenborough,16-04-2026,78,7.962,53,4.4444,0,0,FALSE,en,Released,Documentary,"United Kingdom, United States of America"
+969681,Spider-Man: Brand New Day,29-07-2026,145,8.464,6897,350.0614,225000000,2523147515,FALSE,en,Released,"Science Fiction, Action, Adventure",United States of America
+501929,The Mitchells vs. the Machines,22-04-2021,110,7.818,3582,7.8431,75000000,0,FALSE,en,Released,"Animation, Adventure, Comedy","Hong Kong, United States of America"
+615177,Coffee & Kareem,03-04-2020,88,5.412,453,1.4541,0,0,FALSE,en,Released,"Comedy, Action, Crime",United States of America
+415842,American Assassin,14-07-2017,112,6.411,3359,4.8195,33000000,67200000,FALSE,en,Released,"Action, Adventure, Thriller","Hong Kong, United States of America"
+1148969,The (Almost) Legends,19-07-2023,97,7.9,68,0.8815,0,0,FALSE,es,Released,"Comedy, Music",Mexico
+706783,Choked: Paisa Bolta Hai,05-06-2020,114,6.4,38,0.5864,0,0,FALSE,hi,Released,"Drama, Crime, Thriller",India
+2800,Rumor Has It...,22-12-2005,97,5.68,1294,2.8157,70000000,88900000,FALSE,en,Released,"Comedy, Romance","Germany, United States of America"
+911154,Shabaash Mithu,15-07-2022,155,6.1,16,0.5378,0,0,FALSE,hi,Released,"Drama, Family",India
+1321439,The Wrong Paris,11-09-2025,107,6.722,360,2.723,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+1022074,Maareesan,25-07-2025,152,7.21,31,1.1674,1140000,860000,FALSE,ta,Released,"Thriller, Drama, Action",India
+16996,17 Again,11-03-2009,102,6.324,5596,6.3691,20000000,136300000,FALSE,en,Released,"Comedy, Fantasy",United States of America
+1220549,Winners,11-04-2024,119,6.7,6,0.5747,0,0,FALSE,de,Released,"Family, Drama",Germany
+1119173,A Beautiful Life,01-06-2023,99,6.817,279,1.4777,0,0,FALSE,da,Released,"Drama, Music, Romance","Denmark, Sweden"
+1441563,My Secret Santa,02-12-2025,93,6.179,204,2.8733,0,0,FALSE,en,Released,"Comedy, Romance",United States of America
+270946,Penguins of Madagascar,22-11-2014,92,6.551,4655,11.605,132000000,373515621,FALSE,en,Released,"Family, Animation, Adventure, Comedy",United States of America
+614479,Insidious: The Red Door,05-07-2023,107,6.553,2198,6.9962,16000000,189090647,FALSE,en,Released,"Horror, Thriller",United States of America
+1262852,Jimmy Carr: Natural Born Killer,15-04-2024,60,6.4,55,1.1362,0,0,FALSE,en,Released,Comedy,United Kingdom
+777292,Bagheera,31-10-2024,158,5.4,25,0.9303,0,0,FALSE,kn,Released,"Action, Adventure",India
+8355,Ice Age: Dawn of the Dinosaurs,26-06-2009,94,6.783,9189,12.6339,90000000,886686817,FALSE,en,Released,"Animation, Comedy, Family, Adventure",United States of America
+38356,Transformers: Dark of the Moon,28-06-2011,154,6.243,9292,3.1145,195000000,1123794079,FALSE,en,Released,"Action, Science Fiction, Adventure",United States of America
+15159,The Pink Panther 2,06-02-2009,92,5.706,1323,3.4722,70000000,75871032,FALSE,en,Released,"Comedy, Mystery",United States of America
+1081726,Bheed,24-03-2023,112,6.1,20,0.6969,0,0,FALSE,hi,Released,Drama,India
+46838,Tucker and Dale vs. Evil,22-01-2010,89,7.405,3387,5.3019,5000000,5224938,FALSE,en,Released,"Comedy, Horror","Canada, United States of America"
+59108,Tower Heist,02-11-2011,104,6.121,3316,4.6118,75000000,152930623,FALSE,en,Released,"Action, Comedy",United States of America
+753272,Rooting for Roona,15-10-2020,42,6.9,25,0.2942,0,0,FALSE,bn,Released,Documentary,India
+1245700,Sector 36,18-08-2024,124,7.015,100,1.5415,0,0,FALSE,hi,Released,"Crime, Thriller, Drama",India
+1005581,Dhokha: Round D Corner,22-09-2022,108,5.4,31,0.8899,0,0,FALSE,hi,Released,"Crime, Thriller",India
+497,The Green Mile,10-12-1999,189,8.5,20145,25.5344,60000000,286801374,FALSE,en,Released,"Fantasy, Drama, Crime",United States of America
+916563,Locked in Society,14-04-2022,97,6.273,88,0.6621,0,0,FALSE,de,Released,Comedy,Germany
+1136423,Meiyazhagan,27-09-2024,177,8.208,72,1.9318,0,0,FALSE,ta,Released,"Family, Drama",India
+232672,Blended,21-05-2014,117,6.901,3953,5.2266,40000000,128000000,FALSE,en,Released,"Comedy, Romance",United States of America
+1025067,Dream Girl 2,25-08-2023,134,5.5,24,0.7987,0,0,FALSE,hi,Released,"Comedy, Romance",India
+1254786,The Life List,27-03-2025,123,6.92,665,3.3506,0,0,FALSE,en,Released,"Romance, Comedy, Drama",United States of America
+1391013,Aap Jaisa Koi,11-07-2025,115,6.323,31,1.8372,0,0,FALSE,hi,Released,"Romance, Comedy",India
+700391,65,02-03-2023,92,5.941,3045,6.1553,45000000,60730568,FALSE,en,Released,"Action, Adventure, Science Fiction","Canada, United States of America"
+799546,Luckiest Girl Alive,30-09-2022,113,6.476,980,2.5906,0,0,FALSE,en,Released,"Drama, Thriller, Mystery",United States of America
+452731,The Land of Steady Habits,12-09-2018,98,5.548,200,1.3902,0,0,FALSE,en,Released,"Drama, Comedy",United States of America
+513576,Always Be My Maybe,31-05-2019,102,6.6,1454,2.2033,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+495193,Benji,16-03-2018,87,6.9,330,1.9694,6000000,585333,FALSE,en,Released,"Drama, Family, Adventure, Crime",United States of America
+875188,Kho Gaye Hum Kahan,26-12-2023,135,6.554,83,0.7391,0,0,FALSE,hi,Released,"Drama, Comedy",India
+425591,I Don't Feel at Home in This World Anymore,19-01-2017,96,6.56,1470,2.089,0,0,FALSE,en,Released,"Thriller, Drama, Crime, Comedy",United States of America
+546554,Knives Out,27-11-2019,131,7.842,14809,16.1534,40000000,312897920,FALSE,en,Released,"Comedy, Crime, Mystery",United States of America
+1028730,Kasargold,15-09-2023,137,4.6,8,0.6624,0,0,FALSE,ml,Released,"Action, Crime, Drama",India
+972230,Maybe I Do,27-01-2023,95,5.4,294,2.2925,7500000,4393504,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+2539,Spanglish,17-12-2004,130,6.062,1445,2.9297,80000000,55470154,FALSE,en,Released,"Drama, Comedy, Romance",United States of America
+6795,Zathura: A Space Adventure,06-11-2005,101,6.455,3768,5.5963,65000000,65079104,FALSE,en,Released,"Science Fiction, Adventure, Family",United States of America
+1213712,Vicky Vidya Ka Woh Wala Video,10-10-2024,152,4.938,24,1.1785,0,0,FALSE,hi,Released,Comedy,India
+1290879,The Woman in Cabin 10,09-10-2025,95,6.154,1189,4.9533,0,0,FALSE,en,Released,"Mystery, Thriller, Crime",United Kingdom
+19404,Dilwale Dulhania Le Jayenge,20-10-1995,190,8.5,4648,7.8494,13200000,100000000,FALSE,hi,Released,"Comedy, Drama, Romance",India
+8966,Twilight,20-11-2008,122,6.272,14866,22.6352,37000000,393616788,FALSE,en,Released,"Fantasy, Drama, Romance","United Kingdom, United States of America"
+652,Troy,13-05-2004,163,7.195,11725,20.2526,175000000,497409852,FALSE,en,Released,"Action, Adventure","United Kingdom, United States of America"
+758323,The Pope's Exorcist,05-04-2023,103,6.9,3350,6.4438,18000000,76987621,FALSE,en,Released,"Horror, Thriller",United States of America
+639414,Dolly Kitty and Those Twinkling Stars,18-09-2020,120,5.2,15,0.4979,0,0,FALSE,hi,Released,"Comedy, Drama",India
+364689,Ferdinand,09-12-2017,108,7.21,3207,6.6241,111000000,295038508,FALSE,en,Released,"Animation, Family, Adventure, Comedy",United States of America
+658751,Rising High,17-04-2020,94,6.495,311,1.8126,0,0,FALSE,de,Released,"Comedy, Drama",Germany
+1118224,Maharaja,14-06-2024,141,7.747,286,3.1796,0,10758542,FALSE,ta,Released,"Action, Thriller, Mystery",India
+302699,Central Intelligence,15-06-2016,107,6.411,6581,5.9083,50000000,216972543,FALSE,en,Released,"Action, Comedy",United States of America
+1164994,Blippi's Big Dino Adventure,25-08-2023,67,4.667,3,0.7533,0,0,FALSE,en,Released,Family,United States of America
+1011477,Karate Kid: Legends,08-05-2025,94,6.978,1349,12.8671,45000000,117105466,FALSE,en,Released,"Action, Adventure, Drama",United States of America
+653910,Nightlife,13-02-2020,111,6.1,168,0.9521,0,10349294,FALSE,de,Released,"Comedy, Romance",Germany
+531509,Otherhood,13-08-2019,100,6.138,482,1.4906,0,0,FALSE,en,Released,Comedy,United States of America
+114150,Pitch Perfect,28-09-2012,112,7.261,7066,7.0227,17000000,115647737,FALSE,en,Released,"Comedy, Music, Romance",United States of America
+13203,Son in Law,02-07-1993,95,6.011,316,2.1647,8000000,36448200,FALSE,en,Released,"Comedy, Drama, Romance",United States of America
+290595,The Huntsman: Winter's War,06-04-2016,114,6.288,5164,5.8579,115000000,164989338,FALSE,en,Released,"Action, Adventure, Drama","United States of America, China"
+1597,Meet the Parents,06-10-2000,108,6.7,6666,8.6722,55000000,330444045,FALSE,en,Released,"Comedy, Romance",United States of America
+43074,Ghostbusters,14-07-2016,117,5.344,6981,6.5211,144000000,229147509,FALSE,en,Released,"Action, Fantasy, Comedy",United States of America
+763215,Damsel,07-03-2024,107,6.973,3003,6.5312,60000000,5000,FALSE,en,Released,"Fantasy, Action, Adventure","Spain, United States of America"
+658760,Isi & Ossi,14-02-2020,113,6.897,973,1.9171,0,0,FALSE,de,Released,"Romance, Comedy",Germany
+504608,Rocketman,17-05-2019,121,7.308,5144,4.4762,40000000,167300000,FALSE,en,Released,"Music, Drama","United Kingdom, United States of America"
+664236,Extinct,11-02-2021,84,6.205,193,3.0839,0,0,FALSE,en,Released,"Animation, Comedy, Family, Adventure","China, United Kingdom, United States of America"
+881209,Happiness for Beginners,23-07-2023,103,6.152,338,2.063,0,0,FALSE,en,Released,"Romance, Adventure, Comedy, Drama",United States of America
+600583,The Power of the Dog,25-10-2021,127,6.732,3096,3.5211,0,0,FALSE,en,Released,"Drama, Western","Australia, Canada, New Zealand, United Kingdom"
+18823,Clash of the Titans,26-03-2010,106,5.919,6947,7.8006,125000000,493214993,FALSE,en,Released,"Adventure, Fantasy, Action","United States of America, United Kingdom"
+335797,Sing,23-11-2016,108,7.122,8676,13.6684,75000000,634151679,FALSE,en,Released,"Animation, Comedy, Family, Music",United States of America
+9952,Rescue Dawn,23-06-2007,125,6.949,1516,2.2898,10000000,7177143,FALSE,en,Released,"Adventure, Drama, War","Luxembourg, United States of America, Thailand"
+911289,A Ranjith Cinema,08-12-2023,147,5.2,4,0.4462,0,0,FALSE,ml,Released,Thriller,India
+956862,Rumspringa,29-04-2022,102,5.357,70,0.7494,0,0,FALSE,de,Released,"Comedy, Drama",Germany
+821881,The Swimmers,08-09-2022,134,7.405,675,2.1978,0,0,FALSE,en,Released,"Drama, History",United Kingdom
+956,Mission: Impossible III,25-04-2006,126,6.768,8000,9.6038,150000000,398479497,FALSE,en,Released,"Adventure, Action, Thriller","United States of America, Germany"
+875828,Peaky Blinders: The Immortal Man,05-03-2026,112,7.187,1321,11.595,0,0,FALSE,en,Released,"Crime, Drama",United Kingdom
+1393326,Ghost in the Cell,16-04-2026,106,6.773,121,35.9357,0,105743,FALSE,id,Released,"Horror, Comedy","Indonesia, South Korea"
+999644,You Are So Not Invited to My Bat Mitzvah,18-08-2023,103,6.465,552,3.2906,0,0,FALSE,en,Released,"Comedy, Drama",United States of America
+1358005,Office Romance,04-06-2026,115,6.392,413,6.7523,0,0,FALSE,en,Released,"Romance, Comedy",United States of America
+674779,Bheeshma,21-02-2020,151,5.958,48,0.6,0,0,FALSE,te,Released,"Romance, Action, Comedy",India
+393445,Ae Dil Hai Mushkil,27-10-2016,158,6.356,239,1.2115,0,0,FALSE,hi,Released,"Romance, Drama",India
+667739,The Man from Toronto,23-12-2022,113,6.4,590,4.327,75000000,0,FALSE,en,Released,"Action, Adventure, Comedy","United States of America, Canada"
+641934,Am I OK?,06-06-2024,86,6.318,381,2.4798,0,0,FALSE,en,Released,"Comedy, Romance, Drama",United States of America
+257091,Get Hard,26-03-2015,100,6.007,3024,3.8863,40000000,111800000,FALSE,en,Released,"Comedy, Crime",United States of America
+337154,The Meddler,05-04-2016,100,5.962,395,1.9334,3200000,4267218,FALSE,en,Released,"Comedy, Drama",United States of America
+346910,The Predator,05-09-2018,107,5.614,5339,7.108,88000000,160542134,FALSE,en,Released,"Science Fiction, Action, Thriller",United States of America
+29161,Phenomena,25-01-1985,115,6.8,965,2.9188,3800000,0,FALSE,en,Released,"Horror, Thriller",Italy
+639933,The Northman,07-04-2022,137,7.02,5406,8.0008,70000000,69633110,FALSE,en,Released,"Action, Adventure, Fantasy",United States of America
+134411,Snitch,21-02-2013,112,6.136,2567,4.1599,35000000,42930462,FALSE,en,Released,"Action, Drama, Thriller","United Arab Emirates, United States of America, United Kingdom"
+485504,El Camino Christmas,08-12-2017,89,5.54,353,1.4858,0,0,FALSE,en,Released,"Comedy, Crime, Drama",United States of America
+1018228,Chor Nikal Ke Bhaga,24-03-2023,110,6.884,155,1.2887,0,0,FALSE,hi,Released,"Crime, Thriller",India
+38700,Bad Boys for Life,15-01-2020,124,7.1,8982,8.4245,90000000,426505244,FALSE,en,Released,"Thriller, Action, Crime",United States of America
+1039482,(Tillu)²,29-03-2024,123,6.237,19,0.58,0,2250679,FALSE,te,Released,"Romance, Comedy, Thriller, Crime",India
+279641,Whiskey Tango Foxtrot,04-03-2016,112,6.322,1088,2.3066,35000000,48000000,FALSE,en,Released,"Comedy, Drama, War",United States of America
+287947,Shazam!,29-03-2019,132,6.963,10587,8.8553,80000000,367799011,FALSE,en,Released,"Action, Comedy, Fantasy",United States of America
+426563,Holmes & Watson,25-12-2018,90,4.292,983,2.6212,42000000,40500000,FALSE,en,Released,"Comedy, Mystery, Crime",United States of America
+26277,Mujhse Dosti Karoge!,08-08-2002,149,6.3,101,1.1476,0,0,FALSE,hi,Released,"Romance, Comedy, Drama",India
+9919,How to Lose a Guy in 10 Days,07-02-2003,116,6.872,4712,9.8384,50000000,177557758,FALSE,en,Released,"Comedy, Romance",United States of America
+741228,Locked Down,25-02-2021,118,5.19,326,1.9368,10000000,0,FALSE,en,Released,"Comedy, Crime, Romance","United Kingdom, United States of America"
+1182189,Adios Amigo,07-08-2025,118,0,0,0.406,0,0,FALSE,es,Released,Western,Colombia
+138832,We're the Millers,07-08-2013,110,6.841,9786,8.816,37000000,270000000,FALSE,en,Released,"Comedy, Crime","United Kingdom, United States of America"
+438695,Sing 2,01-12-2021,110,7.826,4975,12.6333,85000000,408402685,FALSE,en,Released,"Animation, Comedy, Family, Music",United States of America
+1034716,People We Meet on Vacation,06-01-2026,116,6.948,773,7.9886,1000000,0,FALSE,en,Released,"Comedy, Romance",United States of America
+337339,The Fate of the Furious,12-04-2017,136,6.8,11113,8.4339,250000000,1236000000,FALSE,en,Released,"Action, Crime, Thriller",United States of America
+953,Madagascar,25-05-2005,86,6.934,12169,12.9398,75000000,542064525,FALSE,en,Released,"Adventure, Animation, Comedy, Family",United States of America
+347969,The Ridiculous 6,11-12-2015,119,5.245,1601,3.8901,60000000,0,FALSE,en,Released,"Western, Comedy, Adventure",United States of America
+940721,Godzilla Minus One,03-11-2023,125,7.6,3682,88.2766,15000000,113932284,FALSE,ja,Released,"Science Fiction, Horror, Action",Japan
