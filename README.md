@@ -74,7 +74,6 @@ Netflix-Viewing-History-Analysis/
 
 - **Python** – Data cleaning and exploratory data analysis
 - **Pandas & NumPy** – Data manipulation
-- **SQL** – Data querying and analysis
 - **Tableau** – Interactive dashboards and data visualisation
 - **GitHub** – Version control and project documentation
 
