@@ -53,6 +53,8 @@ Netflix-Viewing-History-Analysis/
 │
 ├── LICENSE
 │
+├── .gitignore
+│
 ├── Netflix_Dashboard_overview.png
 │
 └── README.md
